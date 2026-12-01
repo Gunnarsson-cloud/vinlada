@@ -1,18 +1,13 @@
 {
   "Dittvin": {
     "state": "live",
-    "count": 18,
+    "count": 17,
     "errors": [],
-    "utan_flaskantal": 2,
+    "utan_flaskantal": 1,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [
-      {
-        "titel": "Black Week vinlådan ✨🖤",
-        "url": "https://dittvin.se/products/black-week-vinladan",
-        "text": "Black Week vinlådan✨🖤 Black Week är den perfekta anledningen att skämma bort dig själv med goda viner. Därför har vi samlat 6 noggrant utvalda flaskor som erbjuder en spännande blandning av rödvin, vitt vin och mousserande vin. En vinlåda fylld med kvalitet, variation och massor av goda smakupplevelser. Se fram emot att upptäcka både eleganta och fylliga rödviner, ett friskt vitt vin och festliga "
-      },
       {
         "titel": "XL vitvinslåda 🍾🥂",
         "url": "https://dittvin.se/products/xl-vitvinslada",
@@ -21,11 +16,39 @@
     ],
     "exempel": [
       {
-        "titel": "XL Black Week lådan 🏅🍷",
-        "pris": 799.0,
+        "titel": "Xl Primitivo di Manduria mix-låda - 12 flaskor",
+        "pris": 999.0,
         "flaskor": 12.0,
-        "url": "https://dittvin.se/products/xl-black-week-ladan",
-        "text": "XL Black Week lådan 🏅🍷 Är du redo att göra ett extra bra vinköp? Med XL Black Week vinlådan får du hela 12 flaskor rödvin fördelat på 6 olika viner, som var och en erbjuder sin egen karaktär och smakupplevelse. Vi har samlat en spännande blandning av"
+        "url": "https://dittvin.se/products/xl-primitivo-mix-lada-12-flaskor-1",
+        "text": "Xl Primitivo di Manduria mix-låda - 12 flaskor Ett vin som många har gjort till sin favorit – nu i en XL-låda som är svår att motstå! Här får du hela 12 flaskor Primitivo di Manduria Pronto: 6 flaskor från årgång 2024 och 6 flaskor från årgång 2023. "
+      },
+      {
+        "titel": "Primitivo mix låda - 6 flaskor",
+        "pris": 499.0,
+        "flaskor": 6.0,
+        "url": "https://dittvin.se/products/xl-primitivo-mix-lada",
+        "text": "Primitivo mix låda - 6 flaskor Upptäck två årgångar av samma prisbelönta vin! I den här lådan får du sex flaskor Primitivo di Manduria Pronto från 2023 och 2024, och kan själv jämföra hur samma vin utvecklas mellan åren. 2024 är fruktigt och generöst"
+      },
+      {
+        "titel": "XL December lådan 🎄🎁",
+        "pris": 849.0,
+        "flaskor": 4.0,
+        "url": "https://dittvin.se/products/xl-december-ladan",
+        "text": "XL December lådan 🎄🎁 Upplev en utsökt blandning av viner med vår vinlåda, som erbjuder åtta olika rödviner, tre friska vitviner och en sprudlande cremant. Varje vin är utvald för sin unika karaktär och kvalitet, vilket gör denna låda idealisk för båd"
+      },
+      {
+        "titel": "Julemandens XL vinlåda 🎅🏻🍷",
+        "pris": 849.0,
+        "flaskor": 12.0,
+        "url": "https://dittvin.se/products/julemandens-xl-vinlada",
+        "text": "Julemandens XL vinlåda 🎅🏻🍷 Upplev en utsökt samling av 12 rödviner, som var och en representerar det bästa från olika vinregioner. Från den fylliga Pronto Zinfandel till den harmoniska Dusita Tempranillo, erbjuder denna låda ett brett utbud av smakup"
+      },
+      {
+        "titel": "Dittvins julekasse 🎅🏻🎄",
+        "pris": 549.0,
+        "flaskor": 6.0,
+        "url": "https://dittvin.se/products/dittvins-julekasse",
+        "text": "Dittvins jullåda 🎅🏻🎄 Julen är hjärtats fest, och självklart ska det finnas plats för lite extra gott i vinglaset! I Dittvins jullåda har vi samlat sex spännande röda viner som är redo att sprida glädje runt julbordet. Du får en härlig blandning av ut"
       },
       {
         "titel": "XL Vinterlådan - Guld nivå 🎖️❄️",
@@ -35,27 +58,6 @@
         "text": "XL Vinterlådan - Guld nivå 🎖️❄️ Upptäck en unik samling av 12 utvalda viner som sätter en ny standard för vinupplevelser. Denna box innehåller nio fylliga rödviner, varav flera är prisbelönta och erbjuder komplexa smaker från Italien och Spanien, sam"
       },
       {
-        "titel": "Black Friday Överraskningslådan 🎁🖤",
-        "pris": 579.0,
-        "flaskor": 6.0,
-        "url": "https://dittvin.se/products/black-friday-overraskningsladan",
-        "text": "Black Friday Överraskningslådan – hemliga upplevelser 🎁🖤 Goda smakupplevelser, hemliga överraskningar och massor av spänning! Till Black Friday har vi skapat en helt särskild låda för dig som älskar att upptäcka något nytt. I stället för att avslöja "
-      },
-      {
-        "titel": "XL Black Month Lådan💥",
-        "pris": 899.0,
-        "flaskor": 12.0,
-        "url": "https://dittvin.se/products/xl-black-month-vanvidskassen",
-        "text": "XL Black Month Lådan💥 Är du redo för en Black Month fylld med prisbelönta vinupplevelser? 🍷 Vi har samlat 12 spännande rödviner i en stor XL-vinlåda, där flera av flaskorna har fått fina medaljer och utmärkelser i internationella vintävlingar. Se fra"
-      },
-      {
-        "titel": "CYBER MONDAY MYSTERIE LÅDA 🍷",
-        "pris": 499.0,
-        "flaskor": 6.0,
-        "url": "https://dittvin.se/products/cyber-monday-mysterie-lada",
-        "text": "CYBER MONDAY MYSTERY BOX 🍷🤫 6 viner. 2 avslöjanden. Massor av överraskningar! Är du redo att göra Cyber Monday lite mer spännande? Vi har satt ihop en speciell Mystery Box med 6 noggrant utvalda viner, men den här gången håller vi alla korten nära kr"
-      },
-      {
         "titel": "XL Rödvinsvinlåda",
         "pris": 849.0,
         "flaskor": 12.0,
@@ -63,18 +65,11 @@
         "text": "XL Rödvinsvinlåda Upptäck en utvald samling av 12 fantastiska rödviner som bjuder på en mångfald av smaker och stilar. Från den fruktiga elegansen av Marques de Berol Tinto Seco och den semisöta charmen i Sol de Castilla, till den klassiska strukture"
       },
       {
-        "titel": "Black Week vinlådan ✨🖤",
-        "pris": 579.0,
+        "titel": "XL vitvinslåda 🍾🥂",
+        "pris": 889.0,
         "flaskor": null,
-        "url": "https://dittvin.se/products/black-week-vinladan",
-        "text": "Black Week vinlådan✨🖤 Black Week är den perfekta anledningen att skämma bort dig själv med goda viner. Därför har vi samlat 6 noggrant utvalda flaskor som erbjuder en spännande blandning av rödvin, vitt vin och mousserande vin. En vinlåda fylld med k"
-      },
-      {
-        "titel": "Black Month Lådan🍷🖤",
-        "pris": 489.0,
-        "flaskor": 6.0,
-        "url": "https://dittvin.se/products/black-month-vinlada",
-        "text": "Black Month Lådan 🍷🖤 Black Month är den perfekta anledningen att fylla vinglaset med extra goda upplevelser. Därför har vi samlat 6 noggrant utvalda röda viner från Italien, fyllda med karaktär, kvalitet och massor av smak. I lådan hittar du både pri"
+        "url": "https://dittvin.se/products/xl-vitvinslada",
+        "text": "XL vitvinslåda 🍾🥂 Upplev vårt imponerande utbud av 12 olika vita viner, som var och en erbjuder unika smakupplevelser och karaktärer. Från den friska och fruktiga Marqués de Berol till den lätt söta Sol de Castillas, finns det ett vin för varje tillf"
       }
     ]
   },
@@ -170,15 +165,9 @@
     "state": "live",
     "count": 39,
     "errors": [],
-    "utan_flaskantal": 4,
-    "slut_i_lager": 9,
+    "utan_flaskantal": 5,
+    "slut_i_lager": 16,
     "fa_flaskor_exempel": [
-      {
-        "titel": "Bordeaux Krislåda Black Friday Edt. Provlåda",
-        "pris": 2749.95,
-        "flaskor": 2.0,
-        "text": "Vinlådan uppdaterades senast den 19-11-2026 Saint-Emilion Grand Cru, Pomerol, Saint-Estèphe, Saint-Julien… Det är bara några av de ikoniska vinområden du får möjlighet att smaka på i årets Black Friday-utgåva av ”Bordeaux Krislådan”. Och man får säga att det ser mörkt ut för Bordeaux… Under de senaste 2-3 åren har området varit epicentrum för den enorma försäljningskris som har drabbat framför allt de stora klassiska vinområdena. Det har i gengäld resulterat i det ena otroliga restpartiet efter "
-      },
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
         "pris": 959.95,
@@ -192,22 +181,22 @@
         "text": "Nu får du en helt extraordinär möjlighet! Vi har samlat tre av våra absolut bästa förslag på Champagne. En Vinlåda, där du får möjlighet att uppleva topprankad Champagne – Champagne som hyllats av flera vinexperter, men där priset på magiskt vis hållits nere på en nivå som tidigare känts helt orimlig för Champagne i den här kvaliteten! Det rör sig om Vintage Grand Cru Champagne som säljs under Premier Cru-etikett – något som uteslutande kommer dig till godo! Kvaliteten från Grand Cru, men priset"
       },
       {
-        "titel": "Bourgogne och Champagne-lådan",
-        "pris": 1879.95,
-        "flaskor": 2.0,
-        "text": "Provlådan uppdaterades senast den 21-10-2026 En provlåda fylld med Champagne och Bourgogne, JA TACK! – 6 olika flaskor från två av världens mest eftertraktade vinområden. Och se bara vad du får med i den här nya provlådan… Du får världens överlägset mest populära och ikoniska Champagne, Moët & Chandon Imperial Brut. Med starkt sällskap av Martel Prestige Brut med 95 poäng och \"TOPLISTET - BEDSTE BOBLER: Champagne under 200 kroner\" hos Flaskehalsen. Vi fortsätter vidare till Bourgogne, där du kan"
-      },
-      {
         "titel": "Champagne Premium Provningslåda",
         "pris": 3679.95,
         "flaskor": 2.0,
         "text": "Går du alltid den extra milen för att få en extraordinär vinupplevelse? – Då är den här lådan med bubbel något för dig! Inte vilket bubbel som helst, utan världens bästa bubbel Champagne! Ge dig i kast med en förstklassig Champagne-provlåda med vintage, Premier Cru och Grand Cru Champagne i långa banor! Prova en makalös Champagne som kan få även den största Champagne-kritikern att bli knäsvag. Är du nybörjare och vill lära dig mer om den underbara värld som är Champagne, eller är du väl bekant m"
       },
       {
-        "titel": "Pinot Noir verden rundt provlåda",
-        "pris": 2679.95,
+        "titel": "Rosé Sensommar Utförsäljning Provlåda",
+        "pris": 1239.95,
         "flaskor": 2.0,
-        "text": "Vinlådan är uppdaterad den 01/09-2026 Följ med på en Pinot-upptäcktsresa runt jorden! Vi besöker sex olika toppområden runt om i världen där man bemästrar den delikata, tunnhudade Pinot Noir-druvan. Vi börjar i Pinot-epicentrum Bourgogne, där du får Danmarks förmodligen bästa köp hos Prosper Maufoux. Därefter går resan till kultproducenten Hanspeter Ziereisen i Baden, där hans Talrain enkeltmark skapar kanske den största Pinot Noir utanför Bourgogne, enligt Robert Parker. Resan går också till Sa"
+        "text": "Sol, havsbris, solkräm och vilda skogsbär… du kan nästan känna doften av härliga sommarminnen när du öppnar vinerna i denna låda. Supergoda roséer för att förgylla de sista stunderna i sensommarsolen. Sensommarens Rosé-lagerrensning! Vi har plockat de sista flaskorna på pallarna för att rensa upp innan rosésäsongen går mot sitt slut. I lådan hittar du några av årets största törstsläckare, restpartier till helt galna priser och läckra Prosecco-bubblor m.m. Rosévinlådan tar dig på en rundtur i mån"
+      },
+      {
+        "titel": "Sjat Festival Sommer Provlåda",
+        "pris": 1329.95,
+        "flaskor": 2.0,
+        "text": "Sjat-festivalens ultimata sommar-Vinlåda! Gör de bästa köpen till sommaren genom att utnyttja Sjat-festivalens lagerrensning. Vi har satt ihop en fantastiskt läcker Vinlåda fylld med godsaker. Se fram emot bedårande rosé från kundfavoriten Beyra, syndig Sylvaner från Grand Cru-producenten Gustave Lorentz och amforalagrad rosé från Amarone-producenten Zeni. I lådan hittar du också Pinot Noir-experten Markowitschs makalösa rosé, den okrönte kungen av ”value-for-money”, Rudi Rüttgers Feuermännchen "
       }
     ],
     "alkoholfria": 0,
@@ -231,43 +220,20 @@
         "titel": "Black Box 12 st Blandlåda",
         "url": "https://www.supervin.se/black-box-12-st-mixlada",
         "text": "12 olika viner - till EXTRA EXTRA nedsatt pris - i samma låda. Det blir övervägande rött vin, men det kan absolut också finnas flera vita viner, portvin, dessertvin, mousserande eller champagne i lådan. Enstaka flaskor i lådan kan ha en skadad etikett. Observera att om du köper två lådor kommer du att få fler dubbletter."
+      },
+      {
+        "titel": "Amarone-metoden provlåda",
+        "url": "https://www.supervin.se/amarone-metoden-vinlada",
+        "text": "Amarone är ljuvlig, men de flesta av oss har inte råd att dricka den varje dag. Men det finns råd för det: i denna Vinlåda får du sex olika topprecenserade rött viner, som alla är framställda enligt Amarone-metoden. Genom att torka druvorna före pressning koncentreras mustens rikedom och aromer, så man får ett mjukt, fylligt rött vin med massor av läckert mogen frukt. Vinlådan Amarone-metoden inne"
       }
     ],
     "exempel": [
       {
-        "titel": "Black Friday 2026 Provlåda",
-        "pris": 1068.68,
+        "titel": "Ripasso Provlåda",
+        "pris": 769.95,
         "flaskor": 6.0,
-        "url": "https://www.supervin.se/black-friday-2026-smagekasse",
-        "text": "Vinlådan uppdaterades senast den 30-11-2026 Den ultimata Black Friday-vinlådan… Du får Brunello, Amarone, Châteauneuf-du-pape, Haut-Médoc Cru Bourgeois och mycket mer! Du får våra 6 absolut bästa erbjudanden från 6 av världens mest eftertraktade vino"
-      },
-      {
-        "titel": "Brunello Black Box Provlåda",
-        "pris": 1009.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/brunello-black-box-smagekasse",
-        "text": "6 topprankade flaskor Brunello di Montalcino till ett pris som trotsar tyngdlagen… Du sparar 62 % just nu under Black Friday om du lägger en Brunello Black Box i varukorgen. Vi har grävt riktigt, riktigt djupt för att skapa Nordens absolut bästa Brun"
-      },
-      {
-        "titel": "Toscana Provlåda Black Friday Edt.",
-        "pris": 979.7,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/toscana-smagekasse-black-friday-edt",
-        "text": "Provlådan uppdaterades senast den 27-11-2026 Är du på jakt efter Black Friday-erbjudanden och letar efter härliga viner från Toscana? Då har du kommit helt rätt. Vi har samlat våra 6 vassaste erbjudanden på toskanska toppviner i en exklusiv Black Fri"
-      },
-      {
-        "titel": "Portvin Provlåda Black Friday Edt.",
-        "pris": 2399.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/portvin-smagekasse-black-friday-edt",
-        "text": "Provlådan uppdaterades senast den 19-11-2026 Den ultimata portvinslådan med 6 galna Black Friday-erbjudanden. Jag råder dig att slå till direkt, medan det fortfarande finns fler i lager. Jag kan inte minnas att vi någonsin har kunnat packa så mycket "
-      },
-      {
-        "titel": "Bordeaux Krislåda Black Friday Edt. Provlåda",
-        "pris": 2749.95,
-        "flaskor": 2.0,
-        "url": "https://www.supervin.se/bordeaux-krisekasse-black-friday-edt",
-        "text": "Vinlådan uppdaterades senast den 19-11-2026 Saint-Emilion Grand Cru, Pomerol, Saint-Estèphe, Saint-Julien… Det är bara några av de ikoniska vinområden du får möjlighet att smaka på i årets Black Friday-utgåva av ”Bordeaux Krislådan”. Och man får säga"
+        "url": "https://www.supervin.se/ripasso-vinlada",
+        "text": "Provlådan uppdaterades senast den 21-10-2026 Ripasso Provlåda – 6 flaskor lyx till vardagspris Här får du en enastående möjlighet att smaka tre av marknadens mest hyllade Valpolicella Ripasso – och spara stort! Denna provlåda innehåller 6 flaskor top"
       },
       {
         "titel": "Italiensk Provningslåda",
@@ -289,19 +255,47 @@
         "flaskor": 6.0,
         "url": "https://www.supervin.se/supervin-introsmagekasse",
         "text": "Välkommen till Supervin! Är du nyfiken på vilka vi är och vad vi kan? Här har vi samlat sex viner som svenska vinälskare inte kan få nog av – från eleganta klassiker till flaskor med massor av personlighet. En imponerande introduktion till vårt sorti"
+      },
+      {
+        "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
+        "pris": 959.95,
+        "flaskor": 3.0,
+        "url": "https://www.supervin.se/tesch-riesling-karthauser-commissaire-nahe-2024-3-pack",
+        "text": "“With the 2024 vintage, Johannes Tesch and his young team vinified the grapes from this exceptional vineyard as a standalone Riesling for the very first time … A true gem has been created here.” – Weingut Tesch One Tesch Riesling to rule them all. Va"
+      },
+      {
+        "titel": "Riesling Provlåda",
+        "pris": 959.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/riesling-vinlada",
+        "text": "Provlådan uppdaterades senast den 21-10-2026 Riesling Provlåda – 6 stjärnskott från Tyskland, Österrike och Frankrike. Gillar du krispig syra, blommiga aromer och mineralisk elegans? Då är denna Riesling Provlåda ett sant paradis! Här får du 6 toppre"
+      },
+      {
+        "titel": "Mixlåda Pinot Noir & Chardonnay",
+        "pris": 959.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/mix-vinlada-pinot-noir-chardonnay",
+        "text": "Vinlådan är senast uppdaterad den 27-05-2026 3 fl. Couveys Pinot Noir och 3 fl. Couveys Chardonnay - fransk finess i samma låda! Vinlådan innehåller: 3 fl. Couveys Pinot Noir 2024 \"94 point. Couveys Pinot Noir er en vin, der leverer netop dét, man hå"
+      },
+      {
+        "titel": "Best Value Pinot Noir Provlåda",
+        "pris": 959.95,
+        "flaskor": null,
+        "url": "https://www.supervin.se/prisvard-pinot-noir-vinlada",
+        "text": "Denna provlåda uppdaterades senast den 20-10-2026 Det här är den... Pinot Noir-provlådan som ger allra mest för pengarna. Vi har plockat ut våra bästa Pinot Noir-köp och satt ihop en provlåda med så stor besparing att recensenterna fruktar för produc"
       }
     ]
   },
   "Philipson Wine": {
     "state": "live",
-    "count": 42,
+    "count": 40,
     "errors": [],
     "utan_flaskantal": 1,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [
       {
         "titel": "Vinlåda Tenuta San Guido Sassicaia med familj 3 fl",
-        "pris": 2979.95,
+        "pris": 3659.95,
         "flaskor": 3.0,
         "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset bakom det mytomspunna mästerverket, samlat i en exklusiv vinlåda till ett sanslöst bra pris. Denna unika låda tar dig med på en resa genom tre nivåer av toskansk perfektion: Le Difese – tillgänglig, elegant och full av charm. Guidalberto – kraftfull, s"
       },
@@ -313,7 +307,7 @@
       },
       {
         "titel": "Champagne Bollinger La Grande Année 2015 + 2018 (2 fl.)",
-        "pris": 2959.95,
+        "pris": 3279.95,
         "flaskor": 2.0,
         "text": "Med denne eksklusive smagekasse får du en sjælden mulighed for at opleve Champagne Bollinger La Grande Année i to forskellige årgange, 2015 og 2018, samlet i én kasse. Det er en smageoplevelse til den kvalitetsbevidste champagneelsker, der vil fordybe sig i, hvordan samme prestigecuvée kan udtrykke sig forskelligt fra høstår til høstår. Bollinger er et af Champagnes mest respekterede huse og kendt for en stil præget af dybde, karakter, kompleksitet og elegance, og La Grande Année hører til bland"
       },
@@ -372,20 +366,6 @@
         "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
       },
       {
-        "titel": "Vinlåda Prisvärd Champagne 6 fl",
-        "pris": 1729.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-prisvard-champagne-6-fl",
-        "text": "Vinlåda Prisvärd Champagne 6 fl. Champagne är inte bara ett vin — det är ett tillstånd. En känsla av finesse, av bubblor som stiger, av ögonblick som lyfter. Den här vinlådan är skapad för dig som vill utforska Champagnens värld på riktigt, utan att "
-      },
-      {
-        "titel": "Vinlåda Vivino-favoriter 6 fl",
-        "pris": 1089.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-vivino-favoriter-6-fl",
-        "text": "Nu har du chansen att få sex av våra största kundfavoriter samlade i en och samma vinlåda. Här hittar du viner som alla har fått minst 4,0 i betyg på Vivino – älskade av tusentals vinentusiaster världen över. Sex beprövade favoriter med höga betyg oc"
-      },
-      {
         "titel": "Château La Tour de By 50 års Jubileumslåda",
         "pris": 959.95,
         "flaskor": 6.0,
@@ -400,6 +380,13 @@
         "text": "Vinlåda Hyllad Brunello — 6 fl Brunello di Montalcino är ett av Italiens mest eftertraktade och prestigefyllda vinnamn — en appellation där sangiovese-druvan når ett av sina mest koncentrerade, komplexa och lagringsdugliga uttryck. Normalt till prise"
       },
       {
+        "titel": "Vinlåda Vivino-favoriter 6 fl",
+        "pris": 1089.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-vivino-favoriter-6-fl",
+        "text": "Nu har du chansen att få sex av våra största kundfavoriter samlade i en och samma vinlåda. Här hittar du viner som alla har fått minst 4,0 i betyg på Vivino – älskade av tusentals vinentusiaster världen över. Sex beprövade favoriter med höga betyg oc"
+      },
+      {
         "titel": "Vinlåda Vardagsfavoriter 6 fl",
         "pris": 519.95,
         "flaskor": 6.0,
@@ -408,10 +395,17 @@
       },
       {
         "titel": "Vinlåda Tenuta San Guido Sassicaia med familj 3 fl",
-        "pris": 2979.95,
+        "pris": 3659.95,
         "flaskor": 3.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-tenuta-san-guido-sassicaia-med-familj-3-fl",
         "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset ba"
+      },
+      {
+        "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
+        "pris": 819.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
+        "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
       }
     ]
   },
@@ -419,11 +413,16 @@
     "state": "live",
     "count": 42,
     "errors": [],
-    "utan_flaskantal": 10,
-    "slut_i_lager": 4,
+    "utan_flaskantal": 11,
+    "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [
+      {
+        "titel": "Appassimentolådan",
+        "url": "https://nordiskavin.se/store/appassimentoladan",
+        "text": "Den här lådan är skapad för dig som gillar mjuka, fylliga och generösa röda viner. Appassimento är en klassisk italiensk metod där druvorna får torka före vinifiering, vilket ger mer koncentration, ru"
+      },
       {
         "titel": "Merlot favoritlåda, mjukt och bärigt rött vin",
         "url": "https://nordiskavin.se/store/klassisk-fransk-merlot-blandlada-rott-vin",
@@ -440,9 +439,14 @@
         "text": "Denna samling består av viner som förenas genom sitt starka fokus på hållbar odling och respekt för naturen. Samtliga producenter i lådan är certifierade enligt Terra Vitis, vilket garanterar en miljö"
       },
       {
-        "titel": "Appassimentolådan med röda viner",
-        "url": "https://nordiskavin.se/store/appassimentoladan",
-        "text": "Beställ Appassimento Favoriter smidigt på nätet. Se pris och lagerstatus. Mjuka och fylliga italienska rödviner med snabb hemleverans till dörren."
+        "titel": "Nya stora Appassimentolådan, Legami",
+        "url": "https://nordiskavin.se/store/storsta-appassimento-legami",
+        "text": "Vi har satt samman denna låda för att hylla den italienska traditionen av fylliga och generösa viner. Genom att kombinera kraften från Puglia får du en upplevelse av vad appassimento-metoden kan åstad"
+      },
+      {
+        "titel": "98 poängs-Appassimento blandlåda",
+        "url": "https://nordiskavin.se/store/appassimento-blandlada-98p-duca-di-saragnano",
+        "text": "Beställ 98 poängs-Appassimento blandlåda smidigt på nätet. Se pris och lagerstatus. Njut av prisbelönta italienska viner med snabb hemleverans till dörren."
       },
       {
         "titel": "Kompletta höstlådan med viner",
@@ -453,16 +457,6 @@
         "titel": "Exklusiv vitvinslåda Chardonnay & Sauvignon",
         "url": "https://nordiskavin.se/store/exklusiv-prova-pa-lada-chardonnay-italiensk-bianco",
         "text": "Beställ exklusiv vitvinslåda Chardonnay, Sauvignon Blanc & Fiano Bianco smidigt på nätet. Se pris och lagerstatus. En unik kombination av fransk Chardonnay och Sauvignon och italiensk Fiano med snabb hemleverans till dörren."
-      },
-      {
-        "titel": "Toscana blandlåda",
-        "url": "https://nordiskavin.se/store/duca-di-saragnano-appassimento-toscana-blandlada",
-        "text": "Beställ blandlåda med rosé, vitt och rött från Toscana smidigt på nätet. Se pris och lagerstatus. Upplev prisbelönta italienska viner 97 poäng med snabb hemleverans till dörren."
-      },
-      {
-        "titel": "Roséviner i blandlåda",
-        "url": "https://nordiskavin.se/store/fransk-och-italiensk-rosefavorit-blandlada",
-        "text": "Beställ roséviner från Provence och Toscana smidigt på nätet. Se pris och lagerstatus. Upptäck noga utvalda roséviner från Frankrike och Italien med snabb hemleverans till dörren."
       }
     ],
     "exempel": [
@@ -481,6 +475,13 @@
         "text": "Vi har satt ihop den här lådan med ett enda mål, att du ska ha det perfekta vinet redo för sommarens alla stunder. Här hittar du tre olika roséviner som alla är som gjorda för lata dagar i solen och l"
       },
       {
+        "titel": "Appassimentolådan",
+        "pris": 749.0,
+        "flaskor": null,
+        "url": "https://nordiskavin.se/store/appassimentoladan",
+        "text": "Den här lådan är skapad för dig som gillar mjuka, fylliga och generösa röda viner. Appassimento är en klassisk italiensk metod där druvorna får torka före vinifiering, vilket ger mer koncentration, ru"
+      },
+      {
         "titel": "Merlot favoritlåda, mjukt och bärigt rött vin",
         "pris": 1369.0,
         "flaskor": null,
@@ -488,11 +489,11 @@
         "text": "Denna noggrant sammansatta blandlåda hyllar den älskade druvan Merlot genom tre unika uttryck från Frankrike. Vi har valt ut dessa viner för att visa druvans fantastiska bredd, från det bäriga och mju"
       },
       {
-        "titel": "Italiensk guldbox med Appassimento från Puglia och Sicilien",
-        "pris": 1699.0,
+        "titel": "Nya appassimentosamlingen",
+        "pris": 1469.0,
         "flaskor": 12.0,
-        "url": "https://nordiskavin.se/store/duca-di-saragnano-appassimento-blandlada",
-        "text": "Vi har samlat tolv hantverksviner från Duca di Saragnano som alla hyllats högt av Luca Maroni. För dig som vill köpa vin med solmogna smaker från Puglia och Sicilien passar detta utmärkt till livfulla"
+        "url": "https://nordiskavin.se/store/italiensk-legami-appassimento-blandlada",
+        "text": "Vi har satt ihop en generös blandlåda med tolv flaskor för dig som älskar fylliga och smakrika röda viner från Italien. Här får du fyra utvalda favoriter, tre flaskor av varje, inklusive vår nya premi"
       },
       {
         "titel": "Bubbellåda med Chardonnay och Blanc de Blancs",
@@ -514,13 +515,6 @@
         "flaskor": 9.0,
         "url": "https://nordiskavin.se/store/stora-apassimentoladan",
         "text": "Den här lådan är skapad för dig som gillar mjuka, fylliga och generösa röda viner. Appassimento är en klassisk italiensk metod där druvorna får torka före vinifiering, vilket ger mer koncentration, ru"
-      },
-      {
-        "titel": "Eleganta bubblor och Sauvignon Blanc",
-        "pris": 1399.0,
-        "flaskor": 6.0,
-        "url": "https://nordiskavin.se/store/sauvignon-blanc-och-bubbel-blandlada",
-        "text": "Vi har satt ihop denna kombination för dig som vill köpa vin med balanserad friskhet och bubblande elegans. Lådan skapar en mångsidig samling för livets alla fina stunder.Vad den innehåller Sex flasko"
       }
     ]
   },
@@ -750,7 +744,7 @@
   },
   "Vinibutik": {
     "state": "live",
-    "count": 46,
+    "count": 45,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -1008,10 +1002,10 @@
   },
   "Systembolaget": {
     "state": "live",
-    "count": 15,
+    "count": 14,
     "stats": {
-      "sokta": 558,
-      "hittade": 15,
+      "sokta": 557,
+      "hittade": 14,
       "i_lager": 0,
       "fel": 0
     },
@@ -1212,28 +1206,6 @@
         }
       },
       {
-        "vin": "Luzon Altos De Luzon ×6",
-        "butik": "Tidblom Wines",
-        "sb": {
-          "name": "Bodegas Luzon – Altos de Luzon Monastrell",
-          "number": "9508701",
-          "price": 170.0,
-          "vintage": "2023",
-          "other_vintage": false,
-          "assortment": "Tillfälligt sortiment",
-          "url": "https://www.systembolaget.se/produkt/vin/altos-de-luzon-monastrell-9508701/",
-          "stock": {
-            "Helsingborg Söder": 0,
-            "Drottninggatan 18": 0,
-            "Berga": 0,
-            "Råå": 0
-          },
-          "in_stock_city": false,
-          "in_store_assortment": false,
-          "score": 1.0
-        }
-      },
-      {
         "vin": "Post House Black Mail ×6",
         "butik": "Tidblom Wines",
         "sb": {
@@ -1327,7 +1299,7 @@
         "sb": {
           "name": "Champagne Bruno Roulot – Bruno Roulot Zero Dosage",
           "number": "7195701",
-          "price": 535.0,
+          "price": 550.0,
           "vintage": null,
           "other_vintage": false,
           "assortment": "Ordervaror",
@@ -1348,12 +1320,12 @@
         "butik": "Tidblom Wines",
         "sb": {
           "name": "Champagne Bruno Roulot – Bruno Roulot Millésime",
-          "number": "7229601",
-          "price": 740.0,
+          "number": "7761701",
+          "price": 584.0,
           "vintage": "2018",
           "other_vintage": false,
           "assortment": "Ordervaror",
-          "url": "https://www.systembolaget.se/produkt/vin/bruno-roulot-millesime-7229601/",
+          "url": "https://www.systembolaget.se/produkt/vin/bruno-roulot-millesime-7761701/",
           "stock": {
             "Helsingborg Söder": 0,
             "Drottninggatan 18": 0,
@@ -1371,7 +1343,7 @@
         "sb": {
           "name": "Champagne Bruno Roulot – Bruno Roulot Blanc de Blancs",
           "number": "5421101",
-          "price": 683.0,
+          "price": 745.0,
           "vintage": null,
           "other_vintage": false,
           "assortment": "Ordervaror",
