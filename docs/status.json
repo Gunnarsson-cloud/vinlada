@@ -1,7 +1,7 @@
 {
   "Dittvin": {
     "state": "live",
-    "count": 17,
+    "count": 14,
     "errors": [],
     "utan_flaskantal": 1,
     "slut_i_lager": 0,
@@ -16,20 +16,6 @@
     ],
     "exempel": [
       {
-        "titel": "Xl Primitivo di Manduria mix-låda - 12 flaskor",
-        "pris": 999.0,
-        "flaskor": 12.0,
-        "url": "https://dittvin.se/products/xl-primitivo-mix-lada-12-flaskor-1",
-        "text": "Xl Primitivo di Manduria mix-låda - 12 flaskor Ett vin som många har gjort till sin favorit – nu i en XL-låda som är svår att motstå! Här får du hela 12 flaskor Primitivo di Manduria Pronto: 6 flaskor från årgång 2024 och 6 flaskor från årgång 2023. "
-      },
-      {
-        "titel": "Primitivo mix låda - 6 flaskor",
-        "pris": 499.0,
-        "flaskor": 6.0,
-        "url": "https://dittvin.se/products/xl-primitivo-mix-lada",
-        "text": "Primitivo mix låda - 6 flaskor Upptäck två årgångar av samma prisbelönta vin! I den här lådan får du sex flaskor Primitivo di Manduria Pronto från 2023 och 2024, och kan själv jämföra hur samma vin utvecklas mellan åren. 2024 är fruktigt och generöst"
-      },
-      {
         "titel": "XL December lådan 🎄🎁",
         "pris": 849.0,
         "flaskor": 4.0,
@@ -37,14 +23,14 @@
         "text": "XL December lådan 🎄🎁 Upplev en utsökt blandning av viner med vår vinlåda, som erbjuder åtta olika rödviner, tre friska vitviner och en sprudlande cremant. Varje vin är utvald för sin unika karaktär och kvalitet, vilket gör denna låda idealisk för båd"
       },
       {
-        "titel": "Julemandens XL vinlåda 🎅🏻🍷",
+        "titel": "Jultomtens XL vinlåda 🎅🏻🍷",
         "pris": 849.0,
         "flaskor": 12.0,
         "url": "https://dittvin.se/products/julemandens-xl-vinlada",
-        "text": "Julemandens XL vinlåda 🎅🏻🍷 Upplev en utsökt samling av 12 rödviner, som var och en representerar det bästa från olika vinregioner. Från den fylliga Pronto Zinfandel till den harmoniska Dusita Tempranillo, erbjuder denna låda ett brett utbud av smakup"
+        "text": "Jultomtens XL vinlåda 🎅🏻🍷 Upplev en utsökt samling av 12 rödviner, som var och en representerar det bästa från olika vinregioner. Från den fylliga Pronto Zinfandel till den harmoniska Dusita Tempranillo, erbjuder denna låda ett brett utbud av smakupp"
       },
       {
-        "titel": "Dittvins julekasse 🎅🏻🎄",
+        "titel": "Dittvins jullåda 🎅🏻🎄",
         "pris": 549.0,
         "flaskor": 6.0,
         "url": "https://dittvin.se/products/dittvins-julekasse",
@@ -58,33 +44,114 @@
         "text": "XL Vinterlådan - Guld nivå 🎖️❄️ Upptäck en unik samling av 12 utvalda viner som sätter en ny standard för vinupplevelser. Denna box innehåller nio fylliga rödviner, varav flera är prisbelönta och erbjuder komplexa smaker från Italien och Spanien, sam"
       },
       {
-        "titel": "XL Rödvinsvinlåda",
-        "pris": 849.0,
-        "flaskor": 12.0,
-        "url": "https://dittvin.se/products/xl-rodvinsvinlada",
-        "text": "XL Rödvinsvinlåda Upptäck en utvald samling av 12 fantastiska rödviner som bjuder på en mångfald av smaker och stilar. Från den fruktiga elegansen av Marques de Berol Tinto Seco och den semisöta charmen i Sol de Castilla, till den klassiska strukture"
-      },
-      {
         "titel": "XL vitvinslåda 🍾🥂",
         "pris": 889.0,
         "flaskor": null,
         "url": "https://dittvin.se/products/xl-vitvinslada",
         "text": "XL vitvinslåda 🍾🥂 Upplev vårt imponerande utbud av 12 olika vita viner, som var och en erbjuder unika smakupplevelser och karaktärer. Från den friska och fruktiga Marqués de Berol till den lätt söta Sol de Castillas, finns det ett vin för varje tillf"
+      },
+      {
+        "titel": "Rosé vinlådan - En värld av rosé 🌺✨",
+        "pris": 535.0,
+        "flaskor": 7.0,
+        "url": "https://dittvin.se/products/rose-vinladan-en-varld-av-rose",
+        "text": "Rosé vinlådan - En värld av rosé 🌺✨ Upplev en utsökt smakresa med vår vinsmakningslåda, som innehåller fyra delikata roséer och två sprudlande crémant. Från den eleganta Maravides Pinot Noir till de friska PNK Bubbles och den fruktiga Chaval Rosado, "
+      },
+      {
+        "titel": "Dittvins bubbellåda - 6 festliga smakupplevelser 🥂🍾",
+        "pris": 515.0,
+        "flaskor": 6.0,
+        "url": "https://dittvin.se/products/dittvins-boble-lada-6-festliga-smaksupplevelser",
+        "text": "Dittvins bubbellåda - 6 festliga smakupplevelser 🥂🍾 Upplev en uppfriskande blandning av 5 mousserande viner och en elegant rosé i denna underbara låda. Varje vin presenterar sin egen unika karaktär, från den livliga J. Kieffer Mousseux till den krisp"
+      },
+      {
+        "titel": "Dittvins vitvinslåda – 6 vita viner från Sydeuropa ☀️🌍",
+        "pris": 429.0,
+        "flaskor": 6.0,
+        "url": "https://dittvin.se/products/dittvins-hvidvinslada-6-hvidvine-fra-sydeuropa",
+        "text": "Dittvins vitvinslåda - 6 vita viner från Sydeuropa ☀️🌏 Den här vinlådan samlar 6 friska och inbjudande vita viner från några av Europas mest älskade vinområden. Vinerna är noggrant utvalda för dig som gillar lättillgängliga viner med mycket karaktär,"
       }
     ]
   },
   "Vinoteket": {
-    "state": "kunde inte läsas",
-    "count": 0,
-    "errors": [
-      "html: HTTP 403 för https://vinoteket.se/attribut/vinlador"
-    ],
-    "utan_flaskantal": 0,
+    "state": "live",
+    "count": 7,
+    "errors": [],
+    "utan_flaskantal": 5,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
-    "utan_flaskantal_exempel": [],
-    "exempel": []
+    "utan_flaskantal_exempel": [
+      {
+        "titel": "Mixad jullåda",
+        "url": "https://vinoteket.se/christamas---mix",
+        "text": "Julens bästa blandning"
+      },
+      {
+        "titel": "Vinterlåda",
+        "url": "https://vinoteket.se/vinterlada",
+        "text": "Vinterlådan – vinterns smaker i en och samma låda"
+      },
+      {
+        "titel": "Vinterns stora mixlåda",
+        "url": "https://vinoteket.se/hostens-stora-mixlada",
+        "text": "Hela vintern samlad i en låda"
+      },
+      {
+        "titel": "Bästsäljare i en låda",
+        "url": "https://vinoteket.se/bastsaljare-i-en-lada-prenumeration-mix",
+        "text": "Prenumerera på vin - alltid prisvärt och leverans hem till dörren"
+      },
+      {
+        "titel": "Röda jullådan",
+        "url": "https://vinoteket.se/christmas---red",
+        "text": "Julbordets röda tråd, från första skål till sista bit"
+      }
+    ],
+    "exempel": [
+      {
+        "titel": "Mixad jullåda",
+        "pris": 1199.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/christamas---mix",
+        "text": "Julens bästa blandning"
+      },
+      {
+        "titel": "Vinterlåda",
+        "pris": 999.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/vinterlada",
+        "text": "Vinterlådan – vinterns smaker i en och samma låda"
+      },
+      {
+        "titel": "Vinterns stora mixlåda",
+        "pris": 1199.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/hostens-stora-mixlada",
+        "text": "Hela vintern samlad i en låda"
+      },
+      {
+        "titel": "Vinotekets vita & bubbel låda",
+        "pris": 1159.0,
+        "flaskor": 9.0,
+        "url": "https://vinoteket.se/vit-manad---mix-x-9",
+        "text": "Vi fyller månaden med vin!"
+      },
+      {
+        "titel": "Bästsäljare i en låda",
+        "pris": 1199.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/bastsaljare-i-en-lada-prenumeration-mix",
+        "text": "Prenumerera på vin - alltid prisvärt och leverans hem till dörren"
+      },
+      {
+        "titel": "Röda jullådan",
+        "pris": 1089.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/christmas---red",
+        "text": "Julbordets röda tråd, från första skål till sista bit"
+      }
+    ]
   },
   "Winefinder": {
     "state": "live",
@@ -163,10 +230,10 @@
   },
   "Supervin": {
     "state": "live",
-    "count": 39,
+    "count": 38,
     "errors": [],
-    "utan_flaskantal": 5,
-    "slut_i_lager": 16,
+    "utan_flaskantal": 4,
+    "slut_i_lager": 14,
     "fa_flaskor_exempel": [
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
@@ -181,22 +248,16 @@
         "text": "Nu får du en helt extraordinär möjlighet! Vi har samlat tre av våra absolut bästa förslag på Champagne. En Vinlåda, där du får möjlighet att uppleva topprankad Champagne – Champagne som hyllats av flera vinexperter, men där priset på magiskt vis hållits nere på en nivå som tidigare känts helt orimlig för Champagne i den här kvaliteten! Det rör sig om Vintage Grand Cru Champagne som säljs under Premier Cru-etikett – något som uteslutande kommer dig till godo! Kvaliteten från Grand Cru, men priset"
       },
       {
+        "titel": "Bourgogne och Champagne-lådan",
+        "pris": 1649.95,
+        "flaskor": 2.0,
+        "text": "Provlådan uppdaterades senast den 21-10-2026 En provlåda fylld med Champagne och Bourgogne, JA TACK! – 6 olika flaskor från två av världens mest eftertraktade vinområden. Och se bara vad du får med i den här nya provlådan… Du får världens överlägset mest populära och ikoniska Champagne, Moët & Chandon Imperial Brut. Med starkt sällskap av Martel Prestige Brut med 95 poäng och \"TOPLISTET - BEDSTE BOBLER: Champagne under 200 kroner\" hos Flaskehalsen. Vi fortsätter vidare till Bourgogne, där du kan"
+      },
+      {
         "titel": "Champagne Premium Provningslåda",
         "pris": 3679.95,
         "flaskor": 2.0,
         "text": "Går du alltid den extra milen för att få en extraordinär vinupplevelse? – Då är den här lådan med bubbel något för dig! Inte vilket bubbel som helst, utan världens bästa bubbel Champagne! Ge dig i kast med en förstklassig Champagne-provlåda med vintage, Premier Cru och Grand Cru Champagne i långa banor! Prova en makalös Champagne som kan få även den största Champagne-kritikern att bli knäsvag. Är du nybörjare och vill lära dig mer om den underbara värld som är Champagne, eller är du väl bekant m"
-      },
-      {
-        "titel": "Rosé Sensommar Utförsäljning Provlåda",
-        "pris": 1239.95,
-        "flaskor": 2.0,
-        "text": "Sol, havsbris, solkräm och vilda skogsbär… du kan nästan känna doften av härliga sommarminnen när du öppnar vinerna i denna låda. Supergoda roséer för att förgylla de sista stunderna i sensommarsolen. Sensommarens Rosé-lagerrensning! Vi har plockat de sista flaskorna på pallarna för att rensa upp innan rosésäsongen går mot sitt slut. I lådan hittar du några av årets största törstsläckare, restpartier till helt galna priser och läckra Prosecco-bubblor m.m. Rosévinlådan tar dig på en rundtur i mån"
-      },
-      {
-        "titel": "Sjat Festival Sommer Provlåda",
-        "pris": 1329.95,
-        "flaskor": 2.0,
-        "text": "Sjat-festivalens ultimata sommar-Vinlåda! Gör de bästa köpen till sommaren genom att utnyttja Sjat-festivalens lagerrensning. Vi har satt ihop en fantastiskt läcker Vinlåda fylld med godsaker. Se fram emot bedårande rosé från kundfavoriten Beyra, syndig Sylvaner från Grand Cru-producenten Gustave Lorentz och amforalagrad rosé från Amarone-producenten Zeni. I lådan hittar du också Pinot Noir-experten Markowitschs makalösa rosé, den okrönte kungen av ”value-for-money”, Rudi Rüttgers Feuermännchen "
       }
     ],
     "alkoholfria": 0,
@@ -220,75 +281,70 @@
         "titel": "Black Box 12 st Blandlåda",
         "url": "https://www.supervin.se/black-box-12-st-mixlada",
         "text": "12 olika viner - till EXTRA EXTRA nedsatt pris - i samma låda. Det blir övervägande rött vin, men det kan absolut också finnas flera vita viner, portvin, dessertvin, mousserande eller champagne i lådan. Enstaka flaskor i lådan kan ha en skadad etikett. Observera att om du köper två lådor kommer du att få fler dubbletter."
-      },
-      {
-        "titel": "Amarone-metoden provlåda",
-        "url": "https://www.supervin.se/amarone-metoden-vinlada",
-        "text": "Amarone är ljuvlig, men de flesta av oss har inte råd att dricka den varje dag. Men det finns råd för det: i denna Vinlåda får du sex olika topprecenserade rött viner, som alla är framställda enligt Amarone-metoden. Genom att torka druvorna före pressning koncentreras mustens rikedom och aromer, så man får ett mjukt, fylligt rött vin med massor av läckert mogen frukt. Vinlådan Amarone-metoden inne"
       }
     ],
     "exempel": [
       {
         "titel": "Ripasso Provlåda",
-        "pris": 769.95,
+        "pris": 539.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/ripasso-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Ripasso Provlåda – 6 flaskor lyx till vardagspris Här får du en enastående möjlighet att smaka tre av marknadens mest hyllade Valpolicella Ripasso – och spara stort! Denna provlåda innehåller 6 flaskor top"
       },
       {
         "titel": "Italiensk Provningslåda",
-        "pris": 799.95,
+        "pris": 549.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/italiensk-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Italienskt rödvin provlåda – 6 flaskor till fyndpris och toppbetyg. Älskar du italienskt rödvin med massor av karaktär, charm och kraft? Då är den här provlådan ett fynd för finsmakare! Här får du 6 kritik"
       },
       {
-        "titel": "Spanien rundt i rødvine provlåda",
-        "pris": 909.95,
+        "titel": "Grillådan Provlåda",
+        "pris": 559.95,
         "flaskor": 6.0,
-        "url": "https://www.supervin.se/spanien-runt-vinlada-med-rodviner",
-        "text": "Ribera del Duero, Rioja och Navarra… Det är de tre mest hypade vinområdena i Spanien vi ska besöka i denna nya Vinlåda, som innehåller 6 olika flaskor med toppomdömen massor . Låt oss börja på toppen hos Ribera del Dueros nya kultförklarade producent"
-      },
-      {
-        "titel": "Supervin Introprovningslåda",
-        "pris": 949.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/supervin-introsmagekasse",
-        "text": "Välkommen till Supervin! Är du nyfiken på vilka vi är och vad vi kan? Här har vi samlat sex viner som svenska vinälskare inte kan få nog av – från eleganta klassiker till flaskor med massor av personlighet. En imponerande introduktion till vårt sorti"
-      },
-      {
-        "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
-        "pris": 959.95,
-        "flaskor": 3.0,
-        "url": "https://www.supervin.se/tesch-riesling-karthauser-commissaire-nahe-2024-3-pack",
-        "text": "“With the 2024 vintage, Johannes Tesch and his young team vinified the grapes from this exceptional vineyard as a standalone Riesling for the very first time … A true gem has been created here.” – Weingut Tesch One Tesch Riesling to rule them all. Va"
-      },
-      {
-        "titel": "Riesling Provlåda",
-        "pris": 959.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/riesling-vinlada",
-        "text": "Provlådan uppdaterades senast den 21-10-2026 Riesling Provlåda – 6 stjärnskott från Tyskland, Österrike och Frankrike. Gillar du krispig syra, blommiga aromer och mineralisk elegans? Då är denna Riesling Provlåda ett sant paradis! Här får du 6 toppre"
+        "url": "https://www.supervin.se/grillladan-smaklada",
+        "text": "Smakboxen uppdaterades senast den 27-05-2026 Vi har satt ihop en helt speciell \"Grillkasse\" Vinlåda för den fantastiska grillsäsongen. Vinerna i lådan passar utmärkt till grillen och sena varma kvällar utomhus och på terrassen. De bästa förslagen på "
       },
       {
         "titel": "Mixlåda Pinot Noir & Chardonnay",
-        "pris": 959.95,
+        "pris": 679.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/mix-vinlada-pinot-noir-chardonnay",
         "text": "Vinlådan är senast uppdaterad den 27-05-2026 3 fl. Couveys Pinot Noir och 3 fl. Couveys Chardonnay - fransk finess i samma låda! Vinlådan innehåller: 3 fl. Couveys Pinot Noir 2024 \"94 point. Couveys Pinot Noir er en vin, der leverer netop dét, man hå"
       },
       {
         "titel": "Best Value Pinot Noir Provlåda",
-        "pris": 959.95,
+        "pris": 699.95,
         "flaskor": null,
         "url": "https://www.supervin.se/prisvard-pinot-noir-vinlada",
         "text": "Denna provlåda uppdaterades senast den 20-10-2026 Det här är den... Pinot Noir-provlådan som ger allra mest för pengarna. Vi har plockat ut våra bästa Pinot Noir-köp och satt ihop en provlåda med så stor besparing att recensenterna fruktar för produc"
+      },
+      {
+        "titel": "Riesling Provlåda",
+        "pris": 709.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/riesling-vinlada",
+        "text": "Provlådan uppdaterades senast den 21-10-2026 Riesling Provlåda – 6 stjärnskott från Tyskland, Österrike och Frankrike. Gillar du krispig syra, blommiga aromer och mineralisk elegans? Då är denna Riesling Provlåda ett sant paradis! Här får du 6 toppre"
+      },
+      {
+        "titel": "Triple Threat Provlåda",
+        "pris": 769.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/triple-threat-vinlada",
+        "text": "Provlådan uppdaterades senast den 21-10-2026 Trippelt hot… Tre viner som utmanar alla andra på pris. Om inte övriga producenter skärper sig får dessa tre viner konkurrenterna att skämmas. Riesling, Chardonnay och Sauvignon Blanc i världsklass från to"
+      },
+      {
+        "titel": "Jul Provlåda",
+        "pris": 849.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/jul-vinlada",
+        "text": "Julen kräver god mat. Och god mat kräver riktigt gott vin! Därför har vi samlat sex av våra största julfavoriter i en provlåda som tar dig hela vägen från de första festliga bubblorna till portvinet efter middagen – med toppbetyg ända upp till 95 poä"
       }
     ]
   },
   "Philipson Wine": {
     "state": "live",
-    "count": 40,
+    "count": 41,
     "errors": [],
     "utan_flaskantal": 1,
     "slut_i_lager": 0,
@@ -359,25 +415,11 @@
         "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
       },
       {
-        "titel": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl",
-        "pris": 879.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-3-x-lar-kanna-cuvee-philipson-6-fl",
-        "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
-      },
-      {
         "titel": "Château La Tour de By 50 års Jubileumslåda",
         "pris": 959.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
         "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
-      },
-      {
-        "titel": "Vinlåda Hyllad Brunello 6 fl",
-        "pris": 1699.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-hyllad-brunello-6-fl",
-        "text": "Vinlåda Hyllad Brunello — 6 fl Brunello di Montalcino är ett av Italiens mest eftertraktade och prestigefyllda vinnamn — en appellation där sangiovese-druvan når ett av sina mest koncentrerade, komplexa och lagringsdugliga uttryck. Normalt till prise"
       },
       {
         "titel": "Vinlåda Vivino-favoriter 6 fl",
@@ -387,6 +429,20 @@
         "text": "Nu har du chansen att få sex av våra största kundfavoriter samlade i en och samma vinlåda. Här hittar du viner som alla har fått minst 4,0 i betyg på Vivino – älskade av tusentals vinentusiaster världen över. Sex beprövade favoriter med höga betyg oc"
       },
       {
+        "titel": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl",
+        "pris": 879.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-3-x-lar-kanna-cuvee-philipson-6-fl",
+        "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
+      },
+      {
+        "titel": "Vinlåda Hyllad Brunello 6 fl",
+        "pris": 1699.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-hyllad-brunello-6-fl",
+        "text": "Vinlåda Hyllad Brunello — 6 fl Brunello di Montalcino är ett av Italiens mest eftertraktade och prestigefyllda vinnamn — en appellation där sangiovese-druvan når ett av sina mest koncentrerade, komplexa och lagringsdugliga uttryck. Normalt till prise"
+      },
+      {
         "titel": "Vinlåda Vardagsfavoriter 6 fl",
         "pris": 519.95,
         "flaskor": 6.0,
@@ -394,26 +450,26 @@
         "text": "Vinlåda Vardagsfavoriter 6 fl Sex handplockade flaskor, sex olika stilar — alla utvalda för att göra vardagen lite godare. Med Vardagsfavoriter får du sex flaskor med fokus på smak, mångsidighet och stor drickglädje — viner som gör det enkelt att hit"
       },
       {
+        "titel": "Vinlåda Black Weeks XXXL 18 fl",
+        "pris": 1459.95,
+        "flaskor": 18.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-black-weeks-xxxl-18-fl",
+        "text": "ETT AV VÅRA STARKASTE BLACK WEEKS-ERBJUDANDEN NÅGONSIN: 18 FLASKOR, STORA NAMN OCH GODA VINER ATT UPPTÄCKA Det här är lådan för dig som vill ha ett helt vinår i en enda leverans. Vi har samlat 18 flaskor från Europas mest namnkunniga vinområden och p"
+      },
+      {
         "titel": "Vinlåda Tenuta San Guido Sassicaia med familj 3 fl",
         "pris": 3659.95,
         "flaskor": 3.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-tenuta-san-guido-sassicaia-med-familj-3-fl",
         "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset ba"
-      },
-      {
-        "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
-        "pris": 819.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
-        "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
       }
     ]
   },
   "Nordiska Vin": {
     "state": "live",
-    "count": 42,
+    "count": 40,
     "errors": [],
-    "utan_flaskantal": 11,
+    "utan_flaskantal": 10,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
@@ -647,18 +703,18 @@
         "text": "Område: Yecla, Spanien Årgång: 2021 Druva: 100% Monastrell Utseende: Attraktiv ljusrosa färg Doft: Trevliga aromer av jordgubbar och körsbär Smak: Röda frukttonerna. Fräscht, med elegant avslut och bra syra. Lagringspotential: Drickas nu, men kan spa"
       },
       {
-        "titel": "Château Tour De Luchey ×6",
-        "pris": 534.0,
-        "flaskor": 6.0,
-        "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
-        "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
-      },
-      {
         "titel": "Maset Mim ×6",
         "pris": 534.0,
         "flaskor": 6.0,
         "url": "https://tidblomwines.com/spanien/maset-mim/",
         "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
+      },
+      {
+        "titel": "Château Tour De Luchey ×6",
+        "pris": 534.0,
+        "flaskor": 6.0,
+        "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
+        "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
       },
       {
         "titel": "Luzon Madax Rosado ×6",
@@ -924,7 +980,7 @@
   },
   "Fine Wine Service": {
     "state": "live",
-    "count": 152,
+    "count": 156,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -1004,7 +1060,7 @@
     "state": "live",
     "count": 14,
     "stats": {
-      "sokta": 557,
+      "sokta": 561,
       "hittade": 14,
       "i_lager": 0,
       "fel": 0
@@ -1023,7 +1079,7 @@
         "Helsingborg Söder": 0,
         "Drottninggatan 18": 0,
         "Berga": 0,
-        "Råå": 8
+        "Råå": 7
       }
     },
     "lagersvar": [
