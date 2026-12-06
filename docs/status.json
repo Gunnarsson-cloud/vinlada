@@ -74,90 +74,65 @@
     ]
   },
   "Vinoteket": {
-    "state": "kunde inte läsas",
-    "count": 0,
-    "errors": [
-      "html: HTTP 403 för https://vinoteket.se/attribut/vinlador"
+    "state": "live",
+    "count": 2,
+    "errors": [],
+    "utan_flaskantal": 2,
+    "slut_i_lager": 0,
+    "fa_flaskor_exempel": [],
+    "alkoholfria": 0,
+    "utan_flaskantal_exempel": [
+      {
+        "titel": "Vinterlåda",
+        "url": "https://vinoteket.se/vinterlada",
+        "text": "Vinterlådan – vinterns smaker i en och samma låda"
+      },
+      {
+        "titel": "Röda jullådan",
+        "url": "https://vinoteket.se/christmas---red",
+        "text": "Julbordets röda tråd, från första skål till sista bit"
+      }
     ],
+    "exempel": [
+      {
+        "titel": "Vinterlåda",
+        "pris": 999.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/vinterlada",
+        "text": "Vinterlådan – vinterns smaker i en och samma låda"
+      },
+      {
+        "titel": "Röda jullådan",
+        "pris": 1089.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/christmas---red",
+        "text": "Julbordets röda tråd, från första skål till sista bit"
+      }
+    ]
+  },
+  "Winefinder": {
+    "state": "live",
+    "count": 2,
+    "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [],
-    "exempel": []
-  },
-  "Winefinder": {
-    "state": "live",
-    "count": 12,
-    "errors": [],
-    "utan_flaskantal": 0,
-    "slut_i_lager": 0,
-    "fa_flaskor_exempel": [
-      {
-        "titel": "Winefinders Bubbellådan",
-        "pris": 316.0,
-        "flaskor": 2.0,
-        "text": "Cavas Marevia Cava Gran Cuvée Brut EKO (2 flaskor) Härligt frisk och elegant ekologisk cava från Spanien! Cavas Marevia bjuder här på ett klassiskt mousserande vin med fin balans mellan fruktighet och fräschör. Den livliga moussen och den friska karaktären gör detta till ett utmärkt bubbel att plocka fram när det vankas något gott i glaset. Perfekt som aperitif eller tillsammans med skaldjur, lättare fiskrätter och fräscha tilltugg. En riktigt trevlig cava som passar till både vardag och fest! A"
-      }
-    ],
-    "alkoholfria": 0,
-    "utan_flaskantal_exempel": [],
     "exempel": [
       {
-        "titel": "Winefinders Champagnelådan",
-        "pris": 2382.0,
-        "flaskor": 6.0,
-        "url": "https://www.winefinder.se/vin/frankrike/champagne/champagneladan-winefinders-a138252",
-        "text": "Champagne Alain Bailly Les 87 – (1 flaska) Alain Bailly är en liten odlarchampagneproducent i Marne som gör hantverkschampagne av ypperlig kvalitet. Deras Les 87 är ett av de mest prisvärda champagnevinerna på marknaden. Egendomen drivs idag av sjätt"
-      },
-      {
-        "titel": "Winefinders Bubbellådan",
-        "pris": 316.0,
-        "flaskor": 2.0,
-        "url": "https://www.winefinder.se/vin/diverse-lander/blandade-lander-och-distrikt/bubbelladan-winefinders-a138251",
-        "text": "Cavas Marevia Cava Gran Cuvée Brut EKO (2 flaskor) Härligt frisk och elegant ekologisk cava från Spanien! Cavas Marevia bjuder här på ett klassiskt mousserande vin med fin balans mellan fruktighet och fräschör. Den livliga moussen och den friska kara"
-      },
-      {
-        "titel": "Winefinders Jullåda 2026",
-        "pris": 1284.0,
-        "flaskor": 6.0,
-        "url": "https://www.winefinder.se/vin/diverse-lander/blandade-lander-och-distrikt/jullada-2026-winefinders-a138257",
-        "text": "Tegnér & Son Extra Fina Starkvinsglögg EKO – (1 flaska) Ingen jul utan en riktigt god glögg! Tegnér & Son har en lång historia av att skapa klassiska svenska drycker och deras Extra Fina Starkvinsglögg är ett härligt inslag i julfirandet. Här möts de"
-      },
-      {
-        "titel": "Winefinders Nyårslåda 2026",
-        "pris": 1860.0,
-        "flaskor": 6.0,
-        "url": "https://www.winefinder.se/vin/diverse-lander/blandade-lander-och-distrikt/nyarslada-2026-winefinders-a138258",
-        "text": "Domaine Vocoret & Fils Chablis 2025 – (1 flaska) Klassisk Chablis från en av regionens välkända familjeproducenter! Domaine Vocoret & Fils har sina rötter i hjärtat av Chablis i norra Bourgogne, där Chardonnay får en alldeles speciell karaktär tack v"
-      },
-      {
-        "titel": "Weingut Dr. Corvers-Kauter Terroir Riesling Case 2025",
+        "titel": "Remi Dufaitre Beaujolais Villages Nouveau 2026 ×6",
         "pris": 1194.0,
         "flaskor": 6.0,
-        "url": "https://www.winefinder.se/vin/tyskland/rheingau/terroir-riesling-case-weingut-dr-corvers-kauter-2025-a137941",
-        "text": "Corvers-Kauter Berg Roseneck Rüdesheim Riesling trocken 2025 (2 flaskor) Doften bjuder på generösa toner av gula äpplen, päron, persika och gula plommon, kompletterade av friska inslag av citron och grapefrukt. Smaken inleds med en tydlig mineralitet"
+        "url": "https://www.winefinder.se/vin/frankrike/beaujolais-village/beaujolais-villages-nouveau-remi-dufaitre-2026-a138110",
+        "text": "Stor doft av nymosade röda bär, råröda lingon och blyerts i en härlig mix. Vinet är gjort i en frisk, lätt och läcker stil med, ljus rödbärig frukt och florala och flörtiga toner. Ett juicigt vin som passar bra till sällskapsvin eller till lättare rä"
       },
       {
-        "titel": "Winefinders Poänglådan - högpoängare",
-        "pris": 990.0,
+        "titel": "Winefinders Romkalender 24 Days of Rum - Blue Edition ×6",
+        "pris": 5274.0,
         "flaskor": 6.0,
-        "url": "https://www.winefinder.se/vin/diverse-lander/diverse-distrikt/poangladan-hogpoangare-winefinders-a138256",
-        "text": "Bodegas y Viñedos Merayo Las Tres Filas 2020 – (1 flaska) 97 poäng – Decanter Riktigt spännande rödvin från Bierzo i nordvästra Spanien som belönats med hela 97 poäng av Decanter! Bodegas y Viñedos Merayo är en familjeproducent med lång historia i re"
-      },
-      {
-        "titel": "Winefinders Black Outlet Lådan",
-        "pris": 1092.0,
-        "flaskor": 6.0,
-        "url": "https://www.winefinder.se/vin/diverse-lander/diverse-distrikt/black-outlet-ladan-winefinders-a138253",
-        "text": "Domaine Lafage Bastide Miraflors 2023 – (1 flaska) Ett riktigt härligt rödvin från en av södra Frankrikes mest uppskattade producenter! Domaine Lafage håller till i Roussillon, där det soliga medelhavsklimatet och de varierande jordmånerna skapar fan"
-      },
-      {
-        "titel": "Winefinders Nyheter ×6",
-        "pris": 1290.0,
-        "flaskor": 6.0,
-        "url": "https://www.winefinder.se/vin/diverse-lander/blandade-lander-och-distrikt/nyheter-winefinders-a138254",
-        "text": "Domaine Vocoret & Fils Chablis 2025 – (1 flaska) Klassisk och härligt frisk Chablis från familjeproducenten Domaine Vocoret & Fils! Egendomen har sina rötter i hjärtat av Chablis i norra Bourgogne, där familjen under flera generationer har producerat"
+        "url": "https://www.winefinder.se/vin/romkalender-24-days-of-rum-blue-edition-winefinders-a137174",
+        "text": "De 24 rom- och rombaserade spritsorterna, från kända märken till okända pärlor, har noggrant valts ut för att garantera en hjärtvärmande och raffinerad upplevelse för alla. Rum Explorer 5 y.o. – Thailand Hooded Skunk Rum – Paraguay Ron Roble Ultra Añ"
       }
     ]
   },
@@ -166,7 +141,7 @@
     "count": 38,
     "errors": [],
     "utan_flaskantal": 4,
-    "slut_i_lager": 13,
+    "slut_i_lager": 14,
     "fa_flaskor_exempel": [
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
@@ -362,18 +337,18 @@
         "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
       },
       {
-        "titel": "Château La Tour de By 50 års Jubileumslåda",
-        "pris": 959.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
-        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
-      },
-      {
         "titel": "Vinlåda Hyllad Brunello 6 fl",
         "pris": 1699.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-hyllad-brunello-6-fl",
         "text": "Vinlåda Hyllad Brunello — 6 fl Brunello di Montalcino är ett av Italiens mest eftertraktade och prestigefyllda vinnamn — en appellation där sangiovese-druvan når ett av sina mest koncentrerade, komplexa och lagringsdugliga uttryck. Normalt till prise"
+      },
+      {
+        "titel": "Château La Tour de By 50 års Jubileumslåda",
+        "pris": 959.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
+        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
       },
       {
         "titel": "Vinlåda Vardagsfavoriter 6 fl",
@@ -400,13 +375,18 @@
   },
   "Nordiska Vin": {
     "state": "live",
-    "count": 40,
+    "count": 41,
     "errors": [],
     "utan_flaskantal": 12,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [
+      {
+        "titel": "Rosé från södra Frankrike till Toscana, Upptäckarlåda!",
+        "url": "https://nordiskavin.se/store/fransk-och-italiensk-rosefavorit-blandlada",
+        "text": "Denna samling är noga utvald för att visa bredden i Europas mest älskade rosédistrikt. Vi har kombinerat klassisk fransk elegans med italiensk karaktär för att skapa en låda som täcker alla sommarens"
+      },
       {
         "titel": "Merlot favoritlåda, mjukt och bärigt rött vin",
         "url": "https://nordiskavin.se/store/klassisk-fransk-merlot-blandlada-rott-vin",
@@ -441,20 +421,29 @@
         "titel": "Blandlåda Kompletta blandådan för höstens grytor",
         "url": "https://nordiskavin.se/store/kompletta-paketet-for-hostkvallen",
         "text": "Beställ kompletta lådan med viner smidigt på nätet. Se pris och lagerstatus. Upptäck en hållbar blandlåda med franska certifierade viner med snabb hemleverans till dörren."
-      },
-      {
-        "titel": "Blandlåda Bordeaux och Merlot, perfekt till höstens middagar",
-        "url": "https://nordiskavin.se/store/bordeaux-klassisk-rodvinslada",
-        "text": "Beställ Bordeaux Klassisk Rödvinslåda online. En prisvärd vinlåda med mjuka röda viner från Bordeaux och södra Frankrike. Smidig hemleverans i hela Sverige. Se pris och köp här!"
       }
     ],
     "exempel": [
+      {
+        "titel": "Röd jullåda från Frankrike med Bordeaux, Cabernet och Merlot 12 flaskor",
+        "pris": 1399.0,
+        "flaskor": 12.0,
+        "url": "https://nordiskavin.se/store/rod-jullada-andreas-val-bordeaux-cabernet-merlot-12-flaskor",
+        "text": "Julens middagar ser olika ut hemma hos alla. Julskinka på julbordet, köttbullar med rödbetssallad eller en lugn middag i mellandagarna med familj och vänner. Den här lådan samlar fyra franska röda vin"
+      },
       {
         "titel": "Stora rosélådan från södra Frankrike och Loire - Provence-stil 12 flaskor",
         "pris": 1315.0,
         "flaskor": 12.0,
         "url": "https://nordiskavin.se/store/franskt-mingel-med-krispig-rose-flaska",
         "text": "Vi har satt ihop den här lådan med ett enda mål, att du ska ha det perfekta vinet redo för sommarens alla stunder. Här hittar du tre olika roséviner som alla är som gjorda för lata dagar i solen och l"
+      },
+      {
+        "titel": "Rosé från södra Frankrike till Toscana, Upptäckarlåda!",
+        "pris": 1095.0,
+        "flaskor": null,
+        "url": "https://nordiskavin.se/store/fransk-och-italiensk-rosefavorit-blandlada",
+        "text": "Denna samling är noga utvald för att visa bredden i Europas mest älskade rosédistrikt. Vi har kombinerat klassisk fransk elegans med italiensk karaktär för att skapa en låda som täcker alla sommarens"
       },
       {
         "titel": "Merlot favoritlåda, mjukt och bärigt rött vin",
@@ -490,20 +479,6 @@
         "flaskor": 9.0,
         "url": "https://nordiskavin.se/store/stora-apassimentoladan",
         "text": "Den här lådan är skapad för dig som gillar mjuka, fylliga och generösa röda viner. Appassimento är en klassisk italiensk metod där druvorna får torka före vinifiering, vilket ger mer koncentration, ru"
-      },
-      {
-        "titel": "Hållbar trio av Sauvignon Blanc, Rosé och Côtes du Rhône",
-        "pris": 999.0,
-        "flaskor": null,
-        "url": "https://nordiskavin.se/store/terra-vitis-sauvignon-blanc-rose-cotes-du-rhone",
-        "text": "Denna samling består av viner som förenas genom sitt starka fokus på hållbar odling och respekt för naturen. Samtliga producenter i lådan är certifierade enligt Terra Vitis, vilket garanterar en miljö"
-      },
-      {
-        "titel": "Nya stora Höstlådan, Cabernet, Bordeaux och Merlot",
-        "pris": 1399.0,
-        "flaskor": 12.0,
-        "url": "https://nordiskavin.se/store/fransk-blandlada-rott-vin-12-pack",
-        "text": "Vi har satt ihop denna blandlåda för dig som uppskattar välgjorda franska rödviner med tydlig karaktär. Genom att kombinera en klassisk Bordeaux med tre uttrycksfulla viner från södra Frankrike får du"
       }
     ]
   },
@@ -636,18 +611,18 @@
         "text": "Område: Yecla, Spanien Årgång: 2021 Druva: 100% Monastrell Utseende: Attraktiv ljusrosa färg Doft: Trevliga aromer av jordgubbar och körsbär Smak: Röda frukttonerna. Fräscht, med elegant avslut och bra syra. Lagringspotential: Drickas nu, men kan spa"
       },
       {
-        "titel": "Maset Mim ×6",
-        "pris": 534.0,
-        "flaskor": 6.0,
-        "url": "https://tidblomwines.com/spanien/maset-mim/",
-        "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
-      },
-      {
         "titel": "Château Tour De Luchey ×6",
         "pris": 534.0,
         "flaskor": 6.0,
         "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
         "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
+      },
+      {
+        "titel": "Maset Mim ×6",
+        "pris": 534.0,
+        "flaskor": 6.0,
+        "url": "https://tidblomwines.com/spanien/maset-mim/",
+        "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
       },
       {
         "titel": "Luzon Madax Rosado ×6",
@@ -978,10 +953,10 @@
   },
   "Systembolaget": {
     "state": "live",
-    "count": 13,
+    "count": 14,
     "stats": {
-      "sokta": 560,
-      "hittade": 13,
+      "sokta": 557,
+      "hittade": 14,
       "i_lager": 0,
       "fel": 0
     },
@@ -1148,6 +1123,28 @@
           "other_vintage": false,
           "assortment": "Ordervaror",
           "url": "https://www.systembolaget.se/produkt/vin/qm-alvarinho-vinhas-velhas-7461801/",
+          "stock": {
+            "Helsingborg Söder": 0,
+            "Drottninggatan 18": 0,
+            "Berga": 0,
+            "Råå": 0
+          },
+          "in_stock_city": false,
+          "in_store_assortment": false,
+          "score": 1.0
+        }
+      },
+      {
+        "vin": "Luzon Altos De Luzon ×6",
+        "butik": "Tidblom Wines",
+        "sb": {
+          "name": "Bodegas Luzon – Altos de Luzon Monastrell",
+          "number": "9508701",
+          "price": 170.0,
+          "vintage": "2023",
+          "other_vintage": false,
+          "assortment": "Tillfälligt sortiment",
+          "url": "https://www.systembolaget.se/produkt/vin/altos-de-luzon-monastrell-9508701/",
           "stock": {
             "Helsingborg Söder": 0,
             "Drottninggatan 18": 0,
