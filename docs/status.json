@@ -17,7 +17,7 @@
     "exempel": [
       {
         "titel": "XL nyårslådan 🎆🥂",
-        "pris": 1175.0,
+        "pris": 1099.0,
         "flaskor": 12.0,
         "url": "https://dittvin.se/products/xl-nyarslada",
         "text": "XL nyårslådan 🎆🥂 Är du redo att fira in det nya året med stil? Då har vi satt ihop den perfekta vinlådan för nyårsfirandet! XL Nyårslådan innehåller hela 12 flaskor fördelade på 6 olika viner, så du har något gott i glaset till välkomstskålen, middag"
@@ -332,7 +332,7 @@
     "fa_flaskor_exempel": [
       {
         "titel": "Vinlåda Tenuta San Guido Sassicaia 100 P Med Familj 3 fl",
-        "pris": 3339.95,
+        "pris": 3739.95,
         "flaskor": 3.0,
         "text": "Vinlåda Tenuta San Guido — Sassicaia och hela familjen Det finns vinhus som gör bra vin. Och sedan finns det Tenuta San Guido — det legendariska gods i Bolgheri som en gång för alltid förändrade omvärldens syn på italiensk vinframställning och som sedan dess aldrig slutat att sätta nya standarder för hela landet. Sassicaia är inte bara ett vin. Det är ett monument — det första italienska vinet någonsin att erhålla de magiska 100 poängen av Robert Parker, och ett namn som i vinvärlden uttalas med"
       },
@@ -389,6 +389,13 @@
     ],
     "exempel": [
       {
+        "titel": "Château La Tour de By 50 års Jubileumslåda",
+        "pris": 959.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
+        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
+      },
+      {
         "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
         "pris": 14549.95,
         "flaskor": 6.0,
@@ -410,13 +417,6 @@
         "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
       },
       {
-        "titel": "Château La Tour de By 50 års Jubileumslåda",
-        "pris": 959.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
-        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
-      },
-      {
         "titel": "Vinlåda Hyllad Brunello 6 fl",
         "pris": 1699.95,
         "flaskor": 6.0,
@@ -432,7 +432,7 @@
       },
       {
         "titel": "Vinlåda Tenuta San Guido Sassicaia 100 P Med Familj 3 fl",
-        "pris": 3339.95,
+        "pris": 3739.95,
         "flaskor": 3.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-tenuta-san-guido-sassicaia-100-p-med-familj-3-fl",
         "text": "Vinlåda Tenuta San Guido — Sassicaia och hela familjen Det finns vinhus som gör bra vin. Och sedan finns det Tenuta San Guido — det legendariska gods i Bolgheri som en gång för alltid förändrade omvärldens syn på italiensk vinframställning och som se"
@@ -730,43 +730,18 @@
     ]
   },
   "Wine Trade": {
-    "state": "live",
-    "count": 2,
-    "errors": [],
-    "utan_flaskantal": 1,
+    "state": "kunde inte läsas",
+    "count": 0,
+    "errors": [
+      "shopify: inga vinlådor hittades",
+      "html: 'ascii' codec can't encode character '\\xae' in position 47: ordinal not in range(128)"
+    ],
+    "utan_flaskantal": 0,
     "slut_i_lager": 0,
-    "fa_flaskor_exempel": [
-      {
-        "titel": "Champagne 3 pack",
-        "pris": 3790.0,
-        "flaskor": 3.0,
-        "text": "Larmandier-Bernier, Champagne 1 x NV Latitude, Blanc des Blancs 1 x 2016 Chemins d'Avize, Blanc des Blancs 1 x 2015 Vielle Vignes Lévan, Blanc des Blancs Pierre tillsammans med sin familj kultiverar samtliga vingårdar biodynamiskt. De förfogar idag över 15 ha utspritt över ett flertal olika lägen. De olika lägena ligger i sin tur i premier cru-byn Vertus, där vineriet finns, och resten fördelat över grand-cru byarna Cramant, Chouilly, Oger and Avize. Ca 90 % är planterat med Chardonnay och reste"
-      }
-    ],
+    "fa_flaskor_exempel": [],
     "alkoholfria": 0,
-    "utan_flaskantal_exempel": [
-      {
-        "titel": "Höstlåda #1",
-        "url": "https://winetrade.se/products/hostlada-1",
-        "text": "La Biancara, Masieri, 2024, Veneto, Italien Garganega från vulkanisk jordmån i norra Italien. Friskt vitt med hög syra &amp; mineralitet. Sebastien Brunet, Arpent, 2025, Loire, Frankrike 100% Chenin blanc från kalkrik lergjord med fräsch syra och mineralitet. Julien Meyer, Le Vieux Chemin 2023, Alsace, Frankrike Pinot Noir i ljus och lätt kostym Ruben, Calvez Bobinet 2021, Saumur-Champigny, Frankr"
-      }
-    ],
-    "exempel": [
-      {
-        "titel": "Höstlåda #1",
-        "pris": 1490.0,
-        "flaskor": null,
-        "url": "https://winetrade.se/products/hostlada-1",
-        "text": "La Biancara, Masieri, 2024, Veneto, Italien Garganega från vulkanisk jordmån i norra Italien. Friskt vitt med hög syra &amp; mineralitet. Sebastien Brunet, Arpent, 2025, Loire, Frankrike 100% Chenin blanc från kalkrik lergjord med fräsch syra och min"
-      },
-      {
-        "titel": "Champagne 3 pack",
-        "pris": 3790.0,
-        "flaskor": 3.0,
-        "url": "https://winetrade.se/products/champagne-3-pack-copy-copy-copy",
-        "text": "Larmandier-Bernier, Champagne 1 x NV Latitude, Blanc des Blancs 1 x 2016 Chemins d'Avize, Blanc des Blancs 1 x 2015 Vielle Vignes Lévan, Blanc des Blancs Pierre tillsammans med sin familj kultiverar samtliga vingårdar biodynamiskt. De förfogar idag ö"
-      }
-    ]
+    "utan_flaskantal_exempel": [],
+    "exempel": []
   },
   "Vinibutik": {
     "state": "live",
