@@ -74,60 +74,17 @@
     ]
   },
   "Vinoteket": {
-    "state": "live",
-    "count": 5,
-    "errors": [],
-    "utan_flaskantal": 3,
+    "state": "kunde inte läsas",
+    "count": 0,
+    "errors": [
+      "html: HTTP 403 för https://vinoteket.se/attribut/vinlador"
+    ],
+    "utan_flaskantal": 0,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
-    "utan_flaskantal_exempel": [
-      {
-        "titel": "Vinterns stora mixlåda",
-        "url": "https://vinoteket.se/hostens-stora-mixlada",
-        "text": "Hela vintern samlad i en låda"
-      },
-      {
-        "titel": "Vinterlåda",
-        "url": "https://vinoteket.se/vinterlada",
-        "text": "Vinterlådan – vinterns smaker i en och samma låda"
-      },
-      {
-        "titel": "Bästsäljare i en låda",
-        "url": "https://vinoteket.se/bastsaljare-i-en-lada-prenumeration-mix",
-        "text": "Prenumerera på vin - alltid prisvärt och leverans hem till dörren"
-      }
-    ],
-    "exempel": [
-      {
-        "titel": "Vinterns stora mixlåda",
-        "pris": 1199.0,
-        "flaskor": null,
-        "url": "https://vinoteket.se/hostens-stora-mixlada",
-        "text": "Hela vintern samlad i en låda"
-      },
-      {
-        "titel": "Vinterlåda",
-        "pris": 999.0,
-        "flaskor": null,
-        "url": "https://vinoteket.se/vinterlada",
-        "text": "Vinterlådan – vinterns smaker i en och samma låda"
-      },
-      {
-        "titel": "Vinotekets vita & bubbel låda",
-        "pris": 1159.0,
-        "flaskor": 9.0,
-        "url": "https://vinoteket.se/vit-manad---mix-x-9",
-        "text": "Vi fyller månaden med vin!"
-      },
-      {
-        "titel": "Bästsäljare i en låda",
-        "pris": 1199.0,
-        "flaskor": null,
-        "url": "https://vinoteket.se/bastsaljare-i-en-lada-prenumeration-mix",
-        "text": "Prenumerera på vin - alltid prisvärt och leverans hem till dörren"
-      }
-    ]
+    "utan_flaskantal_exempel": [],
+    "exempel": []
   },
   "Winefinder": {
     "state": "live",
@@ -208,8 +165,8 @@
     "state": "live",
     "count": 39,
     "errors": [],
-    "utan_flaskantal": 5,
-    "slut_i_lager": 16,
+    "utan_flaskantal": 4,
+    "slut_i_lager": 14,
     "fa_flaskor_exempel": [
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
@@ -257,14 +214,16 @@
         "titel": "Black Box 12 st Blandlåda",
         "url": "https://www.supervin.se/black-box-12-st-mixlada",
         "text": "12 olika viner - till EXTRA EXTRA nedsatt pris - i samma låda. Det blir övervägande rött vin, men det kan absolut också finnas flera vita viner, portvin, dessertvin, mousserande eller champagne i lådan. Enstaka flaskor i lådan kan ha en skadad etikett. Observera att om du köper två lådor kommer du att få fler dubbletter."
-      },
-      {
-        "titel": "Amarone-metoden provlåda",
-        "url": "https://www.supervin.se/amarone-metoden-vinlada",
-        "text": "Amarone är ljuvlig, men de flesta av oss har inte råd att dricka den varje dag. Men det finns råd för det: i denna Vinlåda får du sex olika topprecenserade rött viner, som alla är framställda enligt Amarone-metoden. Genom att torka druvorna före pressning koncentreras mustens rikedom och aromer, så man får ett mjukt, fylligt rött vin med massor av läckert mogen frukt. Vinlådan Amarone-metoden inne"
       }
     ],
     "exempel": [
+      {
+        "titel": "Ripasso Provlåda",
+        "pris": 539.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/ripasso-vinlada",
+        "text": "Provlådan uppdaterades senast den 21-10-2026 Ripasso Provlåda – 6 flaskor lyx till vardagspris Här får du en enastående möjlighet att smaka tre av marknadens mest hyllade Valpolicella Ripasso – och spara stort! Denna provlåda innehåller 6 flaskor top"
+      },
       {
         "titel": "Italiensk Provningslåda",
         "pris": 549.95,
@@ -313,19 +272,12 @@
         "flaskor": 6.0,
         "url": "https://www.supervin.se/spansk-bourgogne-alternativ-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Vad gör man när ens favoritviner från Bourgogne börjar bli alldeles för dyra? Då hittar man fantastiska BOURGOGNE-ALTERNATIV! Ofta kostar de en bråkdel av priset jämfört med Bourgogne, och vi har satt ihop"
-      },
-      {
-        "titel": "Supervin Introprovningslåda",
-        "pris": 949.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/supervin-introsmagekasse",
-        "text": "Välkommen till Supervin! Är du nyfiken på vilka vi är och vad vi kan? Här har vi samlat sex viner som svenska vinälskare inte kan få nog av – från eleganta klassiker till flaskor med massor av personlighet. En imponerande introduktion till vårt sorti"
       }
     ]
   },
   "Philipson Wine": {
     "state": "live",
-    "count": 40,
+    "count": 38,
     "errors": [],
     "utan_flaskantal": 1,
     "slut_i_lager": 0,
@@ -373,10 +325,10 @@
         "text": "Guigal Côte-Rôtie LaLaLaLa Collectors Case — fyra legendariska viner från Rhônedalens absoluta topp Guigal LaLaLaLa Collectors Case är inte bara fyra flaskor i en låda — det är en komplett berättelse om Côte-Rôtie, om syrahdruvans mest monumentala uttryck och om en producent som under decennier definierat vad norra Rhône kan åstadkomma på absolut toppnivå. Maison Guigal är ett av vinvärldens mest ikoniska namn. Med rötterna djupt i Côte-Rôties branta, granitklädda sluttningar har familjen Guigal"
       },
       {
-        "titel": "Smagekasse Weingut Kracher Mystery 37,5 cl (3 fl.)",
-        "pris": 1499.95,
-        "flaskor": 1.5,
-        "text": "Tre flasker sødt guld fra Østrigs mest legendariske dessertvinsproducent – i én overraskelseskasse. Denne mystery case er en enestående mulighed for at dykke ned i universet omkring Weingut Kracher - Østrigs svar på Château d'Yquem og en producent, der gang på gang har fået topkarakterer af Robert Parker, Wine Enthusiast, Falstaff og Wine Spectator (heriblandt de magiske 100 point). Kassen indeholder tre forskellige halvflasker (37,5 cl) af Krachers berømte dessertvine. Sammensætningen varierer "
+        "titel": "Vinlåda Vintage Champagne 3 fl",
+        "pris": 3399.95,
+        "flaskor": 3.0,
+        "text": "Årgångschampagne görs bara när druvorna förtjänar det. Det är champagne med mer tid på jästfällningen, mer djup och mer att berätta, och den här lådan samlar tre av de mest hyllade från 2018 och 2008, från tre av Champagnes främsta namn. Charles Heidsieck Vintage Brut 2018 är en övertygande komplex årgångschampagne med krämig fyllighet och lekfull, frisk mineralitet. Den har fått 96 poäng av både James Suckling och Wine Spectator, kan avnjutas redan nu och har substans för lång lagring. Bollinge"
       }
     ],
     "alkoholfria": 0,
@@ -389,18 +341,18 @@
     ],
     "exempel": [
       {
-        "titel": "Château La Tour de By 50 års Jubileumslåda",
-        "pris": 959.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
-        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
-      },
-      {
         "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
         "pris": 14549.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/collectors-case-ikoniska-kultviner-fraan-guigal-6-fl",
         "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
+      },
+      {
+        "titel": "Château La Tour de By 50 års Jubileumslåda",
+        "pris": 959.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
+        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
       },
       {
         "titel": "Vinlåda Vivino-favoriter 6 fl",
@@ -424,13 +376,6 @@
         "text": "Vinlåda Hyllad Brunello — 6 fl Brunello di Montalcino är ett av Italiens mest eftertraktade och prestigefyllda vinnamn — en appellation där sangiovese-druvan når ett av sina mest koncentrerade, komplexa och lagringsdugliga uttryck. Normalt till prise"
       },
       {
-        "titel": "Vinlåda Vardagsfavoriter 6 fl",
-        "pris": 519.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-vardagsfavoriter-6-fl-1",
-        "text": "Vinlåda Vardagsfavoriter 6 fl Sex handplockade flaskor, sex olika stilar — alla utvalda för att göra vardagen lite godare. Med Vardagsfavoriter får du sex flaskor med fokus på smak, mångsidighet och stor drickglädje — viner som gör det enkelt att hit"
-      },
-      {
         "titel": "Vinlåda Tenuta San Guido Sassicaia 100 P Med Familj 3 fl",
         "pris": 3739.95,
         "flaskor": 3.0,
@@ -443,6 +388,13 @@
         "flaskor": 3.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-tenuta-san-guido-sassicaia-med-familj-3-fl",
         "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset ba"
+      },
+      {
+        "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
+        "pris": 819.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
+        "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
       }
     ]
   },
@@ -559,7 +511,7 @@
   },
   "Vinfolket": {
     "state": "live",
-    "count": 14,
+    "count": 15,
     "errors": [],
     "utan_flaskantal": 2,
     "slut_i_lager": 0,
@@ -594,10 +546,10 @@
       },
       {
         "titel": "Då är rödvin grejen! – 12 flaskor",
-        "pris": 1995.0,
+        "pris": 1775.0,
         "flaskor": 12.0,
         "url": "https://vinfolket.se/vinpaket/da-ar-rodvin-grejen-12-flaskor/",
-        "text": "Då är rödvin grejen! – tolv flaskor. I paketet ingår två flaskor vardera av följande toppdryck, totalt alltså tolv buteljer. * Paschetta Barbera D´Asti. Fylig och mycket generös Barbera. Passar bra till svampmackan eller grytan. Liten familjen gård s"
+        "text": "Då är rödvin grejen! – tolv flaskor. I paketet ingår två flaskor vardera av följande toppdryck, totalt alltså tolv buteljer. * Paschetta Barbera d'Asti. Fylig och mycket generös Barbera. Passar bra till svampmackan eller grytan. Liten familjen gård s"
       },
       {
         "titel": "Santa Marias Guldkorn – 3-pack",
@@ -686,18 +638,18 @@
         "text": "Område: Yecla, Spanien Årgång: 2021 Druva: 100% Monastrell Utseende: Attraktiv ljusrosa färg Doft: Trevliga aromer av jordgubbar och körsbär Smak: Röda frukttonerna. Fräscht, med elegant avslut och bra syra. Lagringspotential: Drickas nu, men kan spa"
       },
       {
-        "titel": "Maset Mim ×6",
-        "pris": 534.0,
-        "flaskor": 6.0,
-        "url": "https://tidblomwines.com/spanien/maset-mim/",
-        "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
-      },
-      {
         "titel": "Château Tour De Luchey ×6",
         "pris": 534.0,
         "flaskor": 6.0,
         "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
         "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
+      },
+      {
+        "titel": "Maset Mim ×6",
+        "pris": 534.0,
+        "flaskor": 6.0,
+        "url": "https://tidblomwines.com/spanien/maset-mim/",
+        "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
       },
       {
         "titel": "Luzon Madax Rosado ×6",
@@ -925,7 +877,7 @@
   },
   "Fine Wine Service": {
     "state": "live",
-    "count": 150,
+    "count": 153,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -933,6 +885,27 @@
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [],
     "exempel": [
+      {
+        "titel": "2024 Comte Henry Coteaux du Giennois ×6",
+        "pris": 1134.0,
+        "flaskor": 6.0,
+        "url": "https://finewineservice.se/produkt/2024-comte-henry-coteaux-du-giennois/",
+        "text": "Coteaux du Giennois är ett område som ligger precis norr om Pouilly Fumé. Coteaux du Giennois södra delar tillhörde tidigare Pouilly Fumé, men på 1980-talet blev det en egen region. Vingårdarna till detta vin ligger precis på gränsen till Pouilly Fum"
+      },
+      {
+        "titel": "2025 Comte Henry Pouilly Fumé ×6",
+        "pris": 1794.0,
+        "flaskor": 6.0,
+        "url": "https://finewineservice.se/produkt/2025-comte-henry-pouilly-fume/",
+        "text": "Vinet Comte Henry Pouilly Fumé görs som alla Comte Henrys viner på 100% Sauvignon Blanc. Efter den manuella skörden får vinet jäsa med hjälp av sin naturliga jäst. Vinet jäses på rostfria tankar och lagras sedan tillsammans med jästfällningen under l"
+      },
+      {
+        "titel": "2025 Comte Henry Pouilly Fumé Les Marnes ×6",
+        "pris": 1794.0,
+        "flaskor": 6.0,
+        "url": "https://finewineservice.se/produkt/2025-comte-henry-pouilly-fume-terroir-marnes/",
+        "text": "Som alla Comte Henrys viner görs detta vin på 100% Sauvignon Blanc. Druvorna till just detta vin kommer från vingårdar med marl jordmån. Marl (”Märgel”) är en kalkhaltig jordmån blandad med lera, som ger mineraldrivna viner med naturlig syra från kal"
+      },
       {
         "titel": "Jullåda Grand Cru",
         "pris": 1499.0,
@@ -967,27 +940,6 @@
         "flaskor": 6.0,
         "url": "https://finewineservice.se/produkt/2024-domaine-bott-crozes-hermitage-rouge/",
         "text": "Domaine Bott Crozes-Hermitage görs på 100% Syrah. Druvorna skördas för hand och sorteras därefter, både ute i vingården och vid ankomst till vineriet. Druvorna avstjälkas och kallmaceration sker i temperaturkontrollerade rostfria ståltankar. Jäsninge"
-      },
-      {
-        "titel": "2024 Domaine Bott First Flight Syrah ×6",
-        "pris": 1674.0,
-        "flaskor": 6.0,
-        "url": "https://finewineservice.se/produkt/2024-domaine-bott-first-flight-syrah/",
-        "text": "Domaine Bott First Flight görs på 100% Syrah. Druvorna skördas för hand och sorteras därefter, både ute i vingården och vid ankomst till vineriet. Druvorna avstjälkas och kallmaceration sker i temperaturkontrollerade rostfria ståltankar. Jäsningen in"
-      },
-      {
-        "titel": "2024 Domaine Bott Condrieu ×6",
-        "pris": 3774.0,
-        "flaskor": 6.0,
-        "url": "https://finewineservice.se/produkt/2024-domaine-bott-condrieu/",
-        "text": "Domaine Bott Condrieu görs på 100% Viognier. Druvorna skördas för hand och sorteras direkt ute i vingården. De pressas sedan som hela klasar. Musten får klarna genom kylning. Vinet jäser på 500 L gamla ekfat och lagras därefter i åtta månader på samm"
-      },
-      {
-        "titel": "2024 Domaine Bott Saint-Joseph Blanc ×6",
-        "pris": 2514.0,
-        "flaskor": 6.0,
-        "url": "https://finewineservice.se/produkt/2024-domaine-bott-saint-joseph-blanc/",
-        "text": "Saint Joseph Blanc görs på en druvblandning bestående av 70% Roussanne och 30% Marsanne. Druvorna skördas för hand och pressas som hela klasar. Musten får klarna genom sedimentering i kyla och tappas sedan om. Vinet jäser på 500 L gamla ekfat och lag"
       }
     ]
   },
@@ -1003,10 +955,10 @@
   },
   "Systembolaget": {
     "state": "live",
-    "count": 14,
+    "count": 15,
     "stats": {
-      "sokta": 560,
-      "hittade": 14,
+      "sokta": 563,
+      "hittade": 15,
       "i_lager": 0,
       "fel": 0
     },
@@ -1024,7 +976,7 @@
         "Helsingborg Söder": 0,
         "Drottninggatan 18": 0,
         "Berga": 0,
-        "Råå": 17
+        "Råå": 6
       }
     },
     "lagersvar": [
@@ -1173,6 +1125,28 @@
           "other_vintage": false,
           "assortment": "Ordervaror",
           "url": "https://www.systembolaget.se/produkt/vin/qm-alvarinho-vinhas-velhas-7461801/",
+          "stock": {
+            "Helsingborg Söder": 0,
+            "Drottninggatan 18": 0,
+            "Berga": 0,
+            "Råå": 0
+          },
+          "in_stock_city": false,
+          "in_store_assortment": false,
+          "score": 1.0
+        }
+      },
+      {
+        "vin": "Luzon Altos De Luzon ×6",
+        "butik": "Tidblom Wines",
+        "sb": {
+          "name": "Bodegas Luzon – Altos de Luzon Monastrell",
+          "number": "9508701",
+          "price": 170.0,
+          "vintage": "2023",
+          "other_vintage": false,
+          "assortment": "Tillfälligt sortiment",
+          "url": "https://www.systembolaget.se/produkt/vin/altos-de-luzon-monastrell-9508701/",
           "stock": {
             "Helsingborg Söder": 0,
             "Drottninggatan 18": 0,
