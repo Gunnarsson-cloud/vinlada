@@ -341,18 +341,18 @@
     ],
     "exempel": [
       {
-        "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
-        "pris": 14549.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/collectors-case-ikoniska-kultviner-fraan-guigal-6-fl",
-        "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
-      },
-      {
         "titel": "Château La Tour de By 50 års Jubileumslåda",
         "pris": 959.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
         "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
+      },
+      {
+        "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
+        "pris": 14549.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/collectors-case-ikoniska-kultviner-fraan-guigal-6-fl",
+        "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
       },
       {
         "titel": "Vinlåda Vivino-favoriter 6 fl",
@@ -390,11 +390,11 @@
         "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset ba"
       },
       {
-        "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
-        "pris": 819.95,
+        "titel": "Vinlåda Resa genom Bordeaux 6 fl",
+        "pris": 809.95,
         "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
-        "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
+        "url": "https://philipsonwine.se/produkter/vinlaada-resa-genom-bordeaux-6-fl",
+        "text": "En resa genom Bordeaux i sex flaskor, från vänstra stranden till den högra. Handplockad av oss som handlat med regionens slott i nästan 40 år. Vi börjar i Haut-Médoc med tre klassiska uttryck: Château La Tonnelle 2020 (cru bourgeois), La Closerie de "
       }
     ]
   },
@@ -402,7 +402,7 @@
     "state": "live",
     "count": 39,
     "errors": [],
-    "utan_flaskantal": 7,
+    "utan_flaskantal": 8,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [
       {
@@ -425,11 +425,6 @@
         "text": "Beställ Fransk Rödvinsmix Bordeaux och Rhône. Rustika och fruktiga franska rödviner i en genomtänkt mix. Smidig hemleverans i hela Sverige."
       },
       {
-        "titel": "Blandlåda Kompletta blandådan för höstens grytor",
-        "url": "https://nordiskavin.se/store/kompletta-paketet-for-hostkvallen",
-        "text": "Beställ kompletta lådan med viner smidigt på nätet. Se pris och lagerstatus. Upptäck en hållbar blandlåda med franska certifierade viner med snabb hemleverans till dörren."
-      },
-      {
         "titel": "Blandlåda Rosé från södra Frankrike till Toscana, Upptäckarlåda!",
         "url": "https://nordiskavin.se/store/fransk-och-italiensk-rosefavorit-blandlada",
         "text": "Beställ roséviner från Provence och Toscana smidigt på nätet. Se pris och lagerstatus. Upptäck noga utvalda roséviner från Frankrike och Italien med snabb hemleverans till dörren."
@@ -448,6 +443,16 @@
         "titel": "Blandlåda Topprankad Appassimento, premiumlådan från Italien.",
         "url": "https://nordiskavin.se/store/duca-di-saragnano-leggermente-appassite-blandlada",
         "text": "Beställ Topprankad Appassimento smidigt på nätet. Se pris och lagerstatus. Njut av fylliga italienska viner med upp till 98 poäng med snabb hemleverans till dörren."
+      },
+      {
+        "titel": "Blandlåda Nya stora Appassimentolådan, Legami",
+        "url": "https://nordiskavin.se/store/storsta-appassimento-legami",
+        "text": "Beställ Appassimento Favoriter smidigt på nätet. Se pris och lagerstatus. Mjuka och fylliga italienska rödviner med snabb hemleverans till dörren."
+      },
+      {
+        "titel": "Blandlåda Mousserande favoriter med Prosecco och Blanc de Blancs",
+        "url": "https://nordiskavin.se/store/mousserande-med-prosecco-och-blanc-de-blancs-dacci",
+        "text": "Beställ mousserande viner blandlåda smidigt på nätet. Se pris och lagerstatus. Upptäck en krispig mix av fransk Blanc de Blancs och Prosecco med snabb hemleverans till dörren."
       }
     ],
     "exempel": [
@@ -955,10 +960,10 @@
   },
   "Systembolaget": {
     "state": "live",
-    "count": 15,
+    "count": 14,
     "stats": {
       "sokta": 563,
-      "hittade": 15,
+      "hittade": 14,
       "i_lager": 0,
       "fel": 0
     },
@@ -976,7 +981,7 @@
         "Helsingborg Söder": 0,
         "Drottninggatan 18": 0,
         "Berga": 0,
-        "Råå": 6
+        "Råå": 4
       }
     },
     "lagersvar": [
@@ -1159,28 +1164,6 @@
         }
       },
       {
-        "vin": "Luzon Altos De Luzon ×6",
-        "butik": "Tidblom Wines",
-        "sb": {
-          "name": "Bodegas Luzon – Altos de Luzon Monastrell",
-          "number": "9508701",
-          "price": 170.0,
-          "vintage": "2023",
-          "other_vintage": false,
-          "assortment": "Tillfälligt sortiment",
-          "url": "https://www.systembolaget.se/produkt/vin/altos-de-luzon-monastrell-9508701/",
-          "stock": {
-            "Helsingborg Söder": 0,
-            "Drottninggatan 18": 0,
-            "Berga": 0,
-            "Råå": 0
-          },
-          "in_stock_city": false,
-          "in_store_assortment": false,
-          "score": 1.0
-        }
-      },
-      {
         "vin": "Post House Black Mail ×6",
         "butik": "Tidblom Wines",
         "sb": {
@@ -1295,12 +1278,12 @@
         "butik": "Tidblom Wines",
         "sb": {
           "name": "Champagne Bruno Roulot – Bruno Roulot Millésime",
-          "number": "7761701",
-          "price": 584.0,
+          "number": "7229601",
+          "price": 740.0,
           "vintage": "2018",
           "other_vintage": false,
           "assortment": "Ordervaror",
-          "url": "https://www.systembolaget.se/produkt/vin/bruno-roulot-millesime-7761701/",
+          "url": "https://www.systembolaget.se/produkt/vin/bruno-roulot-millesime-7229601/",
           "stock": {
             "Helsingborg Söder": 0,
             "Drottninggatan 18": 0,
