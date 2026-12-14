@@ -163,10 +163,10 @@
   },
   "Supervin": {
     "state": "live",
-    "count": 39,
+    "count": 40,
     "errors": [],
     "utan_flaskantal": 4,
-    "slut_i_lager": 14,
+    "slut_i_lager": 15,
     "fa_flaskor_exempel": [
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
@@ -188,7 +188,7 @@
       },
       {
         "titel": "Champagne Premium Provningslåda",
-        "pris": 3679.95,
+        "pris": 3709.95,
         "flaskor": 2.0,
         "text": "Går du alltid den extra milen för att få en extraordinär vinupplevelse? – Då är den här lådan med bubbel något för dig! Inte vilket bubbel som helst, utan världens bästa bubbel Champagne! Ge dig i kast med en förstklassig Champagne-provlåda med vintage, Premier Cru och Grand Cru Champagne i långa banor! Prova en makalös Champagne som kan få även den största Champagne-kritikern att bli knäsvag. Är du nybörjare och vill lära dig mer om den underbara värld som är Champagne, eller är du väl bekant m"
       }
@@ -219,7 +219,7 @@
     "exempel": [
       {
         "titel": "Ripasso Provlåda",
-        "pris": 539.95,
+        "pris": 1289.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/ripasso-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Ripasso Provlåda – 6 flaskor lyx till vardagspris Här får du en enastående möjlighet att smaka tre av marknadens mest hyllade Valpolicella Ripasso – och spara stort! Denna provlåda innehåller 6 flaskor top"
@@ -254,17 +254,10 @@
       },
       {
         "titel": "Triple Threat Provlåda",
-        "pris": 769.95,
+        "pris": 779.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/triple-threat-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Trippelt hot… Tre viner som utmanar alla andra på pris. Om inte övriga producenter skärper sig får dessa tre viner konkurrenterna att skämmas. Riesling, Chardonnay och Sauvignon Blanc i världsklass från to"
-      },
-      {
-        "titel": "Jul Provlåda",
-        "pris": 1079.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/jul-vinlada",
-        "text": "Julen kräver god mat. Och god mat kräver riktigt gott vin! Därför har vi samlat sex av våra största julfavoriter i en provlåda som tar dig hela vägen från de första festliga bubblorna till portvinet efter middagen – med toppbetyg ända upp till 95 poä"
       },
       {
         "titel": "Spansk Bourgogne Alternativ Provningslåda",
@@ -272,6 +265,13 @@
         "flaskor": 6.0,
         "url": "https://www.supervin.se/spansk-bourgogne-alternativ-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Vad gör man när ens favoritviner från Bourgogne börjar bli alldeles för dyra? Då hittar man fantastiska BOURGOGNE-ALTERNATIV! Ofta kostar de en bråkdel av priset jämfört med Bourgogne, och vi har satt ihop"
+      },
+      {
+        "titel": "Supervin Introprovningslåda",
+        "pris": 949.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/supervin-introsmagekasse",
+        "text": "Välkommen till Supervin! Är du nyfiken på vilka vi är och vad vi kan? Här har vi samlat sex viner som svenska vinälskare inte kan få nog av – från eleganta klassiker till flaskor med massor av personlighet. En imponerande introduktion till vårt sorti"
       }
     ]
   },
@@ -341,25 +341,18 @@
     ],
     "exempel": [
       {
-        "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
-        "pris": 14549.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/collectors-case-ikoniska-kultviner-fraan-guigal-6-fl",
-        "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
-      },
-      {
-        "titel": "Vinlåda Hyllad Brunello 6 fl",
-        "pris": 1699.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-hyllad-brunello-6-fl",
-        "text": "Vinlåda Hyllad Brunello — 6 fl Brunello di Montalcino är ett av Italiens mest eftertraktade och prestigefyllda vinnamn — en appellation där sangiovese-druvan når ett av sina mest koncentrerade, komplexa och lagringsdugliga uttryck. Normalt till prise"
-      },
-      {
         "titel": "Château La Tour de By 50 års Jubileumslåda",
         "pris": 959.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
         "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
+      },
+      {
+        "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
+        "pris": 14549.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/collectors-case-ikoniska-kultviner-fraan-guigal-6-fl",
+        "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
       },
       {
         "titel": "Vinlåda Vivino-favoriter 6 fl",
@@ -376,6 +369,13 @@
         "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
       },
       {
+        "titel": "Vinlåda Hyllad Brunello 6 fl",
+        "pris": 1699.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-hyllad-brunello-6-fl",
+        "text": "Vinlåda Hyllad Brunello — 6 fl Brunello di Montalcino är ett av Italiens mest eftertraktade och prestigefyllda vinnamn — en appellation där sangiovese-druvan når ett av sina mest koncentrerade, komplexa och lagringsdugliga uttryck. Normalt till prise"
+      },
+      {
         "titel": "Vinlåda Tenuta San Guido Sassicaia 100 P Med Familj 3 fl",
         "pris": 3739.95,
         "flaskor": 3.0,
@@ -383,18 +383,18 @@
         "text": "Vinlåda Tenuta San Guido — Sassicaia och hela familjen Det finns vinhus som gör bra vin. Och sedan finns det Tenuta San Guido — det legendariska gods i Bolgheri som en gång för alltid förändrade omvärldens syn på italiensk vinframställning och som se"
       },
       {
-        "titel": "Vinlåda Tenuta San Guido Sassicaia med familj 3 fl",
-        "pris": 3659.95,
-        "flaskor": 3.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-tenuta-san-guido-sassicaia-med-familj-3-fl",
-        "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset ba"
-      },
-      {
         "titel": "Vinlåda Resa genom Bordeaux 6 fl",
         "pris": 809.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-resa-genom-bordeaux-6-fl",
         "text": "En resa genom Bordeaux i sex flaskor, från vänstra stranden till den högra. Handplockad av oss som handlat med regionens slott i nästan 40 år. Vi börjar i Haut-Médoc med tre klassiska uttryck: Château La Tonnelle 2020 (cru bourgeois), La Closerie de "
+      },
+      {
+        "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
+        "pris": 819.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
+        "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
       }
     ]
   },
@@ -882,7 +882,7 @@
   },
   "Fine Wine Service": {
     "state": "live",
-    "count": 153,
+    "count": 151,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -892,7 +892,7 @@
     "exempel": [
       {
         "titel": "2024 Comte Henry Coteaux du Giennois ×6",
-        "pris": 1134.0,
+        "pris": 1194.0,
         "flaskor": 6.0,
         "url": "https://finewineservice.se/produkt/2024-comte-henry-coteaux-du-giennois/",
         "text": "Coteaux du Giennois är ett område som ligger precis norr om Pouilly Fumé. Coteaux du Giennois södra delar tillhörde tidigare Pouilly Fumé, men på 1980-talet blev det en egen region. Vingårdarna till detta vin ligger precis på gränsen till Pouilly Fum"
@@ -960,10 +960,10 @@
   },
   "Systembolaget": {
     "state": "live",
-    "count": 13,
+    "count": 14,
     "stats": {
-      "sokta": 563,
-      "hittade": 13,
+      "sokta": 561,
+      "hittade": 14,
       "i_lager": 0,
       "fel": 0
     },
@@ -1130,6 +1130,28 @@
           "other_vintage": false,
           "assortment": "Ordervaror",
           "url": "https://www.systembolaget.se/produkt/vin/qm-alvarinho-vinhas-velhas-7461801/",
+          "stock": {
+            "Helsingborg Söder": 0,
+            "Drottninggatan 18": 0,
+            "Berga": 0,
+            "Råå": 0
+          },
+          "in_stock_city": false,
+          "in_store_assortment": false,
+          "score": 1.0
+        }
+      },
+      {
+        "vin": "Luzon Altos De Luzon ×6",
+        "butik": "Tidblom Wines",
+        "sb": {
+          "name": "Bodegas Luzon – Altos de Luzon Monastrell",
+          "number": "9508701",
+          "price": 170.0,
+          "vintage": "2023",
+          "other_vintage": false,
+          "assortment": "Tillfälligt sortiment",
+          "url": "https://www.systembolaget.se/produkt/vin/altos-de-luzon-monastrell-9508701/",
           "stock": {
             "Helsingborg Söder": 0,
             "Drottninggatan 18": 0,
