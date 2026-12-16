@@ -163,10 +163,10 @@
   },
   "Supervin": {
     "state": "live",
-    "count": 41,
+    "count": 39,
     "errors": [],
-    "utan_flaskantal": 4,
-    "slut_i_lager": 14,
+    "utan_flaskantal": 3,
+    "slut_i_lager": 16,
     "fa_flaskor_exempel": [
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
@@ -176,13 +176,13 @@
       },
       {
         "titel": "3 x topprecenserade Champagner Provlåda",
-        "pris": 1359.95,
+        "pris": 2159.95,
         "flaskor": 3.0,
         "text": "Nu får du en helt extraordinär möjlighet! Vi har samlat tre av våra absolut bästa förslag på Champagne. En Vinlåda, där du får möjlighet att uppleva topprankad Champagne – Champagne som hyllats av flera vinexperter, men där priset på magiskt vis hållits nere på en nivå som tidigare känts helt orimlig för Champagne i den här kvaliteten! Det rör sig om Vintage Grand Cru Champagne som säljs under Premier Cru-etikett – något som uteslutande kommer dig till godo! Kvaliteten från Grand Cru, men priset"
       },
       {
         "titel": "Bourgogne och Champagne-lådan",
-        "pris": 1659.95,
+        "pris": 2599.95,
         "flaskor": 2.0,
         "text": "Provlådan uppdaterades senast den 21-10-2026 En provlåda fylld med Champagne och Bourgogne, JA TACK! – 6 olika flaskor från två av världens mest eftertraktade vinområden. Och se bara vad du får med i den här nya provlådan… Du får världens överlägset mest populära och ikoniska Champagne, Moët & Chandon Imperial Brut. Med starkt sällskap av Martel Prestige Brut med 95 poäng och \"TOPLISTET - BEDSTE BOBLER: Champagne under 200 kroner\" hos Flaskehalsen. Vi fortsätter vidare till Bourgogne, där du kan"
       },
@@ -196,24 +196,19 @@
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [
       {
-        "titel": "Nyårslåda - Champagne",
-        "url": "https://www.supervin.se/nyarslada-champagne",
-        "text": "Den perfekta Champagne-trion till nyårsafton! Krispig och frisk 1er Cru till kungens nyårstal, djup och komplex Grand Cru till middagen samt ljuvlig, söt doux -Champagne till kransekakan kl. 24.00. Vi har handplockat 3 av våra bästa Champagner och samlat dem i en Vinlåda som matchar hela manuskriptet för nyårsafton, och som garanterat kommer att slå benen undan för dina gäster. Obs. Vi har bara få"
-      },
-      {
         "titel": "Pinot Noir verden rundt provlåda",
         "url": "https://www.supervin.se/pinot-noir-varlden-runt-vinlada",
         "text": "Provlådan är uppdaterad den 03/12-2026 Följ med jorden runt på en upptäcktsresa med Pinot! Vi ska besöka 6 olika toppområden runt om i världen där man bemästrar den delikata, tunnskaliga druvan Pinot Noir. Vi börjar i Pinot-epicentret Bourgogne, där du får vad som nog är Danmarks bästa köp hos Prosper Maufoux. Därefter går bussen till kultproducenten Hanspeter Ziereisen i Baden, där hans vingård T"
       },
       {
+        "titel": "Nyårslåda - Champagne",
+        "url": "https://www.supervin.se/nyarslada-champagne",
+        "text": "Den perfekta Champagne-trion till nyårsafton! Krispig och frisk 1er Cru till kungens nyårstal, djup och komplex Grand Cru till middagen samt ljuvlig, söt doux -Champagne till kransekakan kl. 24.00. Vi har handplockat 3 av våra bästa Champagner och samlat dem i en Vinlåda som matchar hela manuskriptet för nyårsafton, och som garanterat kommer att slå benen undan för dina gäster. Obs. Vi har bara få"
+      },
+      {
         "titel": "Tesch Tasting Box 2020 & Liveprovning",
         "url": "https://www.supervin.se/tesch-tasting-box-2020-live-provning",
         "text": "EXKLUSIV ONLINEPROVNING med en av Tysklands största Riesling‑producenter! Legenden Martin Tesch från Nahe kommer personligen att guida dig genom sin topprankade kollektion av kultviner i den fantastiska nya årgången 2020. Praktisk info: Se eller återse provningen i sin helhet högst upp på sidan. Vinlådan innehåller: 6 provflaskor samt ett elegant häfte som introducerar dig till lådans enskilda vin"
-      },
-      {
-        "titel": "Black Box 12 st Blandlåda",
-        "url": "https://www.supervin.se/black-box-12-st-mixlada",
-        "text": "12 olika viner - till EXTRA EXTRA nedsatt pris - i samma låda. Det blir övervägande rött vin, men det kan absolut också finnas flera vita viner, portvin, dessertvin, mousserande eller champagne i lådan. Enstaka flaskor i lådan kan ha en skadad etikett. Observera att om du köper två lådor kommer du att få fler dubbletter."
       }
     ],
     "exempel": [
@@ -246,6 +241,13 @@
         "text": "Provlådan uppdaterades senast den 21-10-2026 Riesling Provlåda – 6 stjärnskott från Tyskland, Österrike och Frankrike. Gillar du krispig syra, blommiga aromer och mineralisk elegans? Då är denna Riesling Provlåda ett sant paradis! Här får du 6 toppre"
       },
       {
+        "titel": "Ziereisen Provlåda",
+        "pris": 1419.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/rudi-ruttger-tour-de-pfalz-vinlada",
+        "text": "För första gången någonsin har vi samlat 6 olika små restpartier från kultvinmakaren Hans Peter Ziereisen och skapat \"Ziereisen\"-Vinlåda. Här får du möjlighet att uppleva 6 olika röd- och vitviner som har tagit hela världen med storm. Något av det me"
+      },
+      {
         "titel": "Triple Threat Provlåda",
         "pris": 779.95,
         "flaskor": 6.0,
@@ -253,31 +255,24 @@
         "text": "Provlådan uppdaterades senast den 21-10-2026 Trippelt hot… Tre viner som utmanar alla andra på pris. Om inte övriga producenter skärper sig får dessa tre viner konkurrenterna att skämmas. Riesling, Chardonnay och Sauvignon Blanc i världsklass från to"
       },
       {
-        "titel": "Spansk Bourgogne Alternativ Provningslåda",
-        "pris": 889.95,
+        "titel": "Jul Provlåda",
+        "pris": 849.95,
         "flaskor": 6.0,
-        "url": "https://www.supervin.se/spansk-bourgogne-alternativ-vinlada",
-        "text": "Provlådan uppdaterades senast den 21-10-2026 Vad gör man när ens favoritviner från Bourgogne börjar bli alldeles för dyra? Då hittar man fantastiska BOURGOGNE-ALTERNATIV! Ofta kostar de en bråkdel av priset jämfört med Bourgogne, och vi har satt ihop"
+        "url": "https://www.supervin.se/jul-vinlada",
+        "text": "Julen kräver god mat. Och god mat kräver riktigt gott vin! Därför har vi samlat sex av våra största julfavoriter i en provlåda som tar dig hela vägen från de första festliga bubblorna till portvinet efter middagen – med toppbetyg ända upp till 95 poä"
       },
       {
-        "titel": "Supervin Introprovningslåda",
-        "pris": 949.95,
+        "titel": "Bordeaux Krislådan",
+        "pris": 849.95,
         "flaskor": 6.0,
-        "url": "https://www.supervin.se/supervin-introsmagekasse",
-        "text": "Välkommen till Supervin! Är du nyfiken på vilka vi är och vad vi kan? Här har vi samlat sex viner som svenska vinälskare inte kan få nog av – från eleganta klassiker till flaskor med massor av personlighet. En imponerande introduktion till vårt sorti"
-      },
-      {
-        "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
-        "pris": 959.95,
-        "flaskor": 3.0,
-        "url": "https://www.supervin.se/tesch-riesling-karthauser-commissaire-nahe-2024-3-pack",
-        "text": "“With the 2024 vintage, Johannes Tesch and his young team vinified the grapes from this exceptional vineyard as a standalone Riesling for the very first time … A true gem has been created here.” – Weingut Tesch One Tesch Riesling to rule them all. Va"
+        "url": "https://www.supervin.se/bordeaux-krisladan",
+        "text": "Provlådan uppdaterades senast den 11-12-2026 Vi har efter hand haft många olika versioner av den här provlådan under de senaste 2 åren, då Bordeaux-krisen har rasat. Slutsåld gång på gång, men nu har vi satt ihop vad som nog är den mest häpnadsväckan"
       }
     ]
   },
   "Philipson Wine": {
     "state": "live",
-    "count": 38,
+    "count": 39,
     "errors": [],
     "utan_flaskantal": 1,
     "slut_i_lager": 0,
@@ -313,16 +308,16 @@
         "text": "Tre av Bordeaux största slott i en och samma låda, alla från Médoc-halvön. Två Pauillac från den utmärkta årgången 2020 och en Saint-Julien från 2022, tre olika uttryck av vad som gör vänstra stranden till vinvärldens referens. Château Lynch-Bages 2020 (5:e cru, Pauillac) är mörk, fruktrik och fyllig, och räknas ofta som en “super second”, ett slott som spelar i samma liga som andra cru. Den har fått 95–97 poäng hos Falstaff och 95 hos Tim Atkin. Château Pontet-Canet 2020 (5:e cru, Pauillac) odl"
       },
       {
+        "titel": "Vinlåda Vintage Champagne 3 fl",
+        "pris": 3329.95,
+        "flaskor": 3.0,
+        "text": "Årgångschampagne görs bara när druvorna förtjänar det. Det är champagne med mer tid på jästfällningen, mer djup och mer att berätta, och den här lådan samlar tre av de mest hyllade från 2018 och 2008, från tre av Champagnes främsta namn. Charles Heidsieck Vintage Brut 2018 är en övertygande komplex årgångschampagne med krämig fyllighet och lekfull, frisk mineralitet. Den har fått 96 poäng av både James Suckling och Wine Spectator, kan avnjutas redan nu och har substans för lång lagring. Bollinge"
+      },
+      {
         "titel": "Vinlåda Chablis 1. Cru 3 fl",
         "pris": 1219.95,
         "flaskor": 3.0,
         "text": "Tre 1. Cru från Chablis i samma låda, ett smart sätt att uppleva hur mark, årgång och producent formar chardonnay. Två av vinerna kommer från La Chablisienne, kooperativet med tillgång till några av Chablis bästa vingårdar, och en från den unga stjärnproducenten Charly Nicolle. I lådan finns 2020 L’Homme Mort från La Chablisienne, en elegant och komplex 1. Cru från Fourchaume-området med toner av hasselnöt, persika och citron. Därtill 2018 Côte de Léchet, också från La Chablisienne och den äldst"
-      },
-      {
-        "titel": "Vinlåda Vintage Champagne 3 fl",
-        "pris": 3399.95,
-        "flaskor": 3.0,
-        "text": "Årgångschampagne görs bara när druvorna förtjänar det. Det är champagne med mer tid på jästfällningen, mer djup och mer att berätta, och den här lådan samlar tre av de mest hyllade från 2018 och 2008, från tre av Champagnes främsta namn. Charles Heidsieck Vintage Brut 2018 är en övertygande komplex årgångschampagne med krämig fyllighet och lekfull, frisk mineralitet. Den har fått 96 poäng av både James Suckling och Wine Spectator, kan avnjutas redan nu och har substans för lång lagring. Bollinge"
       },
       {
         "titel": "2021 Guigal Côte-Rôtie LaLa's Wooden Case 3 btls",
@@ -383,18 +378,18 @@
         "text": "Vinlåda Tenuta San Guido — Sassicaia och hela familjen Det finns vinhus som gör bra vin. Och sedan finns det Tenuta San Guido — det legendariska gods i Bolgheri som en gång för alltid förändrade omvärldens syn på italiensk vinframställning och som se"
       },
       {
-        "titel": "Vinlåda Resa genom Bordeaux 6 fl",
-        "pris": 809.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-resa-genom-bordeaux-6-fl",
-        "text": "En resa genom Bordeaux i sex flaskor, från vänstra stranden till den högra. Handplockad av oss som handlat med regionens slott i nästan 40 år. Vi börjar i Haut-Médoc med tre klassiska uttryck: Château La Tonnelle 2020 (cru bourgeois), La Closerie de "
-      },
-      {
         "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
         "pris": 819.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
         "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
+      },
+      {
+        "titel": "Vinlåda Resa genom Bordeaux 6 fl",
+        "pris": 809.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-resa-genom-bordeaux-6-fl",
+        "text": "En resa genom Bordeaux i sex flaskor, från vänstra stranden till den högra. Handplockad av oss som handlat med regionens slott i nästan 40 år. Vi börjar i Haut-Médoc med tre klassiska uttryck: Château La Tonnelle 2020 (cru bourgeois), La Closerie de "
       }
     ]
   },
@@ -586,7 +581,7 @@
       },
       {
         "titel": "Månadens Vinlåda - 6 flaskor",
-        "pris": 995.0,
+        "pris": 1150.0,
         "flaskor": 6.0,
         "url": "https://vinfolket.se/vinpaket/manadens-vinlada-6-flaskor/",
         "text": "NYHET: Oktober månads vinlåda är här! – innehållande sex flaskor. 995 kronor inklusive frakt!* En flaska Fattoria Montepescini ”Levante”. En underbar ”supertoscana” som påminner om ett bra vin från Montalcino, vilket för övrigt ligger några kullar bo"
@@ -643,18 +638,18 @@
         "text": "Område: Yecla, Spanien Årgång: 2021 Druva: 100% Monastrell Utseende: Attraktiv ljusrosa färg Doft: Trevliga aromer av jordgubbar och körsbär Smak: Röda frukttonerna. Fräscht, med elegant avslut och bra syra. Lagringspotential: Drickas nu, men kan spa"
       },
       {
-        "titel": "Château Tour De Luchey ×6",
-        "pris": 534.0,
-        "flaskor": 6.0,
-        "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
-        "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
-      },
-      {
         "titel": "Maset Mim ×6",
         "pris": 534.0,
         "flaskor": 6.0,
         "url": "https://tidblomwines.com/spanien/maset-mim/",
         "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
+      },
+      {
+        "titel": "Château Tour De Luchey ×6",
+        "pris": 534.0,
+        "flaskor": 6.0,
+        "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
+        "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
       },
       {
         "titel": "Luzon Madax Rosado ×6",
