@@ -166,7 +166,7 @@
     "count": 39,
     "errors": [],
     "utan_flaskantal": 3,
-    "slut_i_lager": 16,
+    "slut_i_lager": 18,
     "fa_flaskor_exempel": [
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
@@ -235,7 +235,7 @@
       },
       {
         "titel": "Riesling Provlåda",
-        "pris": 709.95,
+        "pris": 1479.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/riesling-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Riesling Provlåda – 6 stjärnskott från Tyskland, Österrike och Frankrike. Gillar du krispig syra, blommiga aromer och mineralisk elegans? Då är denna Riesling Provlåda ett sant paradis! Här får du 6 toppre"
@@ -272,7 +272,7 @@
   },
   "Philipson Wine": {
     "state": "live",
-    "count": 39,
+    "count": 40,
     "errors": [],
     "utan_flaskantal": 1,
     "slut_i_lager": 0,
@@ -320,10 +320,10 @@
         "text": "Tre 1. Cru från Chablis i samma låda, ett smart sätt att uppleva hur mark, årgång och producent formar chardonnay. Två av vinerna kommer från La Chablisienne, kooperativet med tillgång till några av Chablis bästa vingårdar, och en från den unga stjärnproducenten Charly Nicolle. I lådan finns 2020 L’Homme Mort från La Chablisienne, en elegant och komplex 1. Cru från Fourchaume-området med toner av hasselnöt, persika och citron. Därtill 2018 Côte de Léchet, också från La Chablisienne och den äldst"
       },
       {
-        "titel": "2021 Guigal Côte-Rôtie LaLa's Wooden Case 3 btls",
-        "pris": 15229.95,
-        "flaskor": 3.0,
-        "text": "Guigal Côte-Rôtie LaLaLaLa Collectors Case — fyra legendariska viner från Rhônedalens absoluta topp Guigal LaLaLaLa Collectors Case är inte bara fyra flaskor i en låda — det är en komplett berättelse om Côte-Rôtie, om syrahdruvans mest monumentala uttryck och om en producent som under decennier definierat vad norra Rhône kan åstadkomma på absolut toppnivå. Maison Guigal är ett av vinvärldens mest ikoniska namn. Med rötterna djupt i Côte-Rôties branta, granitklädda sluttningar har familjen Guigal"
+        "titel": "Smagekasse Weingut Kracher Mystery 37,5 cl (3 fl.)",
+        "pris": 1499.95,
+        "flaskor": 1.5,
+        "text": "Tre flasker sødt guld fra Østrigs mest legendariske dessertvinsproducent – i én overraskelseskasse. Denne mystery case er en enestående mulighed for at dykke ned i universet omkring Weingut Kracher - Østrigs svar på Château d'Yquem og en producent, der gang på gang har fået topkarakterer af Robert Parker, Wine Enthusiast, Falstaff og Wine Spectator (heriblandt de magiske 100 point). Kassen indeholder tre forskellige halvflasker (37,5 cl) af Krachers berømte dessertvine. Sammensætningen varierer "
       }
     ],
     "alkoholfria": 0,
@@ -336,18 +336,18 @@
     ],
     "exempel": [
       {
-        "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
-        "pris": 14549.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/collectors-case-ikoniska-kultviner-fraan-guigal-6-fl",
-        "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
-      },
-      {
         "titel": "Château La Tour de By 50 års Jubileumslåda",
         "pris": 959.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
         "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
+      },
+      {
+        "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
+        "pris": 14549.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/collectors-case-ikoniska-kultviner-fraan-guigal-6-fl",
+        "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
       },
       {
         "titel": "Vinlåda Vivino-favoriter 6 fl",
@@ -371,6 +371,13 @@
         "text": "Vinlåda Hyllad Brunello — 6 fl Brunello di Montalcino är ett av Italiens mest eftertraktade och prestigefyllda vinnamn — en appellation där sangiovese-druvan når ett av sina mest koncentrerade, komplexa och lagringsdugliga uttryck. Normalt till prise"
       },
       {
+        "titel": "Vinlåda Prisvärd Champagne 6 fl",
+        "pris": 1729.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-prisvard-champagne-6-fl",
+        "text": "Vinlåda Prisvärd Champagne 6 fl. Champagne är inte bara ett vin — det är ett tillstånd. En känsla av finesse, av bubblor som stiger, av ögonblick som lyfter. Den här vinlådan är skapad för dig som vill utforska Champagnens värld på riktigt, utan att "
+      },
+      {
         "titel": "Vinlåda Tenuta San Guido Sassicaia 100 P Med Familj 3 fl",
         "pris": 3739.95,
         "flaskor": 3.0,
@@ -383,13 +390,6 @@
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
         "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
-      },
-      {
-        "titel": "Vinlåda Resa genom Bordeaux 6 fl",
-        "pris": 809.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-resa-genom-bordeaux-6-fl",
-        "text": "En resa genom Bordeaux i sex flaskor, från vänstra stranden till den högra. Handplockad av oss som handlat med regionens slott i nästan 40 år. Vi börjar i Haut-Médoc med tre klassiska uttryck: Château La Tonnelle 2020 (cru bourgeois), La Closerie de "
       }
     ]
   },
@@ -584,7 +584,7 @@
         "pris": 1150.0,
         "flaskor": 6.0,
         "url": "https://vinfolket.se/vinpaket/manadens-vinlada-6-flaskor/",
-        "text": "NYHET: Oktober månads vinlåda är här! – innehållande sex flaskor. 995 kronor inklusive frakt!* En flaska Fattoria Montepescini ”Levante”. En underbar ”supertoscana” som påminner om ett bra vin från Montalcino, vilket för övrigt ligger några kullar bo"
+        "text": "NYHET: Decemaber månads vinlåda är här! – innehållande sex flaskor. 1150 kronor inklusive frakt!* En flaska Paschetta Barbera D´Asti. Klassisk Barbera ifrån kommunen Asti. * En flaska Paschetta Nizza. Bästa området för Barbera? I Nizza blir vinerna s"
       },
       {
         "titel": "Pink Passion - Rosépaket",
@@ -697,7 +697,7 @@
   },
   "Vinibutik": {
     "state": "live",
-    "count": 45,
+    "count": 44,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -955,10 +955,10 @@
   },
   "Systembolaget": {
     "state": "live",
-    "count": 13,
+    "count": 14,
     "stats": {
-      "sokta": 561,
-      "hittade": 13,
+      "sokta": 560,
+      "hittade": 14,
       "i_lager": 0,
       "fel": 0
     },
@@ -1125,6 +1125,28 @@
           "other_vintage": false,
           "assortment": "Ordervaror",
           "url": "https://www.systembolaget.se/produkt/vin/qm-alvarinho-vinhas-velhas-7461801/",
+          "stock": {
+            "Helsingborg Söder": 0,
+            "Drottninggatan 18": 0,
+            "Berga": 0,
+            "Råå": 0
+          },
+          "in_stock_city": false,
+          "in_store_assortment": false,
+          "score": 1.0
+        }
+      },
+      {
+        "vin": "Luzon Altos De Luzon ×6",
+        "butik": "Tidblom Wines",
+        "sb": {
+          "name": "Bodegas Luzon – Altos de Luzon Monastrell",
+          "number": "9508701",
+          "price": 170.0,
+          "vintage": "2023",
+          "other_vintage": false,
+          "assortment": "Tillfälligt sortiment",
+          "url": "https://www.systembolaget.se/produkt/vin/altos-de-luzon-monastrell-9508701/",
           "stock": {
             "Helsingborg Söder": 0,
             "Drottninggatan 18": 0,
