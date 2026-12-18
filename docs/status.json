@@ -74,17 +74,60 @@
     ]
   },
   "Vinoteket": {
-    "state": "kunde inte läsas",
-    "count": 0,
-    "errors": [
-      "html: HTTP 403 för https://vinoteket.se/attribut/vinlador"
-    ],
-    "utan_flaskantal": 0,
+    "state": "live",
+    "count": 5,
+    "errors": [],
+    "utan_flaskantal": 3,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
-    "utan_flaskantal_exempel": [],
-    "exempel": []
+    "utan_flaskantal_exempel": [
+      {
+        "titel": "Vinterns stora mixlåda",
+        "url": "https://vinoteket.se/hostens-stora-mixlada",
+        "text": "Hela vintern samlad i en låda"
+      },
+      {
+        "titel": "Vinterlåda",
+        "url": "https://vinoteket.se/vinterlada",
+        "text": "Vinterlådan – vinterns smaker i en och samma låda"
+      },
+      {
+        "titel": "Bästsäljare i en låda",
+        "url": "https://vinoteket.se/bastsaljare-i-en-lada-prenumeration-mix",
+        "text": "Prenumerera på vin - alltid prisvärt och leverans hem till dörren"
+      }
+    ],
+    "exempel": [
+      {
+        "titel": "Vinterns stora mixlåda",
+        "pris": 1199.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/hostens-stora-mixlada",
+        "text": "Hela vintern samlad i en låda"
+      },
+      {
+        "titel": "Vinterlåda",
+        "pris": 999.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/vinterlada",
+        "text": "Vinterlådan – vinterns smaker i en och samma låda"
+      },
+      {
+        "titel": "Vinotekets vita & bubbel låda",
+        "pris": 1159.0,
+        "flaskor": 9.0,
+        "url": "https://vinoteket.se/vit-manad---mix-x-9",
+        "text": "Vi fyller månaden med vin!"
+      },
+      {
+        "titel": "Bästsäljare i en låda",
+        "pris": 1199.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/bastsaljare-i-en-lada-prenumeration-mix",
+        "text": "Prenumerera på vin - alltid prisvärt och leverans hem till dörren"
+      }
+    ]
   },
   "Winefinder": {
     "state": "live",
@@ -139,13 +182,6 @@
         "text": "Corvers-Kauter Berg Roseneck Rüdesheim Riesling trocken 2025 (2 flaskor) Doften bjuder på generösa toner av gula äpplen, päron, persika och gula plommon, kompletterade av friska inslag av citron och grapefrukt. Smaken inleds med en tydlig mineralitet"
       },
       {
-        "titel": "Winefinders Poänglådan - högpoängare",
-        "pris": 990.0,
-        "flaskor": 6.0,
-        "url": "https://www.winefinder.se/vin/diverse-lander/diverse-distrikt/poangladan-hogpoangare-winefinders-a138256",
-        "text": "Bodegas y Viñedos Merayo Las Tres Filas 2020 – (1 flaska) 97 poäng – Decanter Riktigt spännande rödvin från Bierzo i nordvästra Spanien som belönats med hela 97 poäng av Decanter! Bodegas y Viñedos Merayo är en familjeproducent med lång historia i re"
-      },
-      {
         "titel": "Winefinders Nyheter ×6",
         "pris": 1290.0,
         "flaskor": 6.0,
@@ -158,33 +194,28 @@
         "flaskor": 6.0,
         "url": "https://www.winefinder.se/vin/romkalender-24-days-of-rum-blue-edition-winefinders-a137174",
         "text": "De 24 rom- och rombaserade spritsorterna, från kända märken till okända pärlor, har noggrant valts ut för att garantera en hjärtvärmande och raffinerad upplevelse för alla. Rum Explorer 5 y.o. – Thailand Hooded Skunk Rum – Paraguay Ron Roble Ultra Añ"
+      },
+      {
+        "titel": "Winefinders Adventskalender med Bourbon & Rye ×6",
+        "pris": 5970.0,
+        "flaskor": 6.0,
+        "url": "https://www.winefinder.se/vin/adventskalender-med-bourbon-rye-winefinders-a138119",
+        "text": "De 24 bourbon- och rye-whiskeysorterna, från välkända namn till spännande upptäckter, har noggrant valts ut för att bjuda på en smakresa genom USA. Bakom varje lucka väntar en ny bourbon eller rye whiskey – från klassiska Kentucky-uttryck till kraftf"
       }
     ]
   },
   "Supervin": {
     "state": "live",
-    "count": 39,
+    "count": 35,
     "errors": [],
-    "utan_flaskantal": 3,
-    "slut_i_lager": 18,
+    "utan_flaskantal": 4,
+    "slut_i_lager": 16,
     "fa_flaskor_exempel": [
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
         "pris": 959.95,
         "flaskor": 3.0,
         "text": "“With the 2024 vintage, Johannes Tesch and his young team vinified the grapes from this exceptional vineyard as a standalone Riesling for the very first time … A true gem has been created here.” – Weingut Tesch One Tesch Riesling to rule them all. Varje flaska av parcellvinet Commissaire är individuellt numrerad, då den totala produktionen uppgår till blott 1 333 flaskor. Förstautgåvan från 2024 av detta nya flaggskepp är så sällsynt att vinet inte ens finns med officiellt på Weingut Teschs egen"
-      },
-      {
-        "titel": "3 x topprecenserade Champagner Provlåda",
-        "pris": 2159.95,
-        "flaskor": 3.0,
-        "text": "Nu får du en helt extraordinär möjlighet! Vi har samlat tre av våra absolut bästa förslag på Champagne. En Vinlåda, där du får möjlighet att uppleva topprankad Champagne – Champagne som hyllats av flera vinexperter, men där priset på magiskt vis hållits nere på en nivå som tidigare känts helt orimlig för Champagne i den här kvaliteten! Det rör sig om Vintage Grand Cru Champagne som säljs under Premier Cru-etikett – något som uteslutande kommer dig till godo! Kvaliteten från Grand Cru, men priset"
-      },
-      {
-        "titel": "Bourgogne och Champagne-lådan",
-        "pris": 2599.95,
-        "flaskor": 2.0,
-        "text": "Provlådan uppdaterades senast den 21-10-2026 En provlåda fylld med Champagne och Bourgogne, JA TACK! – 6 olika flaskor från två av världens mest eftertraktade vinområden. Och se bara vad du får med i den här nya provlådan… Du får världens överlägset mest populära och ikoniska Champagne, Moët & Chandon Imperial Brut. Med starkt sällskap av Martel Prestige Brut med 95 poäng och \"TOPLISTET - BEDSTE BOBLER: Champagne under 200 kroner\" hos Flaskehalsen. Vi fortsätter vidare till Bourgogne, där du kan"
       },
       {
         "titel": "Champagne Premium Provningslåda",
@@ -209,6 +240,11 @@
         "titel": "Tesch Tasting Box 2020 & Liveprovning",
         "url": "https://www.supervin.se/tesch-tasting-box-2020-live-provning",
         "text": "EXKLUSIV ONLINEPROVNING med en av Tysklands största Riesling‑producenter! Legenden Martin Tesch från Nahe kommer personligen att guida dig genom sin topprankade kollektion av kultviner i den fantastiska nya årgången 2020. Praktisk info: Se eller återse provningen i sin helhet högst upp på sidan. Vinlådan innehåller: 6 provflaskor samt ett elegant häfte som introducerar dig till lådans enskilda vin"
+      },
+      {
+        "titel": "Black Box 12 st Blandlåda",
+        "url": "https://www.supervin.se/black-box-12-st-mixlada",
+        "text": "12 olika viner - till EXTRA EXTRA nedsatt pris - i samma låda. Det blir övervägande rött vin, men det kan absolut också finnas flera vita viner, portvin, dessertvin, mousserande eller champagne i lådan. Enstaka flaskor i lådan kan ha en skadad etikett. Observera att om du köper två lådor kommer du att få fler dubbletter."
       }
     ],
     "exempel": [
@@ -234,20 +270,6 @@
         "text": "Vinlådan är senast uppdaterad den 27-05-2026 3 fl. Couveys Pinot Noir och 3 fl. Couveys Chardonnay - fransk finess i samma låda! Vinlådan innehåller: 3 fl. Couveys Pinot Noir 2024 \"94 point. Couveys Pinot Noir er en vin, der leverer netop dét, man hå"
       },
       {
-        "titel": "Riesling Provlåda",
-        "pris": 1479.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/riesling-vinlada",
-        "text": "Provlådan uppdaterades senast den 21-10-2026 Riesling Provlåda – 6 stjärnskott från Tyskland, Österrike och Frankrike. Gillar du krispig syra, blommiga aromer och mineralisk elegans? Då är denna Riesling Provlåda ett sant paradis! Här får du 6 toppre"
-      },
-      {
-        "titel": "Ziereisen Provlåda",
-        "pris": 1419.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/rudi-ruttger-tour-de-pfalz-vinlada",
-        "text": "För första gången någonsin har vi samlat 6 olika små restpartier från kultvinmakaren Hans Peter Ziereisen och skapat \"Ziereisen\"-Vinlåda. Här får du möjlighet att uppleva 6 olika röd- och vitviner som har tagit hela världen med storm. Något av det me"
-      },
-      {
         "titel": "Triple Threat Provlåda",
         "pris": 779.95,
         "flaskor": 6.0,
@@ -267,6 +289,20 @@
         "flaskor": 6.0,
         "url": "https://www.supervin.se/bordeaux-krisladan",
         "text": "Provlådan uppdaterades senast den 11-12-2026 Vi har efter hand haft många olika versioner av den här provlådan under de senaste 2 åren, då Bordeaux-krisen har rasat. Slutsåld gång på gång, men nu har vi satt ihop vad som nog är den mest häpnadsväckan"
+      },
+      {
+        "titel": "Spansk Bourgogne Alternativ Provningslåda",
+        "pris": 889.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/spansk-bourgogne-alternativ-vinlada",
+        "text": "Provlådan uppdaterades senast den 21-10-2026 Vad gör man när ens favoritviner från Bourgogne börjar bli alldeles för dyra? Då hittar man fantastiska BOURGOGNE-ALTERNATIV! Ofta kostar de en bråkdel av priset jämfört med Bourgogne, och vi har satt ihop"
+      },
+      {
+        "titel": "Supervin Introprovningslåda",
+        "pris": 949.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/supervin-introsmagekasse",
+        "text": "Välkommen till Supervin! Är du nyfiken på vilka vi är och vad vi kan? Här har vi samlat sex viner som svenska vinälskare inte kan få nog av – från eleganta klassiker till flaskor med massor av personlighet. En imponerande introduktion till vårt sorti"
       }
     ]
   },
@@ -296,6 +332,12 @@
         "text": "Med denne eksklusive smagekasse får du en sjælden mulighed for at opleve Champagne Bollinger La Grande Année i to forskellige årgange, 2015 og 2018, samlet i én kasse. Det er en smageoplevelse til den kvalitetsbevidste champagneelsker, der vil fordybe sig i, hvordan samme prestigecuvée kan udtrykke sig forskelligt fra høstår til høstår. Bollinger er et af Champagnes mest respekterede huse og kendt for en stil præget af dybde, karakter, kompleksitet og elegance, og La Grande Année hører til bland"
       },
       {
+        "titel": "Vinlåda Vintage Champagne 3 fl",
+        "pris": 3399.95,
+        "flaskor": 3.0,
+        "text": "Årgångschampagne görs bara när druvorna förtjänar det. Det är champagne med mer tid på jästfällningen, mer djup och mer att berätta, och den här lådan samlar tre av de mest hyllade från 2018 och 2008, från tre av Champagnes främsta namn. Charles Heidsieck Vintage Brut 2018 är en övertygande komplex årgångschampagne med krämig fyllighet och lekfull, frisk mineralitet. Den har fått 96 poäng av både James Suckling och Wine Spectator, kan avnjutas redan nu och har substans för lång lagring. Bollinge"
+      },
+      {
         "titel": "Vinlåda Chassagne-Montrachet 1. Cru 3 fl",
         "pris": 2709.95,
         "flaskor": 3.0,
@@ -306,12 +348,6 @@
         "pris": 3749.95,
         "flaskor": 3.0,
         "text": "Tre av Bordeaux största slott i en och samma låda, alla från Médoc-halvön. Två Pauillac från den utmärkta årgången 2020 och en Saint-Julien från 2022, tre olika uttryck av vad som gör vänstra stranden till vinvärldens referens. Château Lynch-Bages 2020 (5:e cru, Pauillac) är mörk, fruktrik och fyllig, och räknas ofta som en “super second”, ett slott som spelar i samma liga som andra cru. Den har fått 95–97 poäng hos Falstaff och 95 hos Tim Atkin. Château Pontet-Canet 2020 (5:e cru, Pauillac) odl"
-      },
-      {
-        "titel": "Vinlåda Vintage Champagne 3 fl",
-        "pris": 3329.95,
-        "flaskor": 3.0,
-        "text": "Årgångschampagne görs bara när druvorna förtjänar det. Det är champagne med mer tid på jästfällningen, mer djup och mer att berätta, och den här lådan samlar tre av de mest hyllade från 2018 och 2008, från tre av Champagnes främsta namn. Charles Heidsieck Vintage Brut 2018 är en övertygande komplex årgångschampagne med krämig fyllighet och lekfull, frisk mineralitet. Den har fått 96 poäng av både James Suckling och Wine Spectator, kan avnjutas redan nu och har substans för lång lagring. Bollinge"
       },
       {
         "titel": "Vinlåda Chablis 1. Cru 3 fl",
@@ -378,18 +414,18 @@
         "text": "Vinlåda Prisvärd Champagne 6 fl. Champagne är inte bara ett vin — det är ett tillstånd. En känsla av finesse, av bubblor som stiger, av ögonblick som lyfter. Den här vinlådan är skapad för dig som vill utforska Champagnens värld på riktigt, utan att "
       },
       {
-        "titel": "Vinlåda Tenuta San Guido Sassicaia 100 P Med Familj 3 fl",
-        "pris": 3739.95,
-        "flaskor": 3.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-tenuta-san-guido-sassicaia-100-p-med-familj-3-fl",
-        "text": "Vinlåda Tenuta San Guido — Sassicaia och hela familjen Det finns vinhus som gör bra vin. Och sedan finns det Tenuta San Guido — det legendariska gods i Bolgheri som en gång för alltid förändrade omvärldens syn på italiensk vinframställning och som se"
-      },
-      {
         "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
         "pris": 819.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
         "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
+      },
+      {
+        "titel": "Vinlåda Tenuta San Guido Sassicaia 100 P Med Familj 3 fl",
+        "pris": 3739.95,
+        "flaskor": 3.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-tenuta-san-guido-sassicaia-100-p-med-familj-3-fl",
+        "text": "Vinlåda Tenuta San Guido — Sassicaia och hela familjen Det finns vinhus som gör bra vin. Och sedan finns det Tenuta San Guido — det legendariska gods i Bolgheri som en gång för alltid förändrade omvärldens syn på italiensk vinframställning och som se"
       }
     ]
   },
@@ -877,7 +913,7 @@
   },
   "Fine Wine Service": {
     "state": "live",
-    "count": 151,
+    "count": 150,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -955,10 +991,10 @@
   },
   "Systembolaget": {
     "state": "live",
-    "count": 14,
+    "count": 13,
     "stats": {
       "sokta": 560,
-      "hittade": 14,
+      "hittade": 13,
       "i_lager": 0,
       "fel": 0
     },
@@ -1137,28 +1173,6 @@
         }
       },
       {
-        "vin": "Luzon Altos De Luzon ×6",
-        "butik": "Tidblom Wines",
-        "sb": {
-          "name": "Bodegas Luzon – Altos de Luzon Monastrell",
-          "number": "9508701",
-          "price": 170.0,
-          "vintage": "2023",
-          "other_vintage": false,
-          "assortment": "Tillfälligt sortiment",
-          "url": "https://www.systembolaget.se/produkt/vin/altos-de-luzon-monastrell-9508701/",
-          "stock": {
-            "Helsingborg Söder": 0,
-            "Drottninggatan 18": 0,
-            "Berga": 0,
-            "Råå": 0
-          },
-          "in_stock_city": false,
-          "in_store_assortment": false,
-          "score": 1.0
-        }
-      },
-      {
         "vin": "Post House Black Mail ×6",
         "butik": "Tidblom Wines",
         "sb": {
@@ -1273,12 +1287,12 @@
         "butik": "Tidblom Wines",
         "sb": {
           "name": "Champagne Bruno Roulot – Bruno Roulot Millésime",
-          "number": "7761701",
-          "price": 584.0,
+          "number": "7229601",
+          "price": 740.0,
           "vintage": "2018",
           "other_vintage": false,
           "assortment": "Ordervaror",
-          "url": "https://www.systembolaget.se/produkt/vin/bruno-roulot-millesime-7761701/",
+          "url": "https://www.systembolaget.se/produkt/vin/bruno-roulot-millesime-7229601/",
           "stock": {
             "Helsingborg Söder": 0,
             "Drottninggatan 18": 0,
