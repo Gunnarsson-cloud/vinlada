@@ -75,7 +75,7 @@
   },
   "Vinoteket": {
     "state": "live",
-    "count": 5,
+    "count": 4,
     "errors": [],
     "utan_flaskantal": 3,
     "slut_i_lager": 0,
@@ -83,14 +83,14 @@
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [
       {
+        "titel": "Receptlåda till nyår ink. presentpåse",
+        "url": "https://vinoteket.se/nyarsladan-recept",
+        "text": "Receptlåda för nyår – mat och vin i harmoni"
+      },
+      {
         "titel": "Vinterns stora mixlåda",
         "url": "https://vinoteket.se/hostens-stora-mixlada",
         "text": "Hela vintern samlad i en låda"
-      },
-      {
-        "titel": "Vinterlåda",
-        "url": "https://vinoteket.se/vinterlada",
-        "text": "Vinterlådan – vinterns smaker i en och samma låda"
       },
       {
         "titel": "Bästsäljare i en låda",
@@ -100,25 +100,18 @@
     ],
     "exempel": [
       {
+        "titel": "Receptlåda till nyår ink. presentpåse",
+        "pris": 1399.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/nyarsladan-recept",
+        "text": "Receptlåda för nyår – mat och vin i harmoni"
+      },
+      {
         "titel": "Vinterns stora mixlåda",
         "pris": 1199.0,
         "flaskor": null,
         "url": "https://vinoteket.se/hostens-stora-mixlada",
         "text": "Hela vintern samlad i en låda"
-      },
-      {
-        "titel": "Vinterlåda",
-        "pris": 999.0,
-        "flaskor": null,
-        "url": "https://vinoteket.se/vinterlada",
-        "text": "Vinterlådan – vinterns smaker i en och samma låda"
-      },
-      {
-        "titel": "Vinotekets vita & bubbel låda",
-        "pris": 1159.0,
-        "flaskor": 9.0,
-        "url": "https://vinoteket.se/vit-manad---mix-x-9",
-        "text": "Vi fyller månaden med vin!"
       },
       {
         "titel": "Bästsäljare i en låda",
@@ -326,12 +319,6 @@
         "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset bakom det mytomspunna mästerverket, samlat i en exklusiv vinlåda till ett sanslöst bra pris. Denna unika låda tar dig med på en resa genom tre nivåer av toskansk perfektion: Le Difese – tillgänglig, elegant och full av charm. Guidalberto – kraftfull, s"
       },
       {
-        "titel": "Champagne Bollinger La Grande Année 2015 + 2018 (2 fl.)",
-        "pris": 2869.95,
-        "flaskor": 2.0,
-        "text": "Med denne eksklusive smagekasse får du en sjælden mulighed for at opleve Champagne Bollinger La Grande Année i to forskellige årgange, 2015 og 2018, samlet i én kasse. Det er en smageoplevelse til den kvalitetsbevidste champagneelsker, der vil fordybe sig i, hvordan samme prestigecuvée kan udtrykke sig forskelligt fra høstår til høstår. Bollinger er et af Champagnes mest respekterede huse og kendt for en stil præget af dybde, karakter, kompleksitet og elegance, og La Grande Année hører til bland"
-      },
-      {
         "titel": "Vinlåda Vintage Champagne 3 fl",
         "pris": 3399.95,
         "flaskor": 3.0,
@@ -354,6 +341,12 @@
         "pris": 1219.95,
         "flaskor": 3.0,
         "text": "Tre 1. Cru från Chablis i samma låda, ett smart sätt att uppleva hur mark, årgång och producent formar chardonnay. Två av vinerna kommer från La Chablisienne, kooperativet med tillgång till några av Chablis bästa vingårdar, och en från den unga stjärnproducenten Charly Nicolle. I lådan finns 2020 L’Homme Mort från La Chablisienne, en elegant och komplex 1. Cru från Fourchaume-området med toner av hasselnöt, persika och citron. Därtill 2018 Côte de Léchet, också från La Chablisienne och den äldst"
+      },
+      {
+        "titel": "2021 Guigal Côte-Rôtie LaLa's Wooden Case 3 btls",
+        "pris": 15229.95,
+        "flaskor": 3.0,
+        "text": "Guigal Côte-Rôtie LaLaLaLa Collectors Case — fyra legendariska viner från Rhônedalens absoluta topp Guigal LaLaLaLa Collectors Case är inte bara fyra flaskor i en låda — det är en komplett berättelse om Côte-Rôtie, om syrahdruvans mest monumentala uttryck och om en producent som under decennier definierat vad norra Rhône kan åstadkomma på absolut toppnivå. Maison Guigal är ett av vinvärldens mest ikoniska namn. Med rötterna djupt i Côte-Rôties branta, granitklädda sluttningar har familjen Guigal"
       },
       {
         "titel": "Smagekasse Weingut Kracher Mystery 37,5 cl (3 fl.)",
@@ -414,18 +407,18 @@
         "text": "Vinlåda Prisvärd Champagne 6 fl. Champagne är inte bara ett vin — det är ett tillstånd. En känsla av finesse, av bubblor som stiger, av ögonblick som lyfter. Den här vinlådan är skapad för dig som vill utforska Champagnens värld på riktigt, utan att "
       },
       {
+        "titel": "Vinlådan En Resa genom Champagne 6 fl",
+        "pris": 1829.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaadan-en-resa-genom-champagne-6-fl",
+        "text": "Ett axplock av älskade champagner som tar dig med på en resa genom det exklusiva distriktet. Sex flaskor från fyra champagnehus, samlade i en och samma låda, med en stilbredd som visar hur mycket Champagne kan rymma: torr och livlig, rosé, blanc de n"
+      },
+      {
         "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
         "pris": 819.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
         "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
-      },
-      {
-        "titel": "Vinlåda Tenuta San Guido Sassicaia 100 P Med Familj 3 fl",
-        "pris": 3739.95,
-        "flaskor": 3.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-tenuta-san-guido-sassicaia-100-p-med-familj-3-fl",
-        "text": "Vinlåda Tenuta San Guido — Sassicaia och hela familjen Det finns vinhus som gör bra vin. Och sedan finns det Tenuta San Guido — det legendariska gods i Bolgheri som en gång för alltid förändrade omvärldens syn på italiensk vinframställning och som se"
       }
     ]
   },
@@ -674,18 +667,18 @@
         "text": "Område: Yecla, Spanien Årgång: 2021 Druva: 100% Monastrell Utseende: Attraktiv ljusrosa färg Doft: Trevliga aromer av jordgubbar och körsbär Smak: Röda frukttonerna. Fräscht, med elegant avslut och bra syra. Lagringspotential: Drickas nu, men kan spa"
       },
       {
-        "titel": "Maset Mim ×6",
-        "pris": 534.0,
-        "flaskor": 6.0,
-        "url": "https://tidblomwines.com/spanien/maset-mim/",
-        "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
-      },
-      {
         "titel": "Château Tour De Luchey ×6",
         "pris": 534.0,
         "flaskor": 6.0,
         "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
         "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
+      },
+      {
+        "titel": "Maset Mim ×6",
+        "pris": 534.0,
+        "flaskor": 6.0,
+        "url": "https://tidblomwines.com/spanien/maset-mim/",
+        "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
       },
       {
         "titel": "Luzon Madax Rosado ×6",
@@ -1012,7 +1005,7 @@
         "Helsingborg Söder": 0,
         "Drottninggatan 18": 0,
         "Berga": 0,
-        "Råå": 4
+        "Råå": 28
       }
     },
     "lagersvar": [
@@ -1287,12 +1280,12 @@
         "butik": "Tidblom Wines",
         "sb": {
           "name": "Champagne Bruno Roulot – Bruno Roulot Millésime",
-          "number": "7229601",
-          "price": 740.0,
+          "number": "7761701",
+          "price": 584.0,
           "vintage": "2018",
           "other_vintage": false,
           "assortment": "Ordervaror",
-          "url": "https://www.systembolaget.se/produkt/vin/bruno-roulot-millesime-7229601/",
+          "url": "https://www.systembolaget.se/produkt/vin/bruno-roulot-millesime-7761701/",
           "stock": {
             "Helsingborg Söder": 0,
             "Drottninggatan 18": 0,
