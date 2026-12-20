@@ -75,9 +75,9 @@
   },
   "Vinoteket": {
     "state": "live",
-    "count": 4,
+    "count": 5,
     "errors": [],
-    "utan_flaskantal": 3,
+    "utan_flaskantal": 4,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
@@ -91,6 +91,11 @@
         "titel": "Vinterns stora mixlåda",
         "url": "https://vinoteket.se/hostens-stora-mixlada",
         "text": "Hela vintern samlad i en låda"
+      },
+      {
+        "titel": "Vinterlåda",
+        "url": "https://vinoteket.se/vinterlada",
+        "text": "Vinterlådan – vinterns smaker i en och samma låda"
       },
       {
         "titel": "Bästsäljare i en låda",
@@ -112,6 +117,13 @@
         "flaskor": null,
         "url": "https://vinoteket.se/hostens-stora-mixlada",
         "text": "Hela vintern samlad i en låda"
+      },
+      {
+        "titel": "Vinterlåda",
+        "pris": 999.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/vinterlada",
+        "text": "Vinterlådan – vinterns smaker i en och samma låda"
       },
       {
         "titel": "Bästsäljare i en låda",
@@ -199,9 +211,9 @@
   },
   "Supervin": {
     "state": "live",
-    "count": 35,
+    "count": 36,
     "errors": [],
-    "utan_flaskantal": 4,
+    "utan_flaskantal": 5,
     "slut_i_lager": 16,
     "fa_flaskor_exempel": [
       {
@@ -238,15 +250,20 @@
         "titel": "Black Box 12 st Blandlåda",
         "url": "https://www.supervin.se/black-box-12-st-mixlada",
         "text": "12 olika viner - till EXTRA EXTRA nedsatt pris - i samma låda. Det blir övervägande rött vin, men det kan absolut också finnas flera vita viner, portvin, dessertvin, mousserande eller champagne i lådan. Enstaka flaskor i lådan kan ha en skadad etikett. Observera att om du köper två lådor kommer du att få fler dubbletter."
+      },
+      {
+        "titel": "TOP 6 Provlåda 2026",
+        "url": "https://www.supervin.se/top-6-vinlada-2026",
+        "text": "Vinlådan uppdaterades senast den 20-10-2026 Top 6 Vinlåda, vad är det? Här får du en noga utvald blandning av vit Bourgogne, en mousserande kundfavorit, 99-poängs Primitivo, Brunello i världsklass, Provence-rosé och topp-Bordeaux. Vad har de alla gemensamt? De är absoluta storsäljare – och kundernas klara favoriter. Priset är pressat i botten. Nu kan du prova alla de topprankade favoriterna på en "
       }
     ],
     "exempel": [
       {
-        "titel": "Italiensk Provningslåda",
-        "pris": 549.95,
+        "titel": "Ripasso Provlåda",
+        "pris": 539.95,
         "flaskor": 6.0,
-        "url": "https://www.supervin.se/italiensk-vinlada",
-        "text": "Provlådan uppdaterades senast den 21-10-2026 Italienskt rödvin provlåda – 6 flaskor till fyndpris och toppbetyg. Älskar du italienskt rödvin med massor av karaktär, charm och kraft? Då är den här provlådan ett fynd för finsmakare! Här får du 6 kritik"
+        "url": "https://www.supervin.se/ripasso-vinlada",
+        "text": "Provlådan uppdaterades senast den 21-10-2026 Ripasso Provlåda – 6 flaskor lyx till vardagspris Här får du en enastående möjlighet att smaka tre av marknadens mest hyllade Valpolicella Ripasso – och spara stort! Denna provlåda innehåller 6 flaskor top"
       },
       {
         "titel": "Grillådan Provlåda",
@@ -365,13 +382,6 @@
     ],
     "exempel": [
       {
-        "titel": "Château La Tour de By 50 års Jubileumslåda",
-        "pris": 959.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
-        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
-      },
-      {
         "titel": "Collectors Case - Ikoniska Kultviner från Guigal 6 fl",
         "pris": 14549.95,
         "flaskor": 6.0,
@@ -379,18 +389,25 @@
         "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
       },
       {
-        "titel": "Vinlåda Vivino-favoriter 6 fl",
-        "pris": 1089.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-vivino-favoriter-6-fl",
-        "text": "Nu har du chansen att få sex av våra största kundfavoriter samlade i en och samma vinlåda. Här hittar du viner som alla har fått minst 4,0 i betyg på Vivino – älskade av tusentals vinentusiaster världen över. Sex beprövade favoriter med höga betyg oc"
-      },
-      {
         "titel": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl",
         "pris": 879.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-3-x-lar-kanna-cuvee-philipson-6-fl",
         "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
+      },
+      {
+        "titel": "Château La Tour de By 50 års Jubileumslåda",
+        "pris": 959.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
+        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
+      },
+      {
+        "titel": "Vinlåda Vivino-favoriter 6 fl",
+        "pris": 1089.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/vinlaada-vivino-favoriter-6-fl",
+        "text": "Nu har du chansen att få sex av våra största kundfavoriter samlade i en och samma vinlåda. Här hittar du viner som alla har fått minst 4,0 i betyg på Vivino – älskade av tusentals vinentusiaster världen över. Sex beprövade favoriter med höga betyg oc"
       },
       {
         "titel": "Vinlåda Hyllad Brunello 6 fl",
