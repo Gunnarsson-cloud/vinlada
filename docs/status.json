@@ -75,9 +75,9 @@
   },
   "Vinoteket": {
     "state": "live",
-    "count": 5,
+    "count": 4,
     "errors": [],
-    "utan_flaskantal": 4,
+    "utan_flaskantal": 3,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
@@ -91,11 +91,6 @@
         "titel": "Vinterns stora mixlåda",
         "url": "https://vinoteket.se/hostens-stora-mixlada",
         "text": "Hela vintern samlad i en låda"
-      },
-      {
-        "titel": "Vinterlåda",
-        "url": "https://vinoteket.se/vinterlada",
-        "text": "Vinterlådan – vinterns smaker i en och samma låda"
       },
       {
         "titel": "Bästsäljare i en låda",
@@ -117,13 +112,6 @@
         "flaskor": null,
         "url": "https://vinoteket.se/hostens-stora-mixlada",
         "text": "Hela vintern samlad i en låda"
-      },
-      {
-        "titel": "Vinterlåda",
-        "pris": 999.0,
-        "flaskor": null,
-        "url": "https://vinoteket.se/vinterlada",
-        "text": "Vinterlådan – vinterns smaker i en och samma låda"
       },
       {
         "titel": "Bästsäljare i en låda",
@@ -211,10 +199,10 @@
   },
   "Supervin": {
     "state": "live",
-    "count": 36,
+    "count": 35,
     "errors": [],
     "utan_flaskantal": 5,
-    "slut_i_lager": 16,
+    "slut_i_lager": 15,
     "fa_flaskor_exempel": [
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
@@ -231,6 +219,11 @@
     ],
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [
+      {
+        "titel": "TOP 6 Provlåda 2026",
+        "url": "https://www.supervin.se/top-6-vinlada-2026",
+        "text": "Vinlådan uppdaterades senast den 20-10-2026 Top 6 Vinlåda, vad är det? Här får du en noga utvald blandning av vit Bourgogne, en mousserande kundfavorit, 99-poängs Primitivo, Brunello i världsklass, Provence-rosé och topp-Bordeaux. Vad har de alla gemensamt? De är absoluta storsäljare – och kundernas klara favoriter. Priset är pressat i botten. Nu kan du prova alla de topprankade favoriterna på en "
+      },
       {
         "titel": "Pinot Noir verden rundt provlåda",
         "url": "https://www.supervin.se/pinot-noir-varlden-runt-vinlada",
@@ -250,11 +243,6 @@
         "titel": "Black Box 12 st Blandlåda",
         "url": "https://www.supervin.se/black-box-12-st-mixlada",
         "text": "12 olika viner - till EXTRA EXTRA nedsatt pris - i samma låda. Det blir övervägande rött vin, men det kan absolut också finnas flera vita viner, portvin, dessertvin, mousserande eller champagne i lådan. Enstaka flaskor i lådan kan ha en skadad etikett. Observera att om du köper två lådor kommer du att få fler dubbletter."
-      },
-      {
-        "titel": "TOP 6 Provlåda 2026",
-        "url": "https://www.supervin.se/top-6-vinlada-2026",
-        "text": "Vinlådan uppdaterades senast den 20-10-2026 Top 6 Vinlåda, vad är det? Här får du en noga utvald blandning av vit Bourgogne, en mousserande kundfavorit, 99-poängs Primitivo, Brunello i världsklass, Provence-rosé och topp-Bordeaux. Vad har de alla gemensamt? De är absoluta storsäljare – och kundernas klara favoriter. Priset är pressat i botten. Nu kan du prova alla de topprankade favoriterna på en "
       }
     ],
     "exempel": [
@@ -278,6 +266,13 @@
         "flaskor": 6.0,
         "url": "https://www.supervin.se/mix-vinlada-pinot-noir-chardonnay",
         "text": "Vinlådan är senast uppdaterad den 27-05-2026 3 fl. Couveys Pinot Noir och 3 fl. Couveys Chardonnay - fransk finess i samma låda! Vinlådan innehåller: 3 fl. Couveys Pinot Noir 2024 \"94 point. Couveys Pinot Noir er en vin, der leverer netop dét, man hå"
+      },
+      {
+        "titel": "TOP 6 Provlåda 2026",
+        "pris": 729.95,
+        "flaskor": null,
+        "url": "https://www.supervin.se/top-6-vinlada-2026",
+        "text": "Vinlådan uppdaterades senast den 20-10-2026 Top 6 Vinlåda, vad är det? Här får du en noga utvald blandning av vit Bourgogne, en mousserande kundfavorit, 99-poängs Primitivo, Brunello i världsklass, Provence-rosé och topp-Bordeaux. Vad har de alla gem"
       },
       {
         "titel": "Triple Threat Provlåda",
@@ -306,13 +301,6 @@
         "flaskor": 6.0,
         "url": "https://www.supervin.se/spansk-bourgogne-alternativ-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Vad gör man när ens favoritviner från Bourgogne börjar bli alldeles för dyra? Då hittar man fantastiska BOURGOGNE-ALTERNATIV! Ofta kostar de en bråkdel av priset jämfört med Bourgogne, och vi har satt ihop"
-      },
-      {
-        "titel": "Supervin Introprovningslåda",
-        "pris": 949.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/supervin-introsmagekasse",
-        "text": "Välkommen till Supervin! Är du nyfiken på vilka vi är och vad vi kan? Här har vi samlat sex viner som svenska vinälskare inte kan få nog av – från eleganta klassiker till flaskor med massor av personlighet. En imponerande introduktion till vårt sorti"
       }
     ]
   },
@@ -389,11 +377,11 @@
         "text": "Unika samlarobjekt från världens bästa vinmakare! Upptäck Guigals ikoniska viner i en riktig kultlåda för vinklubben eller vinsamlingen."
       },
       {
-        "titel": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl",
-        "pris": 879.95,
+        "titel": "Vinlåda Vivino-favoriter 6 fl",
+        "pris": 1089.95,
         "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-3-x-lar-kanna-cuvee-philipson-6-fl",
-        "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
+        "url": "https://philipsonwine.se/produkter/vinlaada-vivino-favoriter-6-fl",
+        "text": "Nu har du chansen att få sex av våra största kundfavoriter samlade i en och samma vinlåda. Här hittar du viner som alla har fått minst 4,0 i betyg på Vivino – älskade av tusentals vinentusiaster världen över. Sex beprövade favoriter med höga betyg oc"
       },
       {
         "titel": "Château La Tour de By 50 års Jubileumslåda",
@@ -403,11 +391,11 @@
         "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
       },
       {
-        "titel": "Vinlåda Vivino-favoriter 6 fl",
-        "pris": 1089.95,
+        "titel": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl",
+        "pris": 879.95,
         "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-vivino-favoriter-6-fl",
-        "text": "Nu har du chansen att få sex av våra största kundfavoriter samlade i en och samma vinlåda. Här hittar du viner som alla har fått minst 4,0 i betyg på Vivino – älskade av tusentals vinentusiaster världen över. Sex beprövade favoriter med höga betyg oc"
+        "url": "https://philipsonwine.se/produkter/vinlaada-3-x-lar-kanna-cuvee-philipson-6-fl",
+        "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
       },
       {
         "titel": "Vinlåda Hyllad Brunello 6 fl",
@@ -431,19 +419,19 @@
         "text": "Ett axplock av älskade champagner som tar dig med på en resa genom det exklusiva distriktet. Sex flaskor från fyra champagnehus, samlade i en och samma låda, med en stilbredd som visar hur mycket Champagne kan rymma: torr och livlig, rosé, blanc de n"
       },
       {
-        "titel": "Vinlåda Upptäck Pinot Noir 6 fl",
-        "pris": 819.95,
+        "titel": "Vinlåda Resa genom Bordeaux 6 fl",
+        "pris": 809.95,
         "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/vinlaada-upptack-pinot-noir-6-fl-2",
-        "text": "Det finns knappast en druva som väcker samma vördnad bland vinälskare som pinot noir. Nyckfull, skör och svår att odla – men när den lyckas ger den viner av en skönhet som få andra druvor kan matcha: sammetslen fruktighet, silkeslen tanninstruktur oc"
+        "url": "https://philipsonwine.se/produkter/vinlaada-resa-genom-bordeaux-6-fl",
+        "text": "En resa genom Bordeaux i sex flaskor, från vänstra stranden till den högra. Handplockad av oss som handlat med regionens slott i nästan 40 år. Vi börjar i Haut-Médoc med tre klassiska uttryck: Château La Tonnelle 2020 (cru bourgeois), La Closerie de "
       }
     ]
   },
   "Nordiska Vin": {
     "state": "live",
-    "count": 37,
+    "count": 40,
     "errors": [],
-    "utan_flaskantal": 8,
+    "utan_flaskantal": 7,
     "slut_i_lager": 2,
     "fa_flaskor_exempel": [
       {
@@ -459,6 +447,11 @@
         "titel": "Appassimentolådan",
         "url": "https://nordiskavin.se/store/appassimentoladan",
         "text": "Den här lådan är skapad för dig som gillar mjuka, fylliga och generösa röda viner. Appassimento är en klassisk italiensk metod där druvorna får torka före vinifiering, vilket ger mer koncentration, ru"
+      },
+      {
+        "titel": "Blandlåda Kompletta blandådan för höstens grytor",
+        "url": "https://nordiskavin.se/store/kompletta-paketet-for-hostkvallen",
+        "text": "Beställ kompletta lådan med viner smidigt på nätet. Se pris och lagerstatus. Upptäck en hållbar blandlåda med franska certifierade viner med snabb hemleverans till dörren."
       },
       {
         "titel": "Blandlåda Fransk rödvinsmix Bordeaux och Rhône",
@@ -484,16 +477,6 @@
         "titel": "Blandlåda Mousserande favoriter med Prosecco och Blanc de Blancs",
         "url": "https://nordiskavin.se/store/mousserande-med-prosecco-och-blanc-de-blancs-dacci",
         "text": "Beställ mousserande viner blandlåda smidigt på nätet. Se pris och lagerstatus. Upptäck en krispig mix av fransk Blanc de Blancs och Prosecco med snabb hemleverans till dörren."
-      },
-      {
-        "titel": "Blandlåda Hållbar trio av Sauvignon Blanc, Rosé och Côtes du Rhône",
-        "url": "https://nordiskavin.se/store/terra-vitis-sauvignon-blanc-rose-cotes-du-rhone",
-        "text": "Beställ Hållbar trio av Sauvignon Blanc, Rosé och Côtes du Rhône smidigt på nätet. Se pris och lagerstatus. En hållbar samling av Sauvignon Blanc, rosé och Rhône med snabb hemleverans till dörren."
-      },
-      {
-        "titel": "Blandlåda Merlot och Cabernet i dubbel uppsättning",
-        "url": "https://nordiskavin.se/store/cab-och-merlot-till-pangpris",
-        "text": "Beställ Blandlåda, Cab och Merlot online. En spännande samling med några av Frankrikes populäraste bordsviner. Snabb hemleverans i hela Sverige. Se pris och köp här!"
       }
     ],
     "exempel": [
@@ -684,18 +667,18 @@
         "text": "Område: Yecla, Spanien Årgång: 2021 Druva: 100% Monastrell Utseende: Attraktiv ljusrosa färg Doft: Trevliga aromer av jordgubbar och körsbär Smak: Röda frukttonerna. Fräscht, med elegant avslut och bra syra. Lagringspotential: Drickas nu, men kan spa"
       },
       {
-        "titel": "Château Tour De Luchey ×6",
-        "pris": 534.0,
-        "flaskor": 6.0,
-        "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
-        "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
-      },
-      {
         "titel": "Maset Mim ×6",
         "pris": 534.0,
         "flaskor": 6.0,
         "url": "https://tidblomwines.com/spanien/maset-mim/",
         "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
+      },
+      {
+        "titel": "Château Tour De Luchey ×6",
+        "pris": 534.0,
+        "flaskor": 6.0,
+        "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
+        "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
       },
       {
         "titel": "Luzon Madax Rosado ×6",
@@ -923,7 +906,7 @@
   },
   "Fine Wine Service": {
     "state": "live",
-    "count": 150,
+    "count": 149,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -1003,7 +986,7 @@
     "state": "live",
     "count": 13,
     "stats": {
-      "sokta": 560,
+      "sokta": 559,
       "hittade": 13,
       "i_lager": 0,
       "fel": 0
