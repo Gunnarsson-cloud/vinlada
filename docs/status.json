@@ -77,7 +77,7 @@
     "state": "kunde inte läsas",
     "count": 0,
     "errors": [
-      "html: inga vinlådor: 2 listningar, 394 länkar, 16 sidor, 2 med pris, 0 fel valuta"
+      "html: HTTP 403 för https://vinoteket.se/attribut/vinlador"
     ],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -165,8 +165,8 @@
     "state": "live",
     "count": 35,
     "errors": [],
-    "utan_flaskantal": 5,
-    "slut_i_lager": 7,
+    "utan_flaskantal": 4,
+    "slut_i_lager": 10,
     "fa_flaskor_exempel": [
       {
         "titel": "Klassiker Rød Provlåda",
@@ -190,11 +190,6 @@
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [
       {
-        "titel": "Best Value Pinot Noir Provlåda",
-        "url": "https://www.supervin.se/prisvard-pinot-noir-vinlada",
-        "text": "Denna provlåda uppdaterades senast den 20-10-2026 Det här är den... Pinot Noir-provlådan som ger allra mest för pengarna. Vi har plockat ut våra bästa Pinot Noir-köp och satt ihop en provlåda med så stor besparing att recensenterna fruktar för producenternas affärer . Härligt saftig, elegant och bärfylld Pinot som trotsar allt dagens prat om att Pinot Noir av hög kvalitet måste kosta +100 kronor f"
-      },
-      {
         "titel": "TOP 6 Provlåda 2026",
         "url": "https://www.supervin.se/top-6-vinlada-2026",
         "text": "Vinlådan uppdaterades senast den 20-10-2026 Top 6 Vinlåda, vad är det? Här får du en noga utvald blandning av vit Bourgogne, en mousserande kundfavorit, 99-poängs Primitivo, Brunello i världsklass, Provence-rosé och topp-Bordeaux. Vad har de alla gemensamt? De är absoluta storsäljare – och kundernas klara favoriter. Priset är pressat i botten. Nu kan du prova alla de topprankade favoriterna på en "
@@ -216,13 +211,6 @@
       }
     ],
     "exempel": [
-      {
-        "titel": "Provlåda SPANSKE LÆKKERIER",
-        "pris": 589.95,
-        "flaskor": 6.0,
-        "url": "https://www.supervin.se/smaklada-spanska-lackerheter",
-        "text": "Provlådan uppdaterades senast den 21-10-2026 Spanskt Rödvin Provlåda – 6 topprecenserade flaskor med stor smak och litet pris. Letar du efter spanskt rödvin i världsklass – utan att betala överpris? Då har du hittat helt rätt med den här provlådan! H"
-      },
       {
         "titel": "Ripasso Provlåda",
         "pris": 589.95,
@@ -252,13 +240,6 @@
         "text": "Provlådan uppdaterades senast den 21-10-2026 Spanien runt! Prova de populära rödvinerna från Rioja & Ribera del Duero, samt Spaniens svar på stor, lyxigt fatkryddig Meursault... Provlådan innehåller: 2 fl. Labastida 1786 Rioja 2021 \"94 poäng. Rioja R"
       },
       {
-        "titel": "Best Value Pinot Noir Provlåda",
-        "pris": 779.95,
-        "flaskor": null,
-        "url": "https://www.supervin.se/prisvard-pinot-noir-vinlada",
-        "text": "Denna provlåda uppdaterades senast den 20-10-2026 Det här är den... Pinot Noir-provlådan som ger allra mest för pengarna. Vi har plockat ut våra bästa Pinot Noir-köp och satt ihop en provlåda med så stor besparing att recensenterna fruktar för produc"
-      },
-      {
         "titel": "TOP 6 Provlåda 2026",
         "pris": 799.95,
         "flaskor": null,
@@ -271,6 +252,20 @@
         "flaskor": 6.0,
         "url": "https://www.supervin.se/feudo-maccari-vinlada-5-grillo-och-1-family-friends",
         "text": "Provlådan uppdaterades senast den 21-10-2026 5+1-låda med Grillo – vårt mest populära vita vin! Olli Grillo från sicilianska Feudo Maccari är utan konkurrens vårt mest populära vita vin. Krämigt och smidigt, lätt och fruktigt – allt är bara helt rätt"
+      },
+      {
+        "titel": "Triple Threat Provlåda",
+        "pris": 849.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/triple-threat-vinlada",
+        "text": "Provlådan uppdaterades senast den 21-10-2026 Trippelt hot… Tre viner som utmanar alla andra på pris. Om inte övriga producenter skärper sig får dessa tre viner konkurrenterna att skämmas. Riesling, Chardonnay och Sauvignon Blanc i världsklass från to"
+      },
+      {
+        "titel": "Jul Provlåda",
+        "pris": 929.95,
+        "flaskor": 6.0,
+        "url": "https://www.supervin.se/jul-vinlada",
+        "text": "Julen kräver god mat. Och god mat kräver riktigt gott vin! Därför har vi samlat sex av våra största julfavoriter i en provlåda som tar dig hela vägen från de första festliga bubblorna till portvinet efter middagen – med toppbetyg ända upp till 95 poä"
       }
     ]
   },
@@ -354,18 +349,18 @@
         "text": "Nu har du chansen att få sex av våra största kundfavoriter samlade i en och samma vinlåda. Här hittar du viner som alla har fått minst 4,0 i betyg på Vivino – älskade av tusentals vinentusiaster världen över. Sex beprövade favoriter med höga betyg oc"
       },
       {
-        "titel": "Château La Tour de By 50 års Jubileumslåda",
-        "pris": 959.95,
-        "flaskor": 6.0,
-        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
-        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
-      },
-      {
         "titel": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl",
         "pris": 879.95,
         "flaskor": 6.0,
         "url": "https://philipsonwine.se/produkter/vinlaada-3-x-lar-kanna-cuvee-philipson-6-fl",
         "text": "Vinlåda 3 x Lär Känna Cuvée Philipson 6 fl. Cuvée Philipson är våra egna viner — skapade i nära samarbete med tre av vinvärldens mest namnkunniga producenter. Nu har vi samlat dem alla i en låda. Tillsammans med Guigal i Rhônedalen, La Chablisienne i"
+      },
+      {
+        "titel": "Château La Tour de By 50 års Jubileumslåda",
+        "pris": 959.95,
+        "flaskor": 6.0,
+        "url": "https://philipsonwine.se/produkter/chateau-la-tour-de-by-50-aars-jubileumslaada",
+        "text": "Château La Tour de By 50 års Jubileumslåda Fira 50 år av klassisk Médoc med denna exklusiva jubileumslåda från Château La Tour de By – en unik vertikal med sex noggrant utvalda årgångar från ett av områdets mest pålitliga slott. Lådan ger en sällsynt"
       },
       {
         "titel": "Vinlåda Hyllad Brunello 6 fl",
@@ -637,18 +632,18 @@
         "text": "Område: Yecla, Spanien Årgång: 2021 Druva: 100% Monastrell Utseende: Attraktiv ljusrosa färg Doft: Trevliga aromer av jordgubbar och körsbär Smak: Röda frukttonerna. Fräscht, med elegant avslut och bra syra. Lagringspotential: Drickas nu, men kan spa"
       },
       {
-        "titel": "Maset Mim ×6",
-        "pris": 534.0,
-        "flaskor": 6.0,
-        "url": "https://tidblomwines.com/spanien/maset-mim/",
-        "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
-      },
-      {
         "titel": "Château Tour De Luchey ×6",
         "pris": 534.0,
         "flaskor": 6.0,
         "url": "https://tidblomwines.com/frankrike/chateau-tour-de-luchey/",
         "text": "Château Tour de Luchey Bordeaux 2020 Bordeaux Frankrike Druva: 100% Merlot Alkohol: 14% Utseende: Djupt röd Doft: Fruktiga och mjuka dofter med inslag av mörka frukter som plommon och svarta vinbär Smak: Läcker, välbalanserad med röda frukter, och mo"
+      },
+      {
+        "titel": "Maset Mim ×6",
+        "pris": 534.0,
+        "flaskor": 6.0,
+        "url": "https://tidblomwines.com/spanien/maset-mim/",
+        "text": "Område: Penedes, Spanien Årgång: NV Druva: Macabeu, Xarel-lo, Parellada Utseende: Blekt halmgul med gyllene nyanser Doft: Äpple, citrusfrukter och lite brödaktig Smak: Sötman varierar från mycket torr till halvsöt. Kännetecknande är en frisk syrlighe"
       },
       {
         "titel": "Luzon Madax Rosado ×6",
