@@ -1,13 +1,18 @@
 {
   "Dittvin": {
     "state": "live",
-    "count": 17,
+    "count": 32,
     "errors": [],
-    "utan_flaskantal": 1,
+    "utan_flaskantal": 2,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
     "utan_flaskantal_exempel": [
+      {
+        "titel": "Intro vinlådan 🤍🥂",
+        "url": "https://dittvin.se/products/intro-vinladan",
+        "text": "Intro vinlådan 🤍🥂 Upplev en utsökt samling av vita viner, som var och en erbjuder unika smakupplevelser. Denna låda presenterar sex olika vita viner, från den friska Les Sonnailles till den aromatiska Sol de Castilla, som alla är perfekta för att följa med lätta rätter eller njuta av på egen hand. Skäm bort dig själv med denna mångsidiga samling av friska och eleganta viner. &nbsp; Lådan innehålle"
+      },
       {
         "titel": "XL vitvinslåda 🍾🥂",
         "url": "https://dittvin.se/products/xl-vitvinslada",
@@ -16,60 +21,60 @@
     ],
     "exempel": [
       {
-        "titel": "XL nyårslådan 🎆🥂",
-        "pris": 1099.0,
-        "flaskor": 12.0,
-        "url": "https://dittvin.se/products/xl-nyarslada",
-        "text": "XL nyårslådan 🎆🥂 Är du redo att fira in det nya året med stil? Då har vi satt ihop den perfekta vinlådan för nyårsfirandet! XL Nyårslådan innehåller hela 12 flaskor fördelade på 6 olika viner, så du har något gott i glaset till välkomstskålen, middag"
-      },
-      {
-        "titel": "Dittvins XL introlåda✨",
-        "pris": 799.0,
-        "flaskor": 8.0,
-        "url": "https://dittvin.se/products/dittvins-xl-introkasse",
-        "text": "Dittvins XL introlåda✨ Vinlådan innehåller 8 fylliga röda viner och 4 friska vita viner, en spännande samling för dig som vill upptäcka nya favoriter. Varje flaska är noggrant utvald för att ge en varierad smakupplevelse, från de vita vinernas frukti"
-      },
-      {
-        "titel": "XL December lådan 🎄🎁",
-        "pris": 849.0,
-        "flaskor": 4.0,
-        "url": "https://dittvin.se/products/xl-december-ladan",
-        "text": "XL December lådan 🎄🎁 Upplev en utsökt blandning av viner med vår vinlåda, som erbjuder åtta olika rödviner, tre friska vitviner och en sprudlande cremant. Varje vin är utvald för sin unika karaktär och kvalitet, vilket gör denna låda idealisk för båd"
-      },
-      {
-        "titel": "Jultomtens XL vinlåda 🎅🏻🍷",
-        "pris": 849.0,
-        "flaskor": 12.0,
-        "url": "https://dittvin.se/products/julemandens-xl-vinlada",
-        "text": "Jultomtens XL vinlåda 🎅🏻🍷 Upplev en utsökt samling av 12 rödviner, som var och en representerar det bästa från olika vinregioner. Från den fylliga Pronto Zinfandel till den harmoniska Dusita Tempranillo, erbjuder denna låda ett brett utbud av smakupp"
-      },
-      {
-        "titel": "Dittvins nyårslåda 🍾🎆",
-        "pris": 499.0,
+        "titel": "Italiensk förtjusning - Guld nivå 🇮🇹🏅🍷",
+        "pris": 599.0,
         "flaskor": 6.0,
-        "url": "https://dittvin.se/products/dittvins-nyarslada",
-        "text": "Dittvins nyårslåda 🍾🎆 Upplev en utsökt samling av viner med vår provningslåda, som erbjuder två friska vita viner, tre fylliga röda viner och en sprudlande cremant. Varje vin är noggrant utvalt för att ge dig en varierad smakupplevelse, perfekt för v"
+        "url": "https://dittvin.se/products/italiensk-lyx-guld-niva-🏅🍷",
+        "text": "Italiensk förtjusning - Guld nivå 🇮🇹🏅🍷 Upptäck en fantastisk resa genom Italiens vinlandskap med vår smakfulla rödvinsbox som innehåller sex utvalda viner. Varje flaska bjuder på unika smaker och aromer, från den fylliga Soluna Primitivo till den kom"
       },
       {
-        "titel": "Dittvins julekasse 🎅🏻🎄",
+        "titel": "Dittvins XL bästsäljarlåda 🔥🥇",
+        "pris": 999.0,
+        "flaskor": 6.0,
+        "url": "https://dittvin.se/products/dittvins-xl-bastsaljarlada",
+        "text": "Dittvins XL bästsäljarlåda 🔥🥇 Upplev en förtrollande resa genom Italiens vinfält med denna samling av sex utmärkta rödviner. Varje flaska erbjuder en unik smakprofil, från de fylliga och fruktiga nyanserna av Primitivo och Zinfandel till den eleganta"
+      },
+      {
+        "titel": "Dittvins bästsäljarlåda🔥🥇",
         "pris": 549.0,
         "flaskor": 6.0,
-        "url": "https://dittvin.se/products/dittvins-julekasse",
-        "text": "Dittvins jullåda 🎅🏻🎄 Julen är hjärtats fest, och självklart ska det finnas plats för lite extra gott i vinglaset! I Dittvins jullåda har vi samlat sex spännande röda viner som är redo att sprida glädje runt julbordet. Du får en härlig blandning av ut"
+        "url": "https://dittvin.se/products/dittvins-bastsaljarlada",
+        "text": "Dittvins bästsäljarlåda🔥🥇 Upplev en anmärkningsvärd smakresa med vårt urval av sex fylliga rödviner, som var och en erbjuder unika karaktärer och nyanser. Från den intensiva Primitivo Di Manduria till den komplexa Lupo Meraviglia och den eleganta Bar"
       },
       {
-        "titel": "XL Vinterlådan - Guld nivå 🎖️❄️",
-        "pris": 979.0,
+        "titel": "Den stora XL vinlådan - Guld nivå ⭐",
+        "pris": 899.0,
+        "flaskor": 6.0,
+        "url": "https://dittvin.se/products/den-stora-xl-vinladan-guld-niva",
+        "text": "Den stora XL vinlådan - Guld nivå ⭐ Upplev en varierad smakresa med vår noggrant utvalda vinsmakningslåda, som innehåller en elegant cremant, tre fylliga rödviner, en livlig rosé och ett friskt vitt vin. Varje vin erbjuder unika egenskaper och harmon"
+      },
+      {
+        "titel": "XL vitvinspärlor 🫧✨",
+        "pris": 829.0,
         "flaskor": 12.0,
-        "url": "https://dittvin.se/products/vinterladan-guld-niva",
-        "text": "XL Vinterlådan - Guld nivå 🎖️❄️ Upptäck en unik samling av 12 utvalda viner som sätter en ny standard för vinupplevelser. Denna box innehåller nio fylliga rödviner, varav flera är prisbelönta och erbjuder komplexa smaker från Italien och Spanien, sam"
+        "url": "https://dittvin.se/products/xl-vitvinsparlor",
+        "text": "XL vitvinspärlor 🫧✨ Upplev en uppfriskande samling av 12 utsökta vita viner, som var och en för med sig sin unika karaktär och smaknyanser till bordet. Från den lätt söta Sol de Castillas till den eleganta Roversi Orvieto Classico, dessa viner är per"
       },
       {
-        "titel": "XL vitvinslåda 🍾🥂",
-        "pris": 889.0,
-        "flaskor": null,
-        "url": "https://dittvin.se/products/xl-vitvinslada",
-        "text": "XL vitvinslåda 🍾🥂 Upplev vårt imponerande utbud av 12 olika vita viner, som var och en erbjuder unika smakupplevelser och karaktärer. Från den friska och fruktiga Marqués de Berol till den lätt söta Sol de Castillas, finns det ett vin för varje tillf"
+        "titel": "XL intro rödvinslådan🍇🍷",
+        "pris": 799.0,
+        "flaskor": 12.0,
+        "url": "https://dittvin.se/products/xl-intro-rodvinsladan",
+        "text": "XL intro rödvinslådan🍇🍷 Upplev en utsökt samling av 12 noggrant utvalda rödviner, som sträcker sig från eleganta och fruktiga varianter till kraftfulla och komplexa smaksupplevelser. Varje vin erbjuder en unik karaktär, perfekt för både vardagsbruk o"
+      },
+      {
+        "titel": "Spanska favoriter - En vinresa genom Spanien☀️🇪🇸",
+        "pris": 489.0,
+        "flaskor": 6.0,
+        "url": "https://dittvin.se/products/spanska-favoriter-en-vinresa-genom-spanien",
+        "text": "Spanska favoriter - En vinresa genom Spanien☀️🇪🇸 Upplev en samling av sex spännande rödviner, som var och en erbjuder unika smakupplevelser från Spanien. Från den fruktiga Condominio Joven till den komplexa Mirasierra Voirmontagne, ger denna låda dig"
+      },
+      {
+        "titel": "Franska favoriter - Smaken av Frankrike 🇫🇷🍇",
+        "pris": 529.0,
+        "flaskor": 4.0,
+        "url": "https://dittvin.se/products/franska-favoriter-smaken-av-frankrike",
+        "text": "Franska favoriter - Smaken av Frankrike 🇫🇷🍇 Upptäck en fantastisk samling av fyra utmärkta rödviner som erbjuder en mångfald av smaker och karaktärer. Från den eleganta Château Caillou d'Arthus med sin komplexa struktur till den fruktiga Cuvée Les Ca"
       }
     ]
   },
@@ -88,7 +93,7 @@
   },
   "Winefinder": {
     "state": "live",
-    "count": 11,
+    "count": 10,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -892,7 +897,7 @@
   },
   "Fine Wine Service": {
     "state": "live",
-    "count": 149,
+    "count": 145,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -922,20 +927,6 @@
         "text": "Som alla Comte Henrys viner görs detta vin på 100% Sauvignon Blanc. Druvorna till just detta vin kommer från vingårdar med marl jordmån. Marl (”Märgel”) är en kalkhaltig jordmån blandad med lera, som ger mineraldrivna viner med naturlig syra från kal"
       },
       {
-        "titel": "Jullåda Grand Cru",
-        "pris": 1499.0,
-        "flaskor": 6.0,
-        "url": "https://finewineservice.se/produkt/jullada-grand-cru/",
-        "text": "Denna utvalda jullåda innehåller sammanlagt sex flaskor, med en flaska vardera av 2023 Regis et Sylvain Cremant de Bourgogne, 2025 Cassagne et Vitailles Combarels Blanc, 2024 Hasher Marimist Chardonnay, 2023 Bindella Ardore, 2023 Marion Navoiseau Bou"
-      },
-      {
-        "titel": "Jullåda Premier Cru",
-        "pris": 999.0,
-        "flaskor": 6.0,
-        "url": "https://finewineservice.se/produkt/jullada-premier-cru/",
-        "text": "Denna utvalda jullåda innehåller sammanlagt sex flaskor, med en flaska vardera av M.V. Maset Cava Brut Tradition, 2025 Famille Morin Beaujolais Villages Blanc, 2025 Thanisch Riesling Trocken (1 liter), 2024 Domaine Saint-Etienne La Garrigue Côtes du "
-      },
-      {
         "titel": "2023 Domaine Bott Côte Rôtie ×6",
         "pris": 5994.0,
         "flaskor": 6.0,
@@ -955,6 +946,20 @@
         "flaskor": 6.0,
         "url": "https://finewineservice.se/produkt/2024-domaine-bott-crozes-hermitage-rouge/",
         "text": "Domaine Bott Crozes-Hermitage görs på 100% Syrah. Druvorna skördas för hand och sorteras därefter, både ute i vingården och vid ankomst till vineriet. Druvorna avstjälkas och kallmaceration sker i temperaturkontrollerade rostfria ståltankar. Jäsninge"
+      },
+      {
+        "titel": "2024 Domaine Bott First Flight Syrah ×6",
+        "pris": 1674.0,
+        "flaskor": 6.0,
+        "url": "https://finewineservice.se/produkt/2024-domaine-bott-first-flight-syrah/",
+        "text": "Domaine Bott First Flight görs på 100% Syrah. Druvorna skördas för hand och sorteras därefter, både ute i vingården och vid ankomst till vineriet. Druvorna avstjälkas och kallmaceration sker i temperaturkontrollerade rostfria ståltankar. Jäsningen in"
+      },
+      {
+        "titel": "2024 Domaine Bott Condrieu ×6",
+        "pris": 3774.0,
+        "flaskor": 6.0,
+        "url": "https://finewineservice.se/produkt/2024-domaine-bott-condrieu/",
+        "text": "Domaine Bott Condrieu görs på 100% Viognier. Druvorna skördas för hand och sorteras direkt ute i vingården. De pressas sedan som hela klasar. Musten får klarna genom kylning. Vinet jäser på 500 L gamla ekfat och lagras därefter i åtta månader på samm"
       }
     ]
   },
@@ -991,7 +996,7 @@
         "Helsingborg Söder": 0,
         "Drottninggatan 18": 0,
         "Berga": 0,
-        "Råå": 22
+        "Råå": 19
       }
     },
     "lagersvar": [
