@@ -16,7 +16,7 @@
       {
         "titel": "XL vitvinslåda 🍾🥂",
         "url": "https://dittvin.se/products/xl-vitvinslada",
-        "text": "XL vitvinslåda 🍾🥂 Upplev vårt imponerande utbud av 12 olika vita viner, som var och en erbjuder unika smakupplevelser och karaktärer. Från den friska och fruktiga Marqués de Berol till den lätt söta Sol de Castillas, finns det ett vin för varje tillfälle. &nbsp; Lådan innehåller: Bacaro Doc Grillo Sicilien 2025 Dittvin x Fantini Group Tildelad 3.6 poäng på Vivino Collezione Mare Pecorino Terre D´a"
+        "text": "XL vitvinslåda 🍾🥂 Upplev vårt imponerande utbud av 12 olika vita viner, som var och en erbjuder unika smakupplevelser och karaktärer. Från den friska och fruktiga Marqués de Berol till den lätt söta Sol de Castillas, finns det ett vin för varje tillfälle. &nbsp; Lådan innehåller: Soluna Trebbiano D'Abruzzo Doc 2025 PRONTO - Bianco Aromatico - 2025 Tilldelad guldmedalj vid Berliner Wein Trophy Till"
       }
     ],
     "exempel": [
@@ -79,21 +79,57 @@
     ]
   },
   "Vinoteket": {
-    "state": "kunde inte läsas",
-    "count": 0,
-    "errors": [
-      "html: HTTP 403 för https://vinoteket.se/attribut/vinlador"
-    ],
-    "utan_flaskantal": 0,
+    "state": "live",
+    "count": 4,
+    "errors": [],
+    "utan_flaskantal": 3,
     "slut_i_lager": 0,
     "fa_flaskor_exempel": [],
     "alkoholfria": 0,
-    "utan_flaskantal_exempel": [],
-    "exempel": []
+    "utan_flaskantal_exempel": [
+      {
+        "titel": "Vinterns stora mixlåda",
+        "url": "https://vinoteket.se/hostens-stora-mixlada",
+        "text": "Hela vintern samlad i en låda"
+      },
+      {
+        "titel": "Receptlåda till nyår ink. presentpåse",
+        "url": "https://vinoteket.se/nyarsladan-recept",
+        "text": "Receptlåda för nyår – mat och vin i harmoni"
+      },
+      {
+        "titel": "Bästsäljare i en låda",
+        "url": "https://vinoteket.se/bastsaljare-i-en-lada-prenumeration-mix",
+        "text": "Prenumerera på vin - alltid prisvärt och leverans hem till dörren"
+      }
+    ],
+    "exempel": [
+      {
+        "titel": "Vinterns stora mixlåda",
+        "pris": 1199.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/hostens-stora-mixlada",
+        "text": "Hela vintern samlad i en låda"
+      },
+      {
+        "titel": "Receptlåda till nyår ink. presentpåse",
+        "pris": 1399.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/nyarsladan-recept",
+        "text": "Receptlåda för nyår – mat och vin i harmoni"
+      },
+      {
+        "titel": "Bästsäljare i en låda",
+        "pris": 1199.0,
+        "flaskor": null,
+        "url": "https://vinoteket.se/bastsaljare-i-en-lada-prenumeration-mix",
+        "text": "Prenumerera på vin - alltid prisvärt och leverans hem till dörren"
+      }
+    ]
   },
   "Winefinder": {
     "state": "live",
-    "count": 10,
+    "count": 11,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -175,19 +211,19 @@
     "fa_flaskor_exempel": [
       {
         "titel": "Klassiker Rød Provlåda",
-        "pris": 1059.95,
+        "pris": 1049.95,
         "flaskor": 2.0,
         "text": "Provlådan uppdaterades senast den 21-10-2026 Barolo, Brunello, Bordeaux, Châteauneuf-du-Pape, Ribera del Duero OCH Bourgogne. Ja, du läste rätt. Världens mest berömda och klassiska vinområden, kända för kvalitet, prestige och inte minst astronomiskt höga priser i många fall… Nu är de samlade i en och samma provlåda - men till ett äkta SUPERVIN-PRIS! Aldrig tidigare har en provlåda av den här kalibern varit möjlig. Här får du de allra mest prisvärda vinerna med toppbetyg till de allra bästa prise"
       },
       {
         "titel": "Tesch Riesling Karthäuser \"Commissaire\" Nahe 2024 3-pack",
-        "pris": 1069.95,
+        "pris": 1059.95,
         "flaskor": 3.0,
         "text": "“With the 2024 vintage, Johannes Tesch and his young team vinified the grapes from this exceptional vineyard as a standalone Riesling for the very first time … A true gem has been created here.” – Weingut Tesch One Tesch Riesling to rule them all. Varje flaska av parcellvinet Commissaire är individuellt numrerad, då den totala produktionen uppgår till blott 1 333 flaskor. Förstautgåvan från 2024 av detta nya flaggskepp är så sällsynt att vinet inte ens finns med officiellt på Weingut Teschs egen"
       },
       {
         "titel": "Champagne Premium Provningslåda",
-        "pris": 4159.95,
+        "pris": 4139.95,
         "flaskor": 2.0,
         "text": "Går du alltid den extra milen för att få en extraordinär vinupplevelse? – Då är den här lådan med bubbel något för dig! Inte vilket bubbel som helst, utan världens bästa bubbel Champagne! Ge dig i kast med en förstklassig Champagne-provlåda med vintage, Premier Cru och Grand Cru Champagne i långa banor! Prova en makalös Champagne som kan få även den största Champagne-kritikern att bli knäsvag. Är du nybörjare och vill lära dig mer om den underbara värld som är Champagne, eller är du väl bekant m"
       },
@@ -241,21 +277,21 @@
       },
       {
         "titel": "Grillådan Provlåda",
-        "pris": 619.95,
+        "pris": 609.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/grillladan-smaklada",
         "text": "Smakboxen uppdaterades senast den 27-05-2026 Vi har satt ihop en helt speciell \"Grillkasse\" Vinlåda för den fantastiska grillsäsongen. Vinerna i lådan passar utmärkt till grillen och sena varma kvällar utomhus och på terrassen. De bästa förslagen på "
       },
       {
         "titel": "Mixlåda Pinot Noir & Chardonnay",
-        "pris": 759.95,
+        "pris": 749.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/mix-vinlada-pinot-noir-chardonnay",
         "text": "Vinlådan är senast uppdaterad den 27-05-2026 3 fl. Couveys Pinot Noir och 3 fl. Couveys Chardonnay - fransk finess i samma låda! Vinlådan innehåller: 3 fl. Couveys Pinot Noir 2024 \"94 point. Couveys Pinot Noir er en vin, der leverer netop dét, man hå"
       },
       {
         "titel": "Spansk vinprovningslåda",
-        "pris": 769.95,
+        "pris": 759.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/spansk-vinlada",
         "text": "Provlådan uppdaterades senast den 21-10-2026 Spanien runt! Prova de populära rödvinerna från Rioja & Ribera del Duero, samt Spaniens svar på stor, lyxigt fatkryddig Meursault... Provlådan innehåller: 2 fl. Labastida 1786 Rioja 2021 \"94 poäng. Rioja R"
@@ -283,7 +319,7 @@
       },
       {
         "titel": "Jul Provlåda",
-        "pris": 929.95,
+        "pris": 919.95,
         "flaskor": 6.0,
         "url": "https://www.supervin.se/jul-vinlada",
         "text": "Julen kräver god mat. Och god mat kräver riktigt gott vin! Därför har vi samlat sex av våra största julfavoriter i en provlåda som tar dig hela vägen från de första festliga bubblorna till portvinet efter middagen – med toppbetyg ända upp till 95 poä"
@@ -304,16 +340,16 @@
         "text": "Vinlåda Tenuta San Guido — Sassicaia och hela familjen Det finns vinhus som gör bra vin. Och sedan finns det Tenuta San Guido — det legendariska gods i Bolgheri som en gång för alltid förändrade omvärldens syn på italiensk vinframställning och som sedan dess aldrig slutat att sätta nya standarder för hela landet. Sassicaia är inte bara ett vin. Det är ett monument — det första italienska vinet någonsin att erhålla de magiska 100 poängen av Robert Parker, och ett namn som i vinvärlden uttalas med"
       },
       {
-        "titel": "Vinlåda Tenuta San Guido Sassicaia med familj 3 fl",
-        "pris": 3659.95,
-        "flaskor": 3.0,
-        "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset bakom det mytomspunna mästerverket, samlat i en exklusiv vinlåda till ett sanslöst bra pris. Denna unika låda tar dig med på en resa genom tre nivåer av toskansk perfektion: Le Difese – tillgänglig, elegant och full av charm. Guidalberto – kraftfull, s"
-      },
-      {
         "titel": "Vinlåda Vintage Champagne 3 fl",
         "pris": 3399.95,
         "flaskor": 3.0,
         "text": "Årgångschampagne görs bara när druvorna förtjänar det. Det är champagne med mer tid på jästfällningen, mer djup och mer att berätta, och den här lådan samlar tre av de mest hyllade från 2018 och 2008, från tre av Champagnes främsta namn. Charles Heidsieck Vintage Brut 2018 är en övertygande komplex årgångschampagne med krämig fyllighet och lekfull, frisk mineralitet. Den har fått 96 poäng av både James Suckling och Wine Spectator, kan avnjutas redan nu och har substans för lång lagring. Bollinge"
+      },
+      {
+        "titel": "Vinlåda Tenuta San Guido Sassicaia med familj 3 fl",
+        "pris": 3659.95,
+        "flaskor": 3.0,
+        "text": "Vinlåda: Tenuta San Guido – hela familjen bakom legendariska Sassicaia Få viner i världen kan mäta sig med Sassicaia – en vinikon som gång på gång placerar sig bland världens bästa.Nu kan du uppleva hela vinuniversumet från Tenuta San Guido, huset bakom det mytomspunna mästerverket, samlat i en exklusiv vinlåda till ett sanslöst bra pris. Denna unika låda tar dig med på en resa genom tre nivåer av toskansk perfektion: Le Difese – tillgänglig, elegant och full av charm. Guidalberto – kraftfull, s"
       },
       {
         "titel": "Vinlåda Chassagne-Montrachet 1. Cru 3 fl",
@@ -440,14 +476,14 @@
         "text": "Beställ kompletta lådan med viner smidigt på nätet. Se pris och lagerstatus. Upptäck en hållbar blandlåda med franska certifierade viner med snabb hemleverans till dörren."
       },
       {
-        "titel": "Blandlåda Fransk rödvinsmix Bordeaux och Rhône",
-        "url": "https://nordiskavin.se/store/bundlelada",
-        "text": "Beställ Fransk Rödvinsmix Bordeaux och Rhône. Rustika och fruktiga franska rödviner i en genomtänkt mix. Smidig hemleverans i hela Sverige."
-      },
-      {
         "titel": "Blandlåda Rosé från södra Frankrike till Toscana, Upptäckarlåda!",
         "url": "https://nordiskavin.se/store/fransk-och-italiensk-rosefavorit-blandlada",
         "text": "Beställ roséviner från Provence och Toscana smidigt på nätet. Se pris och lagerstatus. Upptäck noga utvalda roséviner från Frankrike och Italien med snabb hemleverans till dörren."
+      },
+      {
+        "titel": "Blandlåda Fransk rödvinsmix Bordeaux och Rhône",
+        "url": "https://nordiskavin.se/store/bundlelada",
+        "text": "Beställ Fransk Rödvinsmix Bordeaux och Rhône. Rustika och fruktiga franska rödviner i en genomtänkt mix. Smidig hemleverans i hela Sverige."
       },
       {
         "titel": "Blandlåda Ljusa och friska Rosélådan, Provence-stil, Loire och Pays d'Oc",
@@ -897,7 +933,7 @@
   },
   "Fine Wine Service": {
     "state": "live",
-    "count": 145,
+    "count": 146,
     "errors": [],
     "utan_flaskantal": 0,
     "slut_i_lager": 0,
@@ -977,7 +1013,7 @@
     "state": "live",
     "count": 13,
     "stats": {
-      "sokta": 558,
+      "sokta": 560,
       "hittade": 13,
       "i_lager": 0,
       "fel": 0
@@ -996,7 +1032,7 @@
         "Helsingborg Söder": 0,
         "Drottninggatan 18": 0,
         "Berga": 0,
-        "Råå": 19
+        "Råå": 13
       }
     },
     "lagersvar": [
